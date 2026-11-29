@@ -14,29 +14,29 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34051",
-      "scraped_at": "2026-11-28T06:40:15.775132"
+      "scraped_at": "2026-11-29T05:59:52.393148"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
     "paper_url": "https://huggingface.co/papers/2611.34232",
     "authors": [],
-    "stars": "106",
+    "stars": "111",
     "details": {
       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "abstract": "NeurIPS 2026",
       "arxiv_page_url": "https://arxiv.org/abs/2611.34232",
       "pdf_url": "https://arxiv.org/pdf/2611.34232",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/OS-Copilot/OS-Omni"
+        "https://github.com/OS-Copilot/OS-Omni",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34232",
-      "scraped_at": "2026-11-28T06:40:17.529746"
+      "scraped_at": "2026-11-29T05:59:54.141931"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
@@ -53,9 +53,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34813",
-      "scraped_at": "2026-11-28T06:40:19.339189"
+      "scraped_at": "2026-11-29T05:59:55.855887"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
@@ -64,41 +64,41 @@
       "therealram18",
       "Skider"
     ],
-    "stars": "10",
+    "stars": "11",
     "details": {
       "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
       "abstract": "A foundation model for time series is pre-trained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier , a tool that computes it from the files a board already publishes. Vernier also reports which entries a board cannot separate from its leader and whether its order changes when unrelated parties submit. GIFT-Eval resolves 6.8 rank places, and its displayed neighbours sit 0.91 apart. The ten places of its top ten hold fewer than two resolvable steps. fev-bench, Chronos Benchmark II and TIME show the same pattern: their resolution is 3.6 to 19 times the gap between neighbours. With each of its 2,554 series as an independent source, BOOM is the one board that resolves its top ten. Below the resolution the order depends on who else submitted: across four boards, rules that rank against the pool reversed 43 top-ten pairs with neither entry rerun, in one update in seven. Boards also do not record how much history a model receives. On 70 configurations, shortening it raised the error of three of four open models, two of them by 15%. We release Vernier, which runs this report with one command on any leaderboard that publishes per-dataset scores: https://github.com/therealram18/vernier",
       "arxiv_page_url": "https://arxiv.org/abs/2611.31619",
       "pdf_url": "https://arxiv.org/pdf/2611.31619",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/therealram18/vernier"
+        "https://github.com/therealram18/vernier",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.31619",
-      "scraped_at": "2026-11-28T06:40:21.163158"
+      "scraped_at": "2026-11-29T05:59:57.549466"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
     "paper_url": "https://huggingface.co/papers/2611.34457",
     "authors": [],
-    "stars": "8",
+    "stars": "9",
     "details": {
       "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
       "abstract": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave details unspecified and may contain artifacts that should not be reproduced. Successful proxy-guided generation must therefore Preserve intended structure, Complete missing content and correct proxy artifacts, and Bind text, image, and audio conditions to the right entities and events. We introduce ProxyGenBench to study these interacting requirements, with 312 evaluation cases from 60 scenes across three scene tasks and controlled variations in proxy fidelity, text detail, and multimodal inputs. We evaluate five video generators using verified, case-specific checklists. Experiments show that proxies improve spatiotemporal control, but greater proxy detail can coincide with poorer completion, while strong structural adherence does not ensure correct binding.",
       "arxiv_page_url": "https://arxiv.org/abs/2611.34457",
       "pdf_url": "https://arxiv.org/pdf/2611.34457",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/2kxx/ProxyGenBench"
+        "https://github.com/2kxx/ProxyGenBench",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34457",
-      "scraped_at": "2026-11-28T06:40:22.936398"
+      "scraped_at": "2026-11-29T05:59:59.208011"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
@@ -110,21 +110,21 @@
       "Xuying Zhang",
       "Modi Jin"
     ],
-    "stars": "49",
+    "stars": "55",
     "details": {
       "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
       "abstract": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited. We introduce StateWeaver, which combines Active States and Hierarchical Collaboration to connect review-driven visual reference updates with cross-shot state inheritance. Active States translate state discrepancies identified during review into concrete visual asset requirements that guide reference construction, validation, and regeneration, preserving identity and already-correct content while repairing target attributes. Confirmed generation results are linked to the corresponding asset states, story time, and reference versions for verification and reuse by subsequent shots. Hierarchical Collaboration isolates execution contexts by task, clip, and repair round, and uses hierarchical memory to organize this process across multiple sets. Across multiple benchmarks, StateWeaver outperforms existing methods and produces long videos with sustained cross-shot consistency under predefined and autonomously planned storyboards.",
       "arxiv_page_url": "https://arxiv.org/abs/2611.34290",
       "pdf_url": "https://arxiv.org/pdf/2611.34290",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/ghost233lism/StateWeaver"
+        "https://github.com/ghost233lism/StateWeaver",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34290",
-      "scraped_at": "2026-11-28T06:40:24.727277"
+      "scraped_at": "2026-11-29T06:00:00.941431"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
@@ -137,14 +137,14 @@
       "arxiv_page_url": "https://arxiv.org/abs/2611.34693",
       "pdf_url": "https://arxiv.org/pdf/2611.34693",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/showlab/ShowNow"
+        "https://github.com/showlab/ShowNow",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34693",
-      "scraped_at": "2026-11-28T06:40:26.479867"
+      "scraped_at": "2026-11-29T06:00:02.589333"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
@@ -162,9 +162,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34852",
-      "scraped_at": "2026-11-28T06:40:28.224501"
+      "scraped_at": "2026-11-29T06:00:04.305345"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
@@ -181,9 +181,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.32238",
-      "scraped_at": "2026-11-28T06:40:29.908001"
+      "scraped_at": "2026-11-29T06:00:05.954052"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Revisiting LLMs as Context Engineers",
@@ -201,9 +201,28 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.30494",
-      "scraped_at": "2026-11-28T06:40:31.690042"
+      "scraped_at": "2026-11-29T06:00:07.770975"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
+  },
+  {
+    "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+    "paper_url": "https://huggingface.co/papers/2611.33885",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+      "abstract": "Project Page: https://ykchizs.github.io/layoutrecall.github.io/",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.33885",
+      "pdf_url": "https://arxiv.org/pdf/2611.33885",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.33885",
+      "scraped_at": "2026-11-29T06:00:09.398611"
+    },
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "When an AI agent makes a mistake in a database, what decides the damage?",
@@ -221,28 +240,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.30483",
-      "scraped_at": "2026-11-28T06:40:33.493967"
+      "scraped_at": "2026-11-29T06:00:11.086012"
     },
-    "scraped_date": "2026-11-28"
-  },
-  {
-    "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-    "paper_url": "https://huggingface.co/papers/2611.33885",
-    "authors": [],
-    "stars": "0",
-    "details": {
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "abstract": "Project Page: https://ykchizs.github.io/layoutrecall.github.io/",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.33885",
-      "pdf_url": "https://arxiv.org/pdf/2611.33885",
-      "github_links": [
-        "https://github.com/huggingface"
-      ],
-      "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.33885",
-      "scraped_at": "2026-11-28T06:40:35.205785"
-    },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
@@ -259,9 +259,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.28849",
-      "scraped_at": "2026-11-28T06:40:36.953864"
+      "scraped_at": "2026-11-29T06:00:12.773303"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Generation as Reverse Encoding",
@@ -284,9 +284,28 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34782",
-      "scraped_at": "2026-11-28T06:40:38.664832"
+      "scraped_at": "2026-11-29T06:00:14.383109"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
+  },
+  {
+    "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+    "paper_url": "https://huggingface.co/papers/2611.30723",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "abstract": "Hi everyone! We are excited to share BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models ( arXiv:2611.30723 ). 🎧 Listen to Live Audio Demos: https://seekmind-lab.github.io/bisat-demo/ (zero-shot TTS & speech reconstruction samples) 🚀 Open-Source Release Coming Soon: We are actively preparing the public release of both the source code and pretrained checkpoints for BiSAT ( BiSAT-32k , BiSAT-64k ) and BiSAT-TTS ( BiSAT-TTS-32k , BiSAT-TTS-64k ). Like seekmind-lab/bisat-paper or follow SeekMind Lab to be notified! Audio Demos (Live): https://seekmind-lab.github.io/bisat-demo/ Blog Article (Full Walkthrough): https://huggingface.co/blog/zenkingsama/bisat Paper Companion & Release Tracker: https://huggingface.co/seekmind-lab/bisat-paper Organization: SeekMind Lab 1. Beyond Reconstruction: Why Code Structure Matters Evaluating discrete speech tokenizers by clean reconstruction WER alone can be misleading: X-Codec2 (50 Hz, 800 bps, adversarial waveform decoder) nearly matches BiSAT-32k (25 Hz, 375 bps, no adversarial training) on LibriSpeech-PC ( 2.27% vs. 2.15% WER ), yet degrades sharply on frozen-code understanding probes ( 8.82% vs. 1.92% PR PER , 87.7% vs. 24.4% zero-shot FLEURS EN WER , 5.6% vs. 40.4% VoxCeleb1 SID ). 2. How BiSAT Works: Separate Continuous Spaces, One Shared Index Inspired by TokenFlow's shared-index principle, BiSAT keeps acoustic (mel reconstruction without adversarial training) and semantic (CTC + layer-9 intermediate CTC) branches separate in continuous space , coupling them through a shared-index vector quantizer (SVQ) that selects one shared index per 25 Hz frame without a frozen semantic teacher. Two-stage training + spherical k-means initialization + rotation trick + shared-count EMA + dead-code reseeding yield 100% utilization at 32k ( 375 bps ) and 99.8% at 64k ( 400 bps ). 3. Inside the Paired Codebooks Joint training steadily reduces excess quantization distortion $r_b$ across both branches while maintaining asymmetric neighborhood correspondence well below the random baseline ($p = 0.005$). TreeSHAP attribution confirms clean branch specialization: Pitch ($F_0$, 80.8% ) and Energy ( 80.0% ) rely on $\\boldsymbol{c}_a$, Phonemes ( 76.0% ) rely on $\\boldsymbol{c}_s$, and Speaker ID ( 71.0% / 29.0% ) and Emotion ( 68.0% / 32.0% ) draw on both. 4. BiSAT-TTS: Zero-Shot TTS with 1/8th the Data of CosyVoice 3 Pairing a MiniCPM4-0.5B AR text-speech LM with a 22-block DiT conditional flow-matching acoustic decoder (supporting both offline and streaming decoding) trained on 122k hours across 11 languages, BiSAT-TTS achieves 1.50% WER on LibriSpeech-PC, 1.21% WER on Seed-TTS ( test-en ), and 1.27% CER on Seed-TTS ( test-zh ) with a 0.016% failure rate. 🎧 Hear the samples yourself: https://seekmind-lab.github.io/bisat-demo/ — we welcome any questions or feedback on the paper!",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.30723",
+      "pdf_url": "https://arxiv.org/pdf/2611.30723",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.30723",
+      "scraped_at": "2026-11-29T06:00:16.117436"
+    },
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
@@ -304,9 +323,30 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34719",
-      "scraped_at": "2026-11-28T06:40:40.379891"
+      "scraped_at": "2026-11-29T06:00:17.767845"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
+  },
+  {
+    "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+    "paper_url": "https://huggingface.co/papers/2611.32993",
+    "authors": [],
+    "stars": "12",
+    "details": {
+      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+      "abstract": "Radev addresses uncalibrated autoregressive decoding in 3D medical VLMs through a structured, decision-native approach. A few notable aspects: 1️⃣ Decision-native design: Estimating candidate probabilities in a single forward pass improves both inference efficiency and calibration reliability. 2️⃣ Anatomical grounding: Dynamically using frozen 3D organ features to query relevant 2D slices bridges global context and fine-grained details without overloading the LLM backbone. 3️⃣ CCT: Encouraging confidence to drop only when target-organ evidence is removed, while penalizing over-reaction to unrelated-organ removal—provides a practical way to enforce anatomically grounded reasoning. 4️⃣ CT-Verdict: A multi-task benchmark spanning in-distribution and external cohorts offers a useful evaluation standard for the community.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.32993",
+      "pdf_url": "https://arxiv.org/pdf/2611.32993",
+      "github_links": [
+        "https://github.com/juntaoJianggavin/Radev",
+        "https://github.com/juntaoJianggavin/Radev/issues/2",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.32993",
+      "scraped_at": "2026-11-29T06:00:19.425960"
+    },
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
@@ -322,73 +362,14 @@
       "arxiv_page_url": "https://arxiv.org/abs/2611.30025",
       "pdf_url": "https://arxiv.org/pdf/2611.30025",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/yumakemore/DAWIN"
+        "https://github.com/yumakemore/DAWIN",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.30025",
-      "scraped_at": "2026-11-28T06:40:42.198878"
+      "scraped_at": "2026-11-29T06:00:21.258143"
     },
-    "scraped_date": "2026-11-28"
-  },
-  {
-    "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-    "paper_url": "https://huggingface.co/papers/2611.30723",
-    "authors": [],
-    "stars": "0",
-    "details": {
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "abstract": "Hi everyone! We are excited to share BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models ( arXiv:2611.30723 ). 🎧 Listen to Live Audio Demos: https://seekmind-lab.github.io/bisat-demo/ (zero-shot TTS & speech reconstruction samples) 🚀 Open-Source Release Coming Soon: We are actively preparing the public release of both the source code and pretrained checkpoints for BiSAT ( BiSAT-32k , BiSAT-64k ) and BiSAT-TTS ( BiSAT-TTS-32k , BiSAT-TTS-64k ). Like seekmind-lab/bisat-paper or follow SeekMind Lab to be notified! Audio Demos (Live): https://seekmind-lab.github.io/bisat-demo/ Blog Article (Full Walkthrough): https://huggingface.co/blog/zenkingsama/bisat Paper Companion & Release Tracker: https://huggingface.co/seekmind-lab/bisat-paper Organization: SeekMind Lab 1. Beyond Reconstruction: Why Code Structure Matters Evaluating discrete speech tokenizers by clean reconstruction WER alone can be misleading: X-Codec2 (50 Hz, 800 bps, adversarial waveform decoder) nearly matches BiSAT-32k (25 Hz, 375 bps, no adversarial training) on LibriSpeech-PC ( 2.27% vs. 2.15% WER ), yet degrades sharply on frozen-code understanding probes ( 8.82% vs. 1.92% PR PER , 87.7% vs. 24.4% zero-shot FLEURS EN WER , 5.6% vs. 40.4% VoxCeleb1 SID ). 2. How BiSAT Works: Separate Continuous Spaces, One Shared Index Inspired by TokenFlow's shared-index principle, BiSAT keeps acoustic (mel reconstruction without adversarial training) and semantic (CTC + layer-9 intermediate CTC) branches separate in continuous space , coupling them through a shared-index vector quantizer (SVQ) that selects one shared index per 25 Hz frame without a frozen semantic teacher. Two-stage training + spherical k-means initialization + rotation trick + shared-count EMA + dead-code reseeding yield 100% utilization at 32k ( 375 bps ) and 99.8% at 64k ( 400 bps ). 3. Inside the Paired Codebooks Joint training steadily reduces excess quantization distortion $r_b$ across both branches while maintaining asymmetric neighborhood correspondence well below the random baseline ($p = 0.005$). TreeSHAP attribution confirms clean branch specialization: Pitch ($F_0$, 80.8% ) and Energy ( 80.0% ) rely on $\\boldsymbol{c}_a$, Phonemes ( 76.0% ) rely on $\\boldsymbol{c}_s$, and Speaker ID ( 71.0% / 29.0% ) and Emotion ( 68.0% / 32.0% ) draw on both. 4. BiSAT-TTS: Zero-Shot TTS with 1/8th the Data of CosyVoice 3 Pairing a MiniCPM4-0.5B AR text-speech LM with a 22-block DiT conditional flow-matching acoustic decoder (supporting both offline and streaming decoding) trained on 122k hours across 11 languages, BiSAT-TTS achieves 1.50% WER on LibriSpeech-PC, 1.21% WER on Seed-TTS ( test-en ), and 1.27% CER on Seed-TTS ( test-zh ) with a 0.016% failure rate. 🎧 Hear the samples yourself: https://seekmind-lab.github.io/bisat-demo/ — we welcome any questions or feedback on the paper!",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.30723",
-      "pdf_url": "https://arxiv.org/pdf/2611.30723",
-      "github_links": [
-        "https://github.com/huggingface"
-      ],
-      "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.30723",
-      "scraped_at": "2026-11-28T06:40:44.020066"
-    },
-    "scraped_date": "2026-11-28"
-  },
-  {
-    "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
-    "paper_url": "https://huggingface.co/papers/2611.31491",
-    "authors": [],
-    "stars": "0",
-    "details": {
-      "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
-      "abstract": "Much of the excitement around foundation models in finance concerns their predictive capabilities. But what can their internal representations tell us about the economy itself? In our new paper, Pretrained Tabular Features and the Measurement of Financial Proximity, we explore foundation models as instruments of economic measurement. Spatial Arbitrage Pricing Theory (S-APT) extends conventional factor models to account for financial linkages between firms. Central to this framework is a deceptively simple question: what makes two firms financially similar? Building on Fernández's (2011) work in Quantitative Finance, we compare traditional measures of financial proximity with the frozen representations of four tabular foundation models, isolating the contribution of pretraining by benchmarking against direct distances on identical financial inputs. With broader financial disclosures, all four models show improvements in estimated return fit, with TabPFN's advantage surviving controls for the Fama-French five factors and momentum. These findings open up new possibilities for peer selection, risk attribution and network-based asset pricing. Perhaps what foundation models have learned is as interesting as what they can predict.",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.31491",
-      "pdf_url": "https://arxiv.org/pdf/2611.31491",
-      "github_links": [
-        "https://github.com/marcusinthesky/free-foundations",
-        "https://github.com/huggingface"
-      ],
-      "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.31491",
-      "scraped_at": "2026-11-28T06:40:45.882950"
-    },
-    "scraped_date": "2026-11-28"
-  },
-  {
-    "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-    "paper_url": "https://huggingface.co/papers/2611.32993",
-    "authors": [],
-    "stars": "11",
-    "details": {
-      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-      "abstract": "Radev addresses uncalibrated autoregressive decoding in 3D medical VLMs through a structured, decision-native approach. A few notable aspects: 1️⃣ Decision-native design: Estimating candidate probabilities in a single forward pass improves both inference efficiency and calibration reliability. 2️⃣ Anatomical grounding: Dynamically using frozen 3D organ features to query relevant 2D slices bridges global context and fine-grained details without overloading the LLM backbone. 3️⃣ CCT: Encouraging confidence to drop only when target-organ evidence is removed, while penalizing over-reaction to unrelated-organ removal—provides a practical way to enforce anatomically grounded reasoning. 4️⃣ CT-Verdict: A multi-task benchmark spanning in-distribution and external cohorts offers a useful evaluation standard for the community.",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.32993",
-      "pdf_url": "https://arxiv.org/pdf/2611.32993",
-      "github_links": [
-        "https://github.com/juntaoJianggavin/Radev",
-        "https://github.com/huggingface"
-      ],
-      "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.32993",
-      "scraped_at": "2026-11-28T06:40:47.604828"
-    },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
@@ -407,9 +388,29 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.27112",
-      "scraped_at": "2026-11-28T06:40:49.442343"
+      "scraped_at": "2026-11-29T06:00:22.891422"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
+  },
+  {
+    "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+    "paper_url": "https://huggingface.co/papers/2611.31491",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+      "abstract": "Much of the excitement around foundation models in finance concerns their predictive capabilities. But what can their internal representations tell us about the economy itself? In our new paper, Pretrained Tabular Features and the Measurement of Financial Proximity, we explore foundation models as instruments of economic measurement. Spatial Arbitrage Pricing Theory (S-APT) extends conventional factor models to account for financial linkages between firms. Central to this framework is a deceptively simple question: what makes two firms financially similar? Building on Fernández's (2011) work in Quantitative Finance, we compare traditional measures of financial proximity with the frozen representations of four tabular foundation models, isolating the contribution of pretraining by benchmarking against direct distances on identical financial inputs. With broader financial disclosures, all four models show improvements in estimated return fit, with TabPFN's advantage surviving controls for the Fama-French five factors and momentum. These findings open up new possibilities for peer selection, risk attribution and network-based asset pricing. Perhaps what foundation models have learned is as interesting as what they can predict.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.31491",
+      "pdf_url": "https://arxiv.org/pdf/2611.31491",
+      "github_links": [
+        "https://github.com/marcusinthesky/free-foundations",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.31491",
+      "scraped_at": "2026-11-29T06:00:24.486961"
+    },
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
@@ -422,14 +423,14 @@
       "arxiv_page_url": "https://arxiv.org/abs/2611.31516",
       "pdf_url": "https://arxiv.org/pdf/2611.31516",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/simonwebertum/initfree-sfm"
+        "https://github.com/simonwebertum/initfree-sfm",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.31516",
-      "scraped_at": "2026-11-28T06:40:51.385827"
+      "scraped_at": "2026-11-29T06:00:26.107982"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
@@ -449,8 +450,8 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.31155",
-      "scraped_at": "2026-11-28T06:40:53.119457"
+      "scraped_at": "2026-11-29T06:00:27.753842"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   }
 ]
