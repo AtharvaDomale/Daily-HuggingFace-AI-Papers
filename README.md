@@ -8,7 +8,7 @@
 
 [![Update Daily](https://img.shields.io/badge/Update-Daily-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/actions)
 [![Papers Today](https://img.shields.io/badge/Papers%20Today-78-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
-[![Total Papers](https://img.shields.io/badge/Total%20Papers-8699+-orange?style=for-the-badge&logo=academia)](data/)
+[![Total Papers](https://img.shields.io/badge/Total%20Papers-8777+-orange?style=for-the-badge&logo=academia)](data/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/AtharvaDomale/Daily-HuggingFace-AI-Papers?style=social)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/stargazers)
 
@@ -104,13 +104,13 @@ getTodaysPapers();
 <table>
 <tr>
 <td align="center"><b>📄 Today</b><br/><font size="5">78</font><br/>papers</td>
-<td align="center"><b>📅 This Week</b><br/><font size="5">335</font><br/>papers</td>
-<td align="center"><b>📆 This Month</b><br/><font size="5">306</font><br/>papers</td>
-<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">8699+</font><br/>papers</td>
+<td align="center"><b>📅 This Week</b><br/><font size="5">413</font><br/>papers</td>
+<td align="center"><b>📆 This Month</b><br/><font size="5">384</font><br/>papers</td>
+<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">8777+</font><br/>papers</td>
 </tr>
 </table>
 
-**Last Updated:** December 05, 2026
+**Last Updated:** December 06, 2026
 
 ---
 
@@ -119,7 +119,7 @@ getTodaysPapers();
 > Latest AI research papers from HuggingFace Papers, updated daily
 
 <details>
-<summary><b>1. Time to Ground: Can GUI Grounding Match Human Efficiency?</b> ⭐ 36</summary>
+<summary><b>1. Time to Ground: Can GUI Grounding Match Human Efficiency?</b> ⭐ 37</summary>
 
 <br/>
 
@@ -140,33 +140,33 @@ getTodaysPapers();
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.00725) • [📄 arXiv](https://arxiv.org/abs/2612.00725) • [📥 PDF](https://arxiv.org/pdf/2612.00725)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/r1234chen/PuzzleMixEscape)
+**💻 Code:** [⭐ Code](https://github.com/r1234chen/PuzzleMixEscape) • [⭐ Code](https://github.com/huggingface)
 
 > PuzzleMixEscape is a 3D escape-room benchmark designed for multimodal large models, featuring 94 interactive levels. Models must explore rooms from a first-person perspective, utilizing discovered clues and items to solve puzzles and ultimately es...
 
 </details>
 
 <details>
-<summary><b>3. Recurloop Transformer: Superposition Across Depth and Tokens</b> ⭐ 61</summary>
+<summary><b>3. Recurloop Transformer: Superposition Across Depth and Tokens</b> ⭐ 77</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03907) • [📄 arXiv](https://arxiv.org/abs/2612.03907) • [📥 PDF](https://arxiv.org/pdf/2612.03907)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/zgcagi/Recurloop)
+**💻 Code:** [⭐ Code](https://github.com/zgcagi/Recurloop) • [⭐ Code](https://github.com/huggingface)
 
 > Hi everyone! We are the authors of Recurloop Transformer ( arXiv:2612.03907 ) from Zhongguancun Academy, ZGCI, USTC, PKU, UCAS, and NJU. How far can we push parameter efficiency at fixed parameter count? Recurloop unifies vertical depth loops (Loo...
 
 </details>
 
 <details>
-<summary><b>4. Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</b> ⭐ 40</summary>
+<summary><b>4. Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</b> ⭐ 63</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05086) • [📄 arXiv](https://arxiv.org/abs/2612.05086) • [📥 PDF](https://arxiv.org/pdf/2612.05086)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/naver-ai/seoul-world-model-2)
+**💻 Code:** [⭐ Code](https://github.com/naver-ai/seoul-world-model-2) • [⭐ Code](https://github.com/huggingface)
 
 > “What if this district floods? Show me the areas likely to be affected.” Answering that question requires understanding the place, reasoning about the event, and choosing a viewpoint that reveals its consequences. Introducing Seoul World Model 2 (...
 
@@ -199,13 +199,13 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>7. USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</b> ⭐ 106</summary>
+<summary><b>7. USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</b> ⭐ 196</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03411) • [📄 arXiv](https://arxiv.org/abs/2612.03411) • [📥 PDF](https://arxiv.org/pdf/2612.03411)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/NVlabs/USDCraft)
+**💻 Code:** [⭐ Code](https://github.com/NVlabs/USDCraft) • [⭐ Code](https://github.com/huggingface)
 
 > 🧸 USDCraft v2 turns a photo or a text prompt into a simulation-ready everyday object, from towels, plush toys and squeeze bottles to headphones, cables and bags that combine rigid, rod, shell and volume parts in one asset. All kinds of everyday ob...
 
@@ -225,13 +225,13 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>9. Grounded Policy Learning for Computer Use Agents</b> ⭐ 3</summary>
+<summary><b>9. Grounded Policy Learning for Computer Use Agents</b> ⭐ 4</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04357) • [📄 arXiv](https://arxiv.org/abs/2612.04357) • [📥 PDF](https://arxiv.org/pdf/2612.04357)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/yanghyeonseo/GPL)
+**💻 Code:** [⭐ Code](https://github.com/yanghyeonseo/GPL) • [⭐ Code](https://github.com/huggingface)
 
 > No abstract available.
 
@@ -251,20 +251,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>11. WBench-Long: Benchmarking Interactive World Models from Minute to Hour</b> ⭐ 2</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05396) • [📄 arXiv](https://arxiv.org/abs/2612.05396) • [📥 PDF](https://arxiv.org/pdf/2612.05396)
-
-**💻 Code:** [⭐ Code](https://github.com/meituan-longcat/WBench-Long) • [⭐ Code](https://github.com/huggingface)
-
-> WBench-Long benchmarks interactive world models on continuous first-person navigation from 1 minute to 1 hour. 840 sessions over 120 scenes, across 7 duration tiers (1, 3, 5, 10, 20, 40, 60 min) Planned revisits built from inverse action sequences...
-
-</details>
-
-<details>
-<summary><b>12. Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing</b> ⭐ 0</summary>
+<summary><b>11. Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing</b> ⭐ 0</summary>
 
 <br/>
 
@@ -273,6 +260,19 @@ getTodaysPapers();
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
 > Video editing is prohibitively expensive: it inherits the heavy computational structure of video generation while adding extra cost to process the source video. Yet much of the desired content is already present in the source and need not be gener...
+
+</details>
+
+<details>
+<summary><b>12. WBench-Long: Benchmarking Interactive World Models from Minute to Hour</b> ⭐ 2</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05396) • [📄 arXiv](https://arxiv.org/abs/2612.05396) • [📥 PDF](https://arxiv.org/pdf/2612.05396)
+
+**💻 Code:** [⭐ Code](https://github.com/meituan-longcat/WBench-Long) • [⭐ Code](https://github.com/huggingface)
+
+> WBench-Long benchmarks interactive world models on continuous first-person navigation from 1 minute to 1 hour. 840 sessions over 120 scenes, across 7 duration tiers (1, 3, 5, 10, 20, 40, 60 min) Planned revisits built from inverse action sequences...
 
 </details>
 
@@ -290,33 +290,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>14. DR Tulu 2: Scaling Simulated Environments for Deep Research Agents</b> ⭐ 78</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02821) • [📄 arXiv](https://arxiv.org/abs/2612.02821v1) • [📥 PDF](https://arxiv.org/pdf/2612.02821)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/allenai/dr-tulu2)
-
-> We’re releasing DR Tulu 2, a fully open 4B deep research agent trained entirely in simulation with long-horizon RL, without live web access or teacher distillation! We introduce DR-Anything, a framework that automatically turns document collection...
-
-</details>
-
-<details>
-<summary><b>15. Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</b> ⭐ 7</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05675) • [📄 arXiv](https://arxiv.org/abs/2612.05675) • [📥 PDF](https://arxiv.org/pdf/2612.05675)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/google-research/dream-folding-bench)
-
-> The blog: https://zhengkid.github.io/dream-folding-bench/ https://zhengkid.github.io/dream-folding-bench-rna/
-
-</details>
-
-<details>
-<summary><b>16. AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition</b> ⭐ 0</summary>
+<summary><b>14. AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition</b> ⭐ 0</summary>
 
 <br/>
 
@@ -331,35 +305,46 @@ getTodaysPapers();
 </details>
 
 <details>
+<summary><b>15. DR Tulu 2: Scaling Simulated Environments for Deep Research Agents</b> ⭐ 80</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02821) • [📄 arXiv](https://arxiv.org/abs/2612.02821v1) • [📥 PDF](https://arxiv.org/pdf/2612.02821)
+
+**💻 Code:** [⭐ Code](https://github.com/allenai/dr-tulu2) • [⭐ Code](https://github.com/huggingface)
+
+> We’re releasing DR Tulu 2, a fully open 4B deep research agent trained entirely in simulation with long-horizon RL, without live web access or teacher distillation! We introduce DR-Anything, a framework that automatically turns document collection...
+
+</details>
+
+<details>
+<summary><b>16. Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</b> ⭐ 7</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05675) • [📄 arXiv](https://arxiv.org/abs/2612.05675) • [📥 PDF](https://arxiv.org/pdf/2612.05675)
+
+**💻 Code:** [⭐ Code](https://github.com/google-research/dream-folding-bench) • [⭐ Code](https://github.com/huggingface)
+
+> The blog: https://zhengkid.github.io/dream-folding-bench/ https://zhengkid.github.io/dream-folding-bench-rna/
+
+</details>
+
+<details>
 <summary><b>17. ABot-World-0.5: Reliable Physical Intelligence via Scaling</b> ⭐ 0</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05986) • [📄 arXiv](https://arxiv.org/abs/2612.05986) • [📥 PDF](https://arxiv.org/pdf/2612.05986)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/amap-cvlab/ABot-World)
+**💻 Code:** [⭐ Code](https://github.com/amap-cvlab/ABot-World) • [⭐ Code](https://github.com/huggingface)
 
 > Interactive world models shouldn't stop at visual realism—the real bar is Reliable Physical Intelligence , where every action carries an unbroken Chain of Causation into the next state. We are releasing the technical report for ABot-World-0.5 , pa...
 
 </details>
 
 <details>
-<summary><b>18. TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</b> ⭐ 10</summary>
-
-<br/>
-
-**👥 Authors:** Jia-Wang Bian, Huanyi Zheng, donydchen, lhmd, dc-walker
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04347) • [📄 arXiv](https://arxiv.org/abs/2612.04347) • [📥 PDF](https://arxiv.org/pdf/2612.04347)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/aim-uofa/TTT-Drive)
-
-> We present TTT-Drive , a feed-forward framework for long-horizon dynamic urban scene reconstruction using Test-Time Training (TTT) scene memory. Key highlights: Local-to-Global TTT Scene Memory : Consolidates synchronized multi-camera views locall...
-
-</details>
-
-<details>
-<summary><b>19. SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding</b> ⭐ 0</summary>
+<summary><b>18. SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding</b> ⭐ 0</summary>
 
 <br/>
 
@@ -372,33 +357,76 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>20. Compatible Multimodal Continual Learning Across Model Upgrades</b> ⭐ 15</summary>
+<summary><b>19. Compatible Multimodal Continual Learning Across Model Upgrades</b> ⭐ 15</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05233) • [📄 arXiv](https://arxiv.org/abs/2612.05233) • [📥 PDF](https://arxiv.org/pdf/2612.05233)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/marco-garosi/CoBe)
+**💻 Code:** [⭐ Code](https://github.com/marco-garosi/CoBe) • [⭐ Code](https://github.com/huggingface)
 
 > Your continual learner shouldn't be stuck on last year's base model. 🔄 MLLMs get better every few months, but CL systems are usually tied to the backbone they started with. Swapping in a newer model normally means losing everything the old one lea...
 
 </details>
 
 <details>
-<summary><b>21. CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning</b> ⭐ 56</summary>
+<summary><b>20. TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</b> ⭐ 10</summary>
+
+<br/>
+
+**👥 Authors:** Jia-Wang Bian, Huanyi Zheng, donydchen, lhmd, dc-walker
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04347) • [📄 arXiv](https://arxiv.org/abs/2612.04347) • [📥 PDF](https://arxiv.org/pdf/2612.04347)
+
+**💻 Code:** [⭐ Code](https://github.com/aim-uofa/TTT-Drive) • [⭐ Code](https://github.com/huggingface)
+
+> We present TTT-Drive , a feed-forward framework for long-horizon dynamic urban scene reconstruction using Test-Time Training (TTT) scene memory. Key highlights: Local-to-Global TTT Scene Memory : Consolidates synchronized multi-camera views locall...
+
+</details>
+
+<details>
+<summary><b>21. RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine</b> ⭐ 3</summary>
+
+<br/>
+
+**👥 Authors:** Or Litany, Tomer Borreda, Tzofi Klinghoffer, meravkeidar
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05501) • [📄 arXiv](https://arxiv.org/abs/2612.05501) • [📥 PDF](https://arxiv.org/pdf/2612.05501)
+
+**💻 Code:** [⭐ Code](https://github.com/RadGB/RadGB) • [⭐ Code](https://github.com/huggingface)
+
+> RadGB is the first generative model of joint camera and radar driving videos. Describe a scene with 3D boxes over time, an ego path, a caption, and optionally camera frames, and RadGB generates both sensors. The radar stays tied to the scene at ni...
+
+</details>
+
+<details>
+<summary><b>22. Programmatic Multimodal Memory: Learning to Read Long Videos with Code</b> ⭐ 21</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.41408) • [📄 arXiv](https://arxiv.org/abs/2611.41408) • [📥 PDF](https://arxiv.org/pdf/2611.41408)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Shadow-Weave/PMM)
+
+> PMM keeps a timestamped caption memory of a long video, from 10 s up to 1 h, and a trained 9B model reads it by writing Python, looking at raw frames only when the captions are not enough. After SFT and RL, PMM-9B gains 12.1 points over its zero-s...
+
+</details>
+
+<details>
+<summary><b>23. CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning</b> ⭐ 61</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.40817) • [📄 arXiv](https://arxiv.org/abs/2611.40817) • [📥 PDF](https://arxiv.org/pdf/2611.40817)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Skywalker-yqz/CodingDINO)
+**💻 Code:** [⭐ Code](https://github.com/Skywalker-yqz/CodingDINO) • [⭐ Code](https://github.com/huggingface)
 
 > Can we reverse-engineer the pretraining recipes behind GPT-6 Astra and Fable? What gives these frontier models their emerging capabilities in robotics? 🥳 CodingDINO is our first step toward answering those questions. CodingDINO: Learning to Repres...
 
 </details>
 
 <details>
-<summary><b>22. PixelProof: Visual Question Generation through Forward-Inverse Agreement</b> ⭐ 5</summary>
+<summary><b>24. PixelProof: Visual Question Generation through Forward-Inverse Agreement</b> ⭐ 5</summary>
 
 <br/>
 
@@ -413,48 +441,46 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>23. Programmatic Multimodal Memory: Learning to Read Long Videos with Code</b> ⭐ 17</summary>
+<summary><b>25. LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</b> ⭐ 12</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.41408) • [📄 arXiv](https://arxiv.org/abs/2611.41408) • [📥 PDF](https://arxiv.org/pdf/2611.41408)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06318) • [📄 arXiv](https://arxiv.org/abs/2612.06318) • [📥 PDF](https://arxiv.org/pdf/2612.06318)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Shadow-Weave/PMM)
+**💻 Code:** [⭐ Code](https://github.com/samynhn/LiteCa) • [⭐ Code](https://github.com/huggingface)
 
-> PMM keeps a timestamped caption memory of a long video, from 10 s up to 1 h, and a trained 9B model reads it by writing Python, looking at raw frames only when the captions are not enough. After SFT and RL, PMM-9B gains 12.1 points over its zero-s...
+> Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation f...
 
 </details>
 
 <details>
-<summary><b>24. RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine</b> ⭐ 2</summary>
+<summary><b>26. Probabilistic Transformers for Generative Models</b> ⭐ 5</summary>
 
 <br/>
 
-**👥 Authors:** Or Litany, Tomer Borreda, Tzofi Klinghoffer, meravkeidar
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05810) • [📄 arXiv](https://arxiv.org/abs/2612.05810) • [📥 PDF](https://arxiv.org/pdf/2612.05810)
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05501) • [📄 arXiv](https://arxiv.org/abs/2612.05501) • [📥 PDF](https://arxiv.org/pdf/2612.05501)
+**💻 Code:** [⭐ Code](https://github.com/Hleephilip/ProbFormer_public) • [⭐ Code](https://github.com/huggingface)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/RadGB/RadGB)
-
-> RadGB is the first generative model of joint camera and radar driving videos. Describe a scene with 3D boxes over time, an ego path, a caption, and optionally camera frames, and RadGB generates both sensors. The radar stays tied to the scene at ni...
+> We’re changing the Transformer paradigm. Transformers never let you know whether the output is certain. Ours can. Enter Probabilistic Transformers ( ProbFormer ). No training required. Your Transformer can now track token-level uncertainty and use...
 
 </details>
 
 <details>
-<summary><b>25. Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models</b> ⭐ 2</summary>
+<summary><b>27. Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models</b> ⭐ 2</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.38866) • [📄 arXiv](https://arxiv.org/abs/2611.38866) • [📥 PDF](https://arxiv.org/pdf/2611.38866)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/naver-ai/ReadPoint)
+**💻 Code:** [⭐ Code](https://github.com/naver-ai/ReadPoint) • [⭐ Code](https://github.com/huggingface)
 
 > VLMs point at things by writing a coordinate, one digit at a time. This is slow, and the answer comes with no sense of how sure the model is. This work reads the digits instead of waiting for them. The core idea is that each digit is a choice amon...
 
 </details>
 
 <details>
-<summary><b>26. Native Autoregressive Few-step Video Diffusion Model</b> ⭐ 21</summary>
+<summary><b>28. Native Autoregressive Few-step Video Diffusion Model</b> ⭐ 21</summary>
 
 <br/>
 
@@ -462,53 +488,55 @@ getTodaysPapers();
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04334) • [📄 arXiv](https://arxiv.org/abs/2612.04334) • [📥 PDF](https://arxiv.org/pdf/2612.04334)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/CIntellifusion/Native-AR-Video)
+**💻 Code:** [⭐ Code](https://github.com/CIntellifusion/Native-AR-Video) • [⭐ Code](https://github.com/huggingface)
 
 > 𝐖𝐡𝐚𝐭 𝐢𝐟 causal video models never needed bidirectional video pretraining? Meet 𝐍𝐀𝐑, the first complete native AR video pipeline from pretraining to few-step distillation.
 
 </details>
 
 <details>
-<summary><b>27. LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</b> ⭐ 10</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06318) • [📄 arXiv](https://arxiv.org/abs/2612.06318) • [📥 PDF](https://arxiv.org/pdf/2612.06318)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/samynhn/LiteCa)
-
-> Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation f...
-
-</details>
-
-<details>
-<summary><b>28. Probabilistic Transformers for Generative Models</b> ⭐ 2</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05810) • [📄 arXiv](https://arxiv.org/abs/2612.05810) • [📥 PDF](https://arxiv.org/pdf/2612.05810)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Hleephilip/ProbFormer_public)
-
-> We’re changing the Transformer paradigm. Transformers never let you know whether the output is certain. Ours can. Enter Probabilistic Transformers ( ProbFormer ). No training required. Your Transformer can now track token-level uncertainty and use...
-
-</details>
-
-<details>
-<summary><b>29. TensorLean: Formal Verification of Production GPU Kernels</b> ⭐ 229</summary>
+<summary><b>29. TensorLean: Formal Verification of Production GPU Kernels</b> ⭐ 245</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05654) • [📄 arXiv](https://arxiv.org/abs/2612.05654) • [📥 PDF](https://arxiv.org/pdf/2612.05654)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/TensorLean/TensorLean)
+**💻 Code:** [⭐ Code](https://github.com/TensorLean/TensorLean) • [⭐ Code](https://github.com/huggingface)
 
 > GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch co...
 
 </details>
 
 <details>
-<summary><b>30. ZoomLynx: Learning to Zoom In on What Matters</b> ⭐ 8</summary>
+<summary><b>30. TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute</b> ⭐ 5</summary>
+
+<br/>
+
+**👥 Authors:** Akshay Nambi, Justin Chih-Yao Chen, Runchu Tian, Joykirat Singh, Zaid Khan
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04874) • [📄 arXiv](https://arxiv.org/abs/2612.04874) • [📥 PDF](https://arxiv.org/pdf/2612.04874)
+
+**💻 Code:** [⭐ Code](https://github.com/joykirat18/Tmin) • [⭐ Code](https://github.com/huggingface)
+
+> An open RL recipe for terminal-agent post-training that can improve Qwen3.5-4B and Qwen3.6-27B on academic compute that allows us to study reward hacking during terminal agent RL.
+
+</details>
+
+<details>
+<summary><b>31. Variable-size Discovery and Representation of Atomic Propositions</b> ⭐ 7</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04123) • [📄 arXiv](https://arxiv.org/abs/2612.04123) • [📥 PDF](https://arxiv.org/pdf/2612.04123)
+
+**💻 Code:** [⭐ Code](https://github.com/SapienzaNLP/APE) • [⭐ Code](https://github.com/huggingface)
+
+> APE is a 40M parameters model that turns a sentence into a variable-size set of embeddings , each corresponding to one identified atomic proposition . It does so in a single forward pass using a small decoder with learned query vectors attending o...
+
+</details>
+
+<details>
+<summary><b>32. ZoomLynx: Learning to Zoom In on What Matters</b> ⭐ 8</summary>
 
 <br/>
 
@@ -521,48 +549,20 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>31. What and Where: Side-Decoupled Language-Image Pre-Training</b> ⭐ 28</summary>
+<summary><b>33. What and Where: Side-Decoupled Language-Image Pre-Training</b> ⭐ 47</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02243) • [📄 arXiv](https://arxiv.org/abs/2612.02243) • [📥 PDF](https://arxiv.org/pdf/2612.02243)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/hku-sail/SdLIP)
+**💻 Code:** [⭐ Code](https://github.com/hku-sail/SdLIP) • [⭐ Code](https://github.com/huggingface)
 
 > SdLIP, a vision encoder that decouples visual representation into composer tokens for semantic inforamtion ("what") and patch tokens for spatial inforamtion ("where") — two token pathways, one visual representation. With the same controlled traini...
 
 </details>
 
 <details>
-<summary><b>32. Variable-size Discovery and Representation of Atomic Propositions</b> ⭐ 7</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04123) • [📄 arXiv](https://arxiv.org/abs/2612.04123) • [📥 PDF](https://arxiv.org/pdf/2612.04123)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/SapienzaNLP/APE)
-
-> APE is a 40M parameters model that turns a sentence into a variable-size set of embeddings , each corresponding to one identified atomic proposition . It does so in a single forward pass using a small decoder with learned query vectors attending o...
-
-</details>
-
-<details>
-<summary><b>33. TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute</b> ⭐ 0</summary>
-
-<br/>
-
-**👥 Authors:** Akshay Nambi, Justin Chih-Yao Chen, Runchu Tian, Joykirat Singh, Zaid Khan
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04874) • [📄 arXiv](https://arxiv.org/abs/2612.04874) • [📥 PDF](https://arxiv.org/pdf/2612.04874)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/joykirat18/Tmin)
-
-> An open RL recipe for terminal-agent post-training that can improve Qwen3.5-4B and Qwen3.6-27B on academic compute that allows us to study reward hacking during terminal agent RL.
-
-</details>
-
-<details>
-<summary><b>34. Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</b> ⭐ 60</summary>
+<summary><b>34. Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</b> ⭐ 65</summary>
 
 <br/>
 
@@ -575,20 +575,48 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>35. Diffusion-Based View Synthesis Revisited</b> ⭐ 58</summary>
+<summary><b>35. Diffusion-Based View Synthesis Revisited</b> ⭐ 88</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06207) • [📄 arXiv](https://arxiv.org/abs/2612.06207alphaXiv) • [📥 PDF](https://arxiv.org/pdf/2612.06207)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/phai-lab/ViewNext)
+**💻 Code:** [⭐ Code](https://github.com/phai-lab/ViewNext) • [⭐ Code](https://github.com/huggingface)
 
 > 🎬✨ ViewNeXt is now open-source! Using diffusion models for NVS task has been a popular topic in the CV community for a long time, yet few works quantitatively analyze what we are actually leveraging from pretrained models. We hope ViewNeXt offers ...
 
 </details>
 
 <details>
-<summary><b>36. Rethinking Text Simplification Evaluation as Preference Learning</b> ⭐ 2</summary>
+<summary><b>36. NetHack+: A Configurable Environment for Long-Horizon Agent Research</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Seth Karten, Alex L. Zhang, Jonathan Liu
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06161) • [📄 arXiv](https://arxiv.org/abs/2612.06161) • [📥 PDF](https://arxiv.org/pdf/2612.06161)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Nethack+ and Prime-Agent-Explore
+
+</details>
+
+<details>
+<summary><b>37. Towards Training Your Language Flow Model from Scratch</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06003) • [📄 arXiv](https://arxiv.org/abs/2612.06003) • [📥 PDF](https://arxiv.org/pdf/2612.06003)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Glad to see BFL going into novel directions and not being stagnant :)
+
+</details>
+
+<details>
+<summary><b>38. Rethinking Text Simplification Evaluation as Preference Learning</b> ⭐ 2</summary>
 
 <br/>
 
@@ -596,27 +624,55 @@ getTodaysPapers();
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06254) • [📄 arXiv](https://arxiv.org/abs/2612.06254) • [📥 PDF](https://arxiv.org/pdf/2612.06254)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/michelepapucci/simple-score)
+**💻 Code:** [⭐ Code](https://github.com/michelepapucci/simple-score) • [⭐ Code](https://github.com/huggingface)
 
 > Accepted at Findings of EACL 2027
 
 </details>
 
 <details>
-<summary><b>37. SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</b> ⭐ 581</summary>
+<summary><b>39. SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</b> ⭐ 584</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06090) • [📄 arXiv](https://arxiv.org/abs/2612.06090) • [📥 PDF](https://arxiv.org/pdf/2612.06090)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
+**💻 Code:** [⭐ Code](https://github.com/Sage-PhysicalAI/SageVLA-A-series) • [⭐ Code](https://github.com/huggingface)
 
 > SageVLA-A2 is an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one vision-language backbone, SageVLA-A2 models long visual history, structured text reasoning (Memory, Scene, and Subtask), future images, ...
 
 </details>
 
 <details>
-<summary><b>38. Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</b> ⭐ 603</summary>
+<summary><b>40. Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World</b> ⭐ 1</summary>
+
+<br/>
+
+**👥 Authors:** Liang Fan, Li Luo, Gaohui Liang, Peiwei Lin, RyanYC
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.41695) • [📄 arXiv](https://arxiv.org/abs/2611.41695) • [📥 PDF](https://arxiv.org/pdf/2611.41695)
+
+**💻 Code:** [⭐ Code](https://github.com/RunyuChen/Dynamics-Claw) • [⭐ Code](https://github.com/huggingface)
+
+> Where is the cable now if it stayed inside a pouch that moved from the desk to the shelf? Dynamics-Claw follows changes like this in streaming first-person video, even when the object leaves the camera's view. A 4D state graph connects persistent ...
+
+</details>
+
+<details>
+<summary><b>41. Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing</b> ⭐ 29</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.32562) • [📄 arXiv](https://arxiv.org/abs/2611.32562) • [📥 PDF](https://arxiv.org/pdf/2611.32562)
+
+**💻 Code:** [⭐ Code](https://github.com/FofGofx/sol3) • [⭐ Code](https://github.com/huggingface)
+
+> Sol³ is a training-free sparse attention method for video diffusion models. It uses block relevance and variation in keys and values to decide where a block-level approximation is sufficient. For blocks that need a closer look, Sol³ selects indivi...
+
+</details>
+
+<details>
+<summary><b>42. Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</b> ⭐ 653</summary>
 
 <br/>
 
@@ -631,67 +687,13 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>39. Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World</b> ⭐ 1</summary>
-
-<br/>
-
-**👥 Authors:** Liang Fan, Li Luo, Gaohui Liang, Peiwei Lin, RyanYC
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.41695) • [📄 arXiv](https://arxiv.org/abs/2611.41695) • [📥 PDF](https://arxiv.org/pdf/2611.41695)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/RunyuChen/Dynamics-Claw)
-
-> Where is the cable now if it stayed inside a pouch that moved from the desk to the shelf? Dynamics-Claw follows changes like this in streaming first-person video, even when the object leaves the camera's view. A 4D state graph connects persistent ...
-
-</details>
-
-<details>
-<summary><b>40. Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing</b> ⭐ 28</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.32562) • [📄 arXiv](https://arxiv.org/abs/2611.32562) • [📥 PDF](https://arxiv.org/pdf/2611.32562)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/FofGofx/sol3)
-
-> Sol³ is a training-free sparse attention method for video diffusion models. It uses block relevance and variation in keys and values to decide where a block-level approximation is sufficient. For blocks that need a closer look, Sol³ selects indivi...
-
-</details>
-
-<details>
-<summary><b>41. Towards Training Your Language Flow Model from Scratch</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06003) • [📄 arXiv](https://arxiv.org/abs/2612.06003) • [📥 PDF](https://arxiv.org/pdf/2612.06003)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface)
-
-> Glad to see BFL going into novel directions and not being stagnant :)
-
-</details>
-
-<details>
-<summary><b>42. Self-Reinforcing Creativity in Diffusion Generative Models</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06302) • [📄 arXiv](https://arxiv.org/abs/2612.06302) • [📥 PDF](https://arxiv.org/pdf/2612.06302)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface)
-
-> Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In...
-
-</details>
-
-<details>
-<summary><b>43. Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours</b> ⭐ 3</summary>
+<summary><b>43. Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours</b> ⭐ 7</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06312) • [📄 arXiv](https://arxiv.org/abs/2612.06312) • [📥 PDF](https://arxiv.org/pdf/2612.06312)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/PLAN-Lab/WDDQ)
+**💻 Code:** [⭐ Code](https://github.com/PLAN-Lab/WDDQ) • [⭐ Code](https://github.com/huggingface)
 
 > TL;DR: We train an expressive, action-controllable world model from scratch in under 50 GPU hours on a single GH200 , with no pretrained video model and no privileged game-engine state. ⚡ WDDQ ( W orld D iffusion D one Q uick) generates Minecraft ...
 
@@ -711,48 +713,33 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>45. NetHack+: A Configurable Environment for Long-Horizon Agent Research</b> ⭐ 0</summary>
+<summary><b>45. Self-Reinforcing Creativity in Diffusion Generative Models</b> ⭐ 0</summary>
 
 <br/>
 
-**👥 Authors:** Seth Karten, Alex L. Zhang, Jonathan Liu
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06161) • [📄 arXiv](https://arxiv.org/abs/2612.06161) • [📥 PDF](https://arxiv.org/pdf/2612.06161)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06302) • [📄 arXiv](https://arxiv.org/abs/2612.06302) • [📥 PDF](https://arxiv.org/pdf/2612.06302)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> Nethack+ and Prime-Agent-Explore
+> Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In...
 
 </details>
 
 <details>
-<summary><b>46. ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06314) • [📄 arXiv](https://arxiv.org/abs/2612.06314) • [📥 PDF](https://arxiv.org/pdf/2612.06314)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface)
-
-> Higher-resolution images typically mean more visual tokens and more expensive diffusion transformers. ScaleTok studies how quickly that token budget actually needs to grow. A controlled comparison across image geometries. Using Continuous Aspect-A...
-
-</details>
-
-<details>
-<summary><b>47. InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning</b> ⭐ 35</summary>
+<summary><b>46. InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning</b> ⭐ 37</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04415) • [📄 arXiv](https://arxiv.org/abs/2612.04415) • [📥 PDF](https://arxiv.org/pdf/2612.04415)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/InSync-robotics/InSync)
+**💻 Code:** [⭐ Code](https://github.com/InSync-robotics/InSync) • [⭐ Code](https://github.com/huggingface)
 
 > Modern agentic robotics combines System 2 (slow reasoning) and System 1 (fast execution). Yet the two often fall out of sync, with planners issuing commands inconsistent with the evolving world state as System 1 executes actions. InSync trains Sys...
 
 </details>
 
 <details>
-<summary><b>48. KnowinAgent-for-RoboDojo Technical Report</b> ⭐ 11</summary>
+<summary><b>47. KnowinAgent-for-RoboDojo Technical Report</b> ⭐ 11</summary>
 
 <br/>
 
@@ -760,14 +747,40 @@ getTodaysPapers();
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.01893) • [📄 arXiv](https://arxiv.org/abs/2612.01893) • [📥 PDF](https://arxiv.org/pdf/2612.01893)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
+**💻 Code:** [⭐ Code](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo) • [⭐ Code](https://github.com/huggingface)
 
 > We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python progr...
 
 </details>
 
 <details>
-<summary><b>49. EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents</b> ⭐ 0</summary>
+<summary><b>48. Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild</b> ⭐ 2</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.33145) • [📄 arXiv](https://arxiv.org/abs/2611.33145) • [📥 PDF](https://arxiv.org/pdf/2611.33145)
+
+**💻 Code:** [⭐ Code](https://github.com/dyfcalid/Lost-on-Campus) • [⭐ Code](https://github.com/huggingface)
+
+> Lost-on-campus is a benchmark for embodied spatial reasoning of VLMs in large-scale real-world outdoor 3DGS environments, which unifies closed-loop interactive navigation with diagnostic QA to probe six fundamental spatial reasoning capabilities.
+
+</details>
+
+<details>
+<summary><b>49. Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning</b> ⭐ 2</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.40308) • [📄 arXiv](https://arxiv.org/abs/2611.40308) • [📥 PDF](https://arxiv.org/pdf/2611.40308)
+
+**💻 Code:** [⭐ Code](https://github.com/Zhangzhen258/ViDeR) • [⭐ Code](https://github.com/huggingface)
+
+> Two vision-language model responses can give the same answer while relying on different evidence. ViDeR gives them different rewards by masking the image regions each response attends to and measuring how much less likely its reasoning becomes. Us...
+
+</details>
+
+<details>
+<summary><b>50. EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents</b> ⭐ 0</summary>
 
 <br/>
 
@@ -780,7 +793,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>50. DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator</b> ⭐ 2</summary>
+<summary><b>51. DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator</b> ⭐ 4</summary>
 
 <br/>
 
@@ -793,7 +806,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>51. LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models</b> ⭐ 0</summary>
+<summary><b>52. LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models</b> ⭐ 0</summary>
 
 <br/>
 
@@ -806,169 +819,46 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>52. Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning</b> ⭐ 1</summary>
+<summary><b>53. Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning</b> ⭐ 1</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06293) • [📄 arXiv](https://arxiv.org/abs/2612.06293) • [📥 PDF](https://arxiv.org/pdf/2612.06293)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/insait-institute/halotok)
+**💻 Code:** [⭐ Code](https://github.com/insait-institute/halotok) • [⭐ Code](https://github.com/huggingface)
 
 > Not all tokens in a VLM are worth seeing, and we narrow down which ones you can get rid of in object centric VQA tasks!
 
 </details>
 
 <details>
-<summary><b>53. DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR</b> ⭐ 21</summary>
+<summary><b>54. DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR</b> ⭐ 21</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04814) • [📄 arXiv](https://arxiv.org/abs/2612.04814) • [📥 PDF](https://arxiv.org/pdf/2612.04814)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/apple-aiml-research/ml-dStreamer)
+**💻 Code:** [⭐ Code](https://github.com/apple-aiml-research/ml-dStreamer) • [⭐ Code](https://github.com/huggingface)
 
 > The problem. Speculative decoding is hard to make work in the settings where generation is most expensive: High-throughput serving. At large batch sizes, the drafter's compute and its separate draft KV cache compete with the target for the same GP...
 
 </details>
 
 <details>
-<summary><b>54. GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games</b> ⭐ 1</summary>
+<summary><b>55. ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?</b> ⭐ 0</summary>
 
 <br/>
 
-**👥 Authors:** Qizhi Pei, Tianyao Cai, Zonglin Li, Zhenyu Wu, xrose
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05164) • [📄 arXiv](https://arxiv.org/abs/2612.05164) • [📥 PDF](https://arxiv.org/pdf/2612.05164)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/xrose3159/GameStation)
-
-> We introduce GameStation, a benchmark for fine-grained evaluation of multimodal agents on long-horizon tasks in modern video games. It comprises 130 tasks across nine games covering puzzle and spatial reasoning, strategic planning, compositional e...
-
-</details>
-
-<details>
-<summary><b>55. IPE: Inverse Physics Engine for Video</b> ⭐ 3</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06280) • [📄 arXiv](https://arxiv.org/abs/2612.06280) • [📥 PDF](https://arxiv.org/pdf/2612.06280)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/phai-lab/IPE)
-
-> Recent works like VGGT-Omega and LingBot-Map have pushed real-world geometry understanding forward, yet physics understanding still feels like a missing piece. ⚙️ To tackle this, we built IPE with a dual-branch Bayesian architecture: an appearance...
-
-</details>
-
-<details>
-<summary><b>56. Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild</b> ⭐ 2</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.33145) • [📄 arXiv](https://arxiv.org/abs/2611.33145) • [📥 PDF](https://arxiv.org/pdf/2611.33145)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/dyfcalid/Lost-on-Campus)
-
-> Lost-on-campus is a benchmark for embodied spatial reasoning of VLMs in large-scale real-world outdoor 3DGS environments, which unifies closed-loop interactive navigation with diagnostic QA to probe six fundamental spatial reasoning capabilities.
-
-</details>
-
-<details>
-<summary><b>57. Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω</b> ⭐ 2</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03699) • [📄 arXiv](https://arxiv.org/abs/2612.03699) • [📥 PDF](https://arxiv.org/pdf/2612.03699)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/shamangary/lpegs)
-
-> Matching the scene can miss a change in robot state. A gripper can move while the table and background still match across cameras. Dense matching methods such as RoMa-Ω can find many valid correspondences on that static background, and geometry-ba...
-
-</details>
-
-<details>
-<summary><b>58. From Intervention to Skill: Evolving Small--large Language Model Collaboration</b> ⭐ 1</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05100) • [📄 arXiv](https://arxiv.org/abs/2612.05100) • [📥 PDF](https://arxiv.org/pdf/2612.05100)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/ModalityDance/I2S)
-
-> We introduce Intervention-to-Skill (I2S), which turns execution-supported large-model interventions into reusable procedural skills for small–large language model collaboration. Skills persist across tasks and evolve with new evidence, while both ...
-
-</details>
-
-<details>
-<summary><b>59. Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning</b> ⭐ 2</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.40308) • [📄 arXiv](https://arxiv.org/abs/2611.40308) • [📥 PDF](https://arxiv.org/pdf/2611.40308)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Zhangzhen258/ViDeR)
-
-> Two vision-language model responses can give the same answer while relying on different evidence. ViDeR gives them different rewards by masking the image regions each response attends to and measuring how much less likely its reasoning becomes. Us...
-
-</details>
-
-<details>
-<summary><b>60. PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02329) • [📄 arXiv](https://arxiv.org/abs/2612.02329) • [📥 PDF](https://arxiv.org/pdf/2612.02329)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06314) • [📄 arXiv](https://arxiv.org/abs/2612.06314) • [📥 PDF](https://arxiv.org/pdf/2612.06314)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> 🔥 PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation 🔥 Coding agents boost hand-object interaction video generation with better physics .
+> Higher-resolution images typically mean more visual tokens and more expensive diffusion transformers. ScaleTok studies how quickly that token budget actually needs to grow. A controlled comparison across image geometries. Using Continuous Aspect-A...
 
 </details>
 
 <details>
-<summary><b>61. D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis</b> ⭐ 0</summary>
-
-<br/>
-
-**👥 Authors:** Changda Zhou, Tingquan Gao, Cheng Cui, Yongkun Du, Jiyu Zhuang
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03383) • [📄 arXiv](https://arxiv.org/abs/2612.03383) • [📥 PDF](https://arxiv.org/pdf/2612.03383)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface)
-
-> D2RO, a hierarchical dual-relation framework on a purely visual, query-based analyzer: it jointly predicts both relations from shared element queries and coordinates local paths with global order via a Successor-to-Relative (S2R) module, while a f...
-
-</details>
-
-<details>
-<summary><b>62. Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech</b> ⭐ 8</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05410) • [📄 arXiv](https://arxiv.org/abs/2612.05410) • [📥 PDF](https://arxiv.org/pdf/2612.05410)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Manifestro/caesura)
-
-> Author here. Caesura learns to speak before it learns to read. A 515M speech LM is first pretrained on ~96k hours of conversational audio with no text, then fine-tuned as TTS on 7k hours of transcribed speech. Every new input starts at zero, so fi...
-
-</details>
-
-<details>
-<summary><b>63. Native Draft Architectures for Speculative Decoding in the Coding Era</b> ⭐ 2</summary>
-
-<br/>
-
-**👥 Authors:** Weiran Huang, Hoyant-Su
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05048) • [📄 arXiv](https://arxiv.org/abs/2612.05048) • [📥 PDF](https://arxiv.org/pdf/2612.05048)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Hoyant-Su/Spancast)
-
-> This is an automated message from the Librarian Bot . I found the following papers similar to this paper. The following papers were recommended by the Semantic Scholar API ChainFlow: Few-Step Latent Flow Matching for Speculative Decoding (2026) DM...
-
-</details>
-
-<details>
-<summary><b>64. Copanion: Towards a Trustworthy Autonomous Research Agent</b> ⭐ 0</summary>
+<summary><b>56. Copanion: Towards a Trustworthy Autonomous Research Agent</b> ⭐ 0</summary>
 
 <br/>
 
@@ -983,48 +873,20 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>65. Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal</b> ⭐ 8</summary>
+<summary><b>57. IPE: Inverse Physics Engine for Video</b> ⭐ 3</summary>
 
 <br/>
 
-**👥 Authors:** Hanqi Liu, Jiaming Zuo, Kailai Zhou, Youwei Pang, Tao Liu
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06280) • [📄 arXiv](https://arxiv.org/abs/2612.06280) • [📥 PDF](https://arxiv.org/pdf/2612.06280)
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2610.10703) • [📄 arXiv](https://arxiv.org/abs/2610.10703) • [📥 PDF](https://arxiv.org/pdf/2610.10703)
+**💻 Code:** [⭐ Code](https://github.com/phai-lab/IPE) • [⭐ Code](https://github.com/huggingface)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/NTU-AI4X/OcuFlow)
-
-> We are excited to introduce OcuBench and OcuFlow , our latest work on eyeglass reflection removal! OcuBench is a multi-source benchmark comprising: 10,280 controllable synthetic image pairs. 732 real-input pseudo-pairs. 458 independent real-world ...
+> Recent works like VGGT-Omega and LingBot-Map have pushed real-world geometry understanding forward, yet physics understanding still feels like a missing piece. ⚙️ To tackle this, we built IPE with a dual-branch Bayesian architecture: an appearance...
 
 </details>
 
 <details>
-<summary><b>66. ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments</b> ⭐ 17</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02599) • [📄 arXiv](https://arxiv.org/abs/2612.02599) • [📥 PDF](https://arxiv.org/pdf/2612.02599)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/nicolasugrinovic/ARC3D)
-
-> ARC3D is a harness that drives an LLM agent to reconstruct driving scenes from multi-view video and LiDAR as complete 3D environments, decomposed into separate, editable objects. On nuScenes, KITTI-360 and SS3DM, it has no invalid vehicle contacts...
-
-</details>
-
-<details>
-<summary><b>67. SkillVec: Extracting Composable Skills via Weight-Space Editing</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02295) • [📄 arXiv](https://arxiv.org/abs/2612.02295) • [📥 PDF](https://arxiv.org/pdf/2612.02295)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Rituraj003/SkillVec)
-
-> SkillVec works by performing "weight-space editing" to transform LoRA adapters into composable skill vectors.
-
-</details>
-
-<details>
-<summary><b>68. SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging</b> ⭐ 7</summary>
+<summary><b>58. SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging</b> ⭐ 7</summary>
 
 <br/>
 
@@ -1037,35 +899,33 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>69. Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex</b> ⭐ 7</summary>
+<summary><b>59. Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω</b> ⭐ 3</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.36740) • [📄 arXiv](https://arxiv.org/abs/2611.36740) • [📥 PDF](https://arxiv.org/pdf/2611.36740)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03699) • [📄 arXiv](https://arxiv.org/abs/2612.03699) • [📥 PDF](https://arxiv.org/pdf/2612.03699)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/epflneuroailab/multimodal-brain-scaling)
+**💻 Code:** [⭐ Code](https://github.com/shamangary/lpegs) • [⭐ Code](https://github.com/huggingface)
 
-> This is an automated message from the Librarian Bot . I found the following papers similar to this paper. The following papers were recommended by the Semantic Scholar API Training and Scaling Compute-Optimal Physiological Waveform Foundation Mode...
+> Matching the scene can miss a change in robot state. A gripper can move while the table and background still match across cameras. Dense matching methods such as RoMa-Ω can find many valid correspondences on that static background, and geometry-ba...
 
 </details>
 
 <details>
-<summary><b>70. A possible path towards intelligence</b> ⭐ 0</summary>
+<summary><b>60. From Intervention to Skill: Evolving Small--large Language Model Collaboration</b> ⭐ 1</summary>
 
 <br/>
 
-**👥 Authors:** Karl Jansen, M. Cristina Diamantini, Tobias Hartung, catrugenberger
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05100) • [📄 arXiv](https://arxiv.org/abs/2612.05100) • [📥 PDF](https://arxiv.org/pdf/2612.05100)
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02533) • [📄 arXiv](https://arxiv.org/abs/2612.02533) • [📥 PDF](https://arxiv.org/pdf/2612.02533)
+**💻 Code:** [⭐ Code](https://github.com/ModalityDance/I2S) • [⭐ Code](https://github.com/huggingface)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface)
-
-> We ask the question of what enables intelligence to go beyond interpolation and make conceptual leaps, like Newton realizing that the same law governs the motion of the Moon and the fall of a stone. We propose that the key lies in structural criti...
+> We introduce Intervention-to-Skill (I2S), which turns execution-supported large-model interventions into reusable procedural skills for small–large language model collaboration. Skills persist across tasks and evolve with new evidence, while both ...
 
 </details>
 
 <details>
-<summary><b>71. Nostos: Towards Place Permanence in Interactive World Generation</b> ⭐ 2</summary>
+<summary><b>61. Nostos: Towards Place Permanence in Interactive World Generation</b> ⭐ 3</summary>
 
 <br/>
 
@@ -1080,7 +940,91 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>72. SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees</b> ⭐ 0</summary>
+<summary><b>62. Complete3D: Unified 3D Scene Reconstruction and Completion</b> ⭐ 10</summary>
+
+<br/>
+
+**👥 Authors:** James M. Rehg, Xiang Li, Jieyu Zhang, Weikai Huang, wwwwzr409
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03578) • [📄 arXiv](https://arxiv.org/abs/2612.03578) • [📥 PDF](https://arxiv.org/pdf/2612.03578)
+
+**💻 Code:** [⭐ Code](https://github.com/Ziruiwang409/Complete3D) • [⭐ Code](https://github.com/huggingface)
+
+> 🚀 Excited to introduce Complete3D, a unified framework for faithful 3D scene reconstruction and completion from incomplete real-world observations. Beyond 3D reconstruction, we demonstrate its applications in laser scan completion and embodied nav...
+
+</details>
+
+<details>
+<summary><b>63. Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech</b> ⭐ 8</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05410) • [📄 arXiv](https://arxiv.org/abs/2612.05410) • [📥 PDF](https://arxiv.org/pdf/2612.05410)
+
+**💻 Code:** [⭐ Code](https://github.com/Manifestro/caesura) • [⭐ Code](https://github.com/huggingface)
+
+> Author here. Caesura learns to speak before it learns to read. A 515M speech LM is first pretrained on ~96k hours of conversational audio with no text, then fine-tuned as TTS on 7k hours of transcribed speech. Every new input starts at zero, so fi...
+
+</details>
+
+<details>
+<summary><b>64. Native Draft Architectures for Speculative Decoding in the Coding Era</b> ⭐ 2</summary>
+
+<br/>
+
+**👥 Authors:** Weiran Huang, Hoyant-Su
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05048) • [📄 arXiv](https://arxiv.org/abs/2612.05048) • [📥 PDF](https://arxiv.org/pdf/2612.05048)
+
+**💻 Code:** [⭐ Code](https://github.com/Hoyant-Su/Spancast) • [⭐ Code](https://github.com/huggingface)
+
+> This is an automated message from the Librarian Bot . I found the following papers similar to this paper. The following papers were recommended by the Semantic Scholar API ChainFlow: Few-Step Latent Flow Matching for Speculative Decoding (2026) DM...
+
+</details>
+
+<details>
+<summary><b>65. GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games</b> ⭐ 1</summary>
+
+<br/>
+
+**👥 Authors:** Qizhi Pei, Tianyao Cai, Zonglin Li, Zhenyu Wu, xrose
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.05164) • [📄 arXiv](https://arxiv.org/abs/2612.05164) • [📥 PDF](https://arxiv.org/pdf/2612.05164)
+
+**💻 Code:** [⭐ Code](https://github.com/xrose3159/GameStation) • [⭐ Code](https://github.com/huggingface)
+
+> We introduce GameStation, a benchmark for fine-grained evaluation of multimodal agents on long-horizon tasks in modern video games. It comprises 130 tasks across nine games covering puzzle and spatial reasoning, strategic planning, compositional e...
+
+</details>
+
+<details>
+<summary><b>66. ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments</b> ⭐ 24</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02599) • [📄 arXiv](https://arxiv.org/abs/2612.02599) • [📥 PDF](https://arxiv.org/pdf/2612.02599)
+
+**💻 Code:** [⭐ Code](https://github.com/nicolasugrinovic/ARC3D) • [⭐ Code](https://github.com/huggingface)
+
+> ARC3D is a harness that drives an LLM agent to reconstruct driving scenes from multi-view video and LiDAR as complete 3D environments, decomposed into separate, editable objects. On nuScenes, KITTI-360 and SS3DM, it has no invalid vehicle contacts...
+
+</details>
+
+<details>
+<summary><b>67. SkillVec: Extracting Composable Skills via Weight-Space Editing</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02295) • [📄 arXiv](https://arxiv.org/abs/2612.02295) • [📥 PDF](https://arxiv.org/pdf/2612.02295)
+
+**💻 Code:** [⭐ Code](https://github.com/Rituraj003/SkillVec) • [⭐ Code](https://github.com/huggingface)
+
+> SkillVec works by performing "weight-space editing" to transform LoRA adapters into composable skill vectors.
+
+</details>
+
+<details>
+<summary><b>68. SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees</b> ⭐ 0</summary>
 
 <br/>
 
@@ -1088,14 +1032,14 @@ getTodaysPapers();
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.04567) • [📄 arXiv](https://arxiv.org/abs/2612.04567) • [📥 PDF](https://arxiv.org/pdf/2612.04567)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/xuefeng-xu/sprint)
+**💻 Code:** [⭐ Code](https://github.com/xuefeng-xu/sprint) • [⭐ Code](https://github.com/huggingface)
 
 > TL;DR: Private nearest neighbor search over vector databases using a tree-indexed structure.
 
 </details>
 
 <details>
-<summary><b>73. Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights</b> ⭐ 0</summary>
+<summary><b>69. Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights</b> ⭐ 0</summary>
 
 <br/>
 
@@ -1110,7 +1054,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>74. A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange</b> ⭐ 0</summary>
+<summary><b>70. A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange</b> ⭐ 1</summary>
 
 <br/>
 
@@ -1123,7 +1067,91 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>75. PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs</b> ⭐ 0</summary>
+<summary><b>71. PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02329) • [📄 arXiv](https://arxiv.org/abs/2612.02329) • [📥 PDF](https://arxiv.org/pdf/2612.02329)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> 🔥 PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation 🔥 Coding agents boost hand-object interaction video generation with better physics .
+
+</details>
+
+<details>
+<summary><b>72. Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores</b> ⭐ 2</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.28177) • [📄 arXiv](https://arxiv.org/abs/2611.28177) • [📥 PDF](https://arxiv.org/pdf/2611.28177)
+
+**💻 Code:** [⭐ Code](https://github.com/w-poh/geosplit-navsim) • [⭐ Code](https://github.com/huggingface)
+
+> With "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores," we present our new, geographically disjoint NAVSIMv1 train/val/test split, along with an extensive analysis of the benchmark's original, strongly geographi...
+
+</details>
+
+<details>
+<summary><b>73. D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Changda Zhou, Tingquan Gao, Cheng Cui, Yongkun Du, Jiyu Zhuang
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03383) • [📄 arXiv](https://arxiv.org/abs/2612.03383) • [📥 PDF](https://arxiv.org/pdf/2612.03383)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> D2RO, a hierarchical dual-relation framework on a purely visual, query-based analyzer: it jointly predicts both relations from shared element queries and coordinates local paths with global order via a Successor-to-Relative (S2R) module, while a f...
+
+</details>
+
+<details>
+<summary><b>74. Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal</b> ⭐ 8</summary>
+
+<br/>
+
+**👥 Authors:** Hanqi Liu, Jiaming Zuo, Kailai Zhou, Youwei Pang, Tao Liu
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2610.10703) • [📄 arXiv](https://arxiv.org/abs/2610.10703) • [📥 PDF](https://arxiv.org/pdf/2610.10703)
+
+**💻 Code:** [⭐ Code](https://github.com/NTU-AI4X/OcuFlow) • [⭐ Code](https://github.com/huggingface)
+
+> We are excited to introduce OcuBench and OcuFlow , our latest work on eyeglass reflection removal! OcuBench is a multi-source benchmark comprising: 10,280 controllable synthetic image pairs. 732 real-input pseudo-pairs. 458 independent real-world ...
+
+</details>
+
+<details>
+<summary><b>75. Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex</b> ⭐ 7</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.36740) • [📄 arXiv](https://arxiv.org/abs/2611.36740) • [📥 PDF](https://arxiv.org/pdf/2611.36740)
+
+**💻 Code:** [⭐ Code](https://github.com/epflneuroailab/multimodal-brain-scaling) • [⭐ Code](https://github.com/huggingface)
+
+> This is an automated message from the Librarian Bot . I found the following papers similar to this paper. The following papers were recommended by the Semantic Scholar API Training and Scaling Compute-Optimal Physiological Waveform Foundation Mode...
+
+</details>
+
+<details>
+<summary><b>76. A possible path towards intelligence</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Karl Jansen, M. Cristina Diamantini, Tobias Hartung, catrugenberger
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02533) • [📄 arXiv](https://arxiv.org/abs/2612.02533) • [📥 PDF](https://arxiv.org/pdf/2612.02533)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> We ask the question of what enables intelligence to go beyond interpolation and make conceptual leaps, like Newton realizing that the same law governs the motion of the Moon and the fall of a stone. We propose that the key lies in structural criti...
+
+</details>
+
+<details>
+<summary><b>77. PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs</b> ⭐ 0</summary>
 
 <br/>
 
@@ -1138,43 +1166,15 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>76. A transductive framework for boosting zero-shot out-of-distribution detection</b> ⭐ 1</summary>
+<summary><b>78. A transductive framework for boosting zero-shot out-of-distribution detection</b> ⭐ 1</summary>
 
 <br/>
 
 **🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.02323) • [📄 arXiv](https://arxiv.org/abs/2612.02323) • [📥 PDF](https://arxiv.org/pdf/2612.02323)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/mvtodescato/TACO)
+**💻 Code:** [⭐ Code](https://github.com/mvtodescato/TACO) • [⭐ Code](https://github.com/huggingface)
 
 > We propose TACO (Transductive Anchor-based CLIP for OOD detection), a versatile framework that can be integrated with existing zero-shot transductive classifiers (e.g. ZLaP). TACO consistently boosts OOD detection performance by a large margin, es...
-
-</details>
-
-<details>
-<summary><b>77. Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores</b> ⭐ 2</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2611.28177) • [📄 arXiv](https://arxiv.org/abs/2611.28177) • [📥 PDF](https://arxiv.org/pdf/2611.28177)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/w-poh/geosplit-navsim)
-
-> With "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores," we present our new, geographically disjoint NAVSIMv1 train/val/test split, along with an extensive analysis of the benchmark's original, strongly geographi...
-
-</details>
-
-<details>
-<summary><b>78. Complete3D: Unified 3D Scene Reconstruction and Completion</b> ⭐ 3</summary>
-
-<br/>
-
-**👥 Authors:** James M. Rehg, Xiang Li, Jieyu Zhang, Weikai Huang, wwwwzr409
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.03578) • [📄 arXiv](https://arxiv.org/abs/2612.03578) • [📥 PDF](https://arxiv.org/pdf/2612.03578)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Ziruiwang409/Complete3D)
-
-> 🚀 Excited to introduce Complete3D, a unified framework for faithful 3D scene reconstruction and completion from incomplete real-world observations. Beyond 3D reconstruction, we demonstrate its applications in laser scan completion and embodied nav...
 
 </details>
 
@@ -1187,26 +1187,26 @@ getTodaysPapers();
 | Type | Link | Papers |
 |------|------|--------|
 | 🕐 Latest | [`latest.json`](data/latest.json) | 78 |
-| 📅 Today | [`2026-12-05.json`](data/daily/2026-12-05.json) | 78 |
-| 📆 This Week | [`2026-W48.json`](data/weekly/2026-W48.json) | 335 |
-| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 306 |
+| 📅 Today | [`2026-12-06.json`](data/daily/2026-12-06.json) | 78 |
+| 📆 This Week | [`2026-W48.json`](data/weekly/2026-W48.json) | 413 |
+| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 384 |
 
 ### 📜 Recent Days
 
 | Date | Papers | Link |
 |------|--------|------|
-| 📌 2026-12-05 | 78 | [View JSON](data/daily/2026-12-05.json) |
+| 📌 2026-12-06 | 78 | [View JSON](data/daily/2026-12-06.json) |
+| 📄 2026-12-05 | 78 | [View JSON](data/daily/2026-12-05.json) |
 | 📄 2026-12-04 | 64 | [View JSON](data/daily/2026-12-04.json) |
 | 📄 2026-12-02 | 85 | [View JSON](data/daily/2026-12-02.json) |
 | 📄 2026-12-01 | 79 | [View JSON](data/daily/2026-12-01.json) |
 | 📄 2026-11-30 | 29 | [View JSON](data/daily/2026-11-30.json) |
-| 📄 2026-11-29 | 22 | [View JSON](data/daily/2026-11-29.json) |
 
 ### 📚 Weekly Archives
 
 | Week | Papers | Link |
 |------|--------|------|
-| 📅 2026-W48 | 335 | [View JSON](data/weekly/2026-W48.json) |
+| 📅 2026-W48 | 413 | [View JSON](data/weekly/2026-W48.json) |
 | 📅 2026-W47 | 173 | [View JSON](data/weekly/2026-W47.json) |
 | 📅 2026-W46 | 184 | [View JSON](data/weekly/2026-W46.json) |
 | 📅 2026-W45 | 107 | [View JSON](data/weekly/2026-W45.json) |
@@ -1215,7 +1215,7 @@ getTodaysPapers();
 
 | Month | Papers | Link |
 |------|--------|------|
-| 🗓️ 2026-12 | 306 | [View JSON](data/monthly/2026-12.json) |
+| 🗓️ 2026-12 | 384 | [View JSON](data/monthly/2026-12.json) |
 | 🗓️ 2026-11 | 665 | [View JSON](data/monthly/2026-11.json) |
 | 🗓️ 2026-10 | 1120 | [View JSON](data/monthly/2026-10.json) |
 | 🗓️ 2026-09 | 480 | [View JSON](data/monthly/2026-09.json) |
