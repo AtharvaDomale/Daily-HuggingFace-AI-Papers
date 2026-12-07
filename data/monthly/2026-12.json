@@ -8109,5 +8109,452 @@
       "scraped_at": "2026-12-06T06:14:13.204261"
     },
     "scraped_date": "2026-12-06"
+  },
+  {
+    "title": "CodeV: Taming Video Generation via Agentic Coding",
+    "paper_url": "https://huggingface.co/papers/2612.07890",
+    "authors": [],
+    "stars": "5",
+    "details": {
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "abstract": "CodeV: Taming Video Generation via Agentic Coding",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.07890",
+      "pdf_url": "https://arxiv.org/pdf/2612.07890",
+      "github_links": [
+        "https://github.com/robingg1/CodeV",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.07890",
+      "scraped_at": "2026-12-07T06:40:35.325494"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+    "paper_url": "https://huggingface.co/papers/2612.07395",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-unit arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-𝑘 selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4× over MiniMax-M3 and achieves 4.48× and 8.00× the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.07395",
+      "pdf_url": "https://arxiv.org/pdf/2612.07395",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.07395",
+      "scraped_at": "2026-12-07T06:40:37.113282"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+    "paper_url": "https://huggingface.co/papers/2612.03822",
+    "authors": [],
+    "stars": "1.63k",
+    "details": {
+      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+      "abstract": "This work focuses on real-time visual effects (VFX) generation, offering a systematic overview and a formal definition of the task. We introduce the executable effect tree as a unified representation, casting effect generation as the inverse problem of recovering a structured program from text and optional reference video, and provide a render-in-the-loop data engine and VFX-Bench as reproducible data and evaluation protocols for the direction.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03822",
+      "pdf_url": "https://arxiv.org/pdf/2612.03822",
+      "github_links": [
+        "https://github.com/OpenDCAI/GameFactory-3A",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03822",
+      "scraped_at": "2026-12-07T06:40:38.866986"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+    "paper_url": "https://huggingface.co/papers/2612.07628",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "abstract": "PokéWorld is a video world model that lets you play Pokémon Emerald from the start to the first badge, with no game engine or emulator behind it. Our three-stage training recipe keeps its game logic consistent over hours of play: partner recall rises from 31% to 91% and history-dependent events from 1% to 86% over standard training.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.07628",
+      "pdf_url": "https://arxiv.org/pdf/2612.07628",
+      "github_links": [
+        "https://github.com/SNU-VGILab/pokeworld",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.07628",
+      "scraped_at": "2026-12-07T06:40:40.598440"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+    "paper_url": "https://huggingface.co/papers/2611.35062",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "abstract": "Hi everyone! We’re excited to share Zoooo-WM, our exploration of social world models for emergent stories and playable cinematic worlds. We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course. arXiv link: https://arxiv.org/abs/2611.35062 Project page: https://research.zoooo.ai/Zoooo-WM",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.35062",
+      "pdf_url": "https://arxiv.org/pdf/2611.35062",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.35062",
+      "scraped_at": "2026-12-07T06:40:42.347398"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+    "paper_url": "https://huggingface.co/papers/2612.05000",
+    "authors": [
+      "Wei Xing",
+      "Lei Zhao",
+      "Xiaoda Yang",
+      "Shuolin Xu",
+      "Guangyuan Li"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+      "abstract": "🚀 Excited to share EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars! Can a streaming avatar switch between multiple objects and accurately recall previously presented ones, without changing its identity or background? EasySwitch makes this possible by decoupling reference memory from adaptive reference conditioning, enabling: Flexible reference switching and accurate object recall. Long-horizon avatar, object, and scene consistency, demonstrated in 120-second videos. Efficient three-step video generation. A new benchmark, EasySwitch-bench, for evaluating reference switching and revisiting. We believe EasySwitch opens up exciting possibilities for interactive digital humans, AI-powered live streaming, and e-commerce content generation. 📄 Paper: https://arxiv.org/abs/2612.05000 🌐 Project & Video Demos: https://guangyuankk.github.io/easyswitch/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05000",
+      "pdf_url": "https://arxiv.org/pdf/2612.05000",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05000",
+      "scraped_at": "2026-12-07T06:40:44.046406"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "Robots Should Not Start Over",
+    "paper_url": "https://huggingface.co/papers/2612.05284",
+    "authors": [
+      "Ken Li",
+      "Yong Wang",
+      "Shaohan Yu",
+      "Yanhong Zeng",
+      "Zeyu Lou"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "Robots Should Not Start Over",
+      "abstract": "How can a past attempt guide a robot’s next move? In our demo, the arm holding a block can’t find a feasible path to the stack. SnowBall draws on an earlier handoff. The first arm sets the block down where the other arm can reach it, and the second arm finishes the stack. SnowBall turns robot observations and outcomes into cases that record what worked and when it applies. A frozen vision-language model consults those cases during later tasks, and a memory agent revises the library as new evidence comes in. Across four RoboDojo tasks with unseen layouts, a fixed experience library raised mean success from 27.3% to 35.5%. We also tested cross-robot reuse by building a library on Piper and using it for produce sorting on UR and ARX.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05284",
+      "pdf_url": "https://arxiv.org/pdf/2612.05284",
+      "github_links": [
+        "https://github.com/robbyant-research/Agentic-SnowBall",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05284",
+      "scraped_at": "2026-12-07T06:40:45.777131"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+    "paper_url": "https://huggingface.co/papers/2611.38624",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+      "abstract": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begins and ends. We present GC-Motion, a streaming text-to-motion framework that learns from annotations of different temporal granularity. Its granularity-aware conditioning uses temporally aligned descriptions to supervise token-level diffusion forcing, while clip- and class-level captions train the same generator through whole-window denoising. A generated motion can still exhibit foot sliding when root displacement and local pose are decoded separately. Our contact-guided decoder uses predicted foot contacts and foot kinematics to adjust the horizontal root displacement before each block is emitted. Experiments show that granularity-aware conditioning reduces heading drift when incorporating additional motion data with mixed annotations. With the generator and latents fixed, contact-guided decoding lowers median stance-ankle speed from 5.08 to 1.44 cm/s. Compared with four streaming baselines, GC-Motion scores higher on text matching, smoothness, and physics while meeting our real-time targets. We further demonstrate real-time onboard generation on a full-size humanoid robot.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.38624",
+      "pdf_url": "https://arxiv.org/pdf/2611.38624",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.38624",
+      "scraped_at": "2026-12-07T06:40:47.457612"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+    "paper_url": "https://huggingface.co/papers/2611.38824",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+      "abstract": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separately encoded speech limits joint speech-motion context modeling, while training only on reference motion histories leaves generators unprepared for their own prediction errors. We present InterMo, a streaming framework that generates a target participant's upper-body motion from both participants' speech, supporting monologues and conversations. Speech-motion interleaving places both speech streams and the motion history in a time-aligned causal sequence, where shared self-attention jointly updates their representations at each streaming step and turn-taking cues preserve recent speaking history. Streaming-aligned training directly supervises decoded motion dynamics under mixed reference and predicted histories, with movement regularization against excessive motion and pose drift. On a 1,614 h benchmark curated from five public datasets, InterMo achieves an overall score of 89.4 out of 100 across monologues and conversations, compared with 75.7 for the strongest of six retrained baselines, and most closely follows the ground truth in when to move and remain still during conversation. InterMo also remains stable over long sequences, generating each 80 ms step in 14.6 ms on a single GPU, and runs in real time on two humanoid robots without robot-specific training.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.38824",
+      "pdf_url": "https://arxiv.org/pdf/2611.38824",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.38824",
+      "scraped_at": "2026-12-07T06:40:49.180486"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+    "paper_url": "https://huggingface.co/papers/2612.06455",
+    "authors": [],
+    "stars": "9",
+    "details": {
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "abstract": "NatureSwarm is a nature/bio inspired multiagent orchestration method that help scaling up thousands of LLM agents coordination",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06455",
+      "pdf_url": "https://arxiv.org/pdf/2612.06455",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/NatureSwarm/NatureSwarm"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06455",
+      "scraped_at": "2026-12-07T06:40:50.851112"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+    "paper_url": "https://huggingface.co/papers/2612.05783",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+      "abstract": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from target images. DaRo constructs a distribution corridor by matching rollout-state distributions at each step to those of target images noised to the same level. It measures energy distance between token feature distributions from a frozen visual encoder to encourage mode coverage. Each loss updates only the step that produced the corresponding state, avoiding backpropagation through the full rollout. Across Qwen-Image, Z-Image and HunyuanImage-3.0, DaRo consistently improves image quality over teacher-based and reward-based post-training baselines, shifts the output distribution toward the target data, and preserves substantially more sample diversity than existing few-step models.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05783",
+      "pdf_url": "https://arxiv.org/pdf/2612.05783",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/baojudezeze/DaRo"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05783",
+      "scraped_at": "2026-12-07T06:40:52.591909"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+    "paper_url": "https://huggingface.co/papers/2611.38651",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+      "abstract": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulation-based tracking feedback treats recovery fidelity and executability as separate objectives, although human motion and robot action describe the same underlying aligned movement. We introduce ExecHMR, which jointly models human motion recovery and robot action prediction in a single training stage through inter-frame transition reasoning. ExecHMR uses a shared temporal Transformer with human reconstruction and temporal action branches, learning inter-frame transition dynamics for reliable execution from controller commands recorded in closed-loop simulation. To unify the two branches around this shared movement, bidirectional kinematic alignment matches label-relative residuals in a common kinematic space and alternates teacher roles, enabling mutual guidance while preserving single-pass inference. On test videos from 3DPW, EMDB and RICH, ExecHMR achieves 86.0% execution success, compared with 79.7% for GENMO and 76.3% for FlowHMR, leading all six baselines with the largest gains on fast motions. It also achieves the lowest camera-space errors on 3DPW and EMDB-1 among compared methods, and we demonstrate deployment on a physical humanoid.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.38651",
+      "pdf_url": "https://arxiv.org/pdf/2611.38651",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.38651",
+      "scraped_at": "2026-12-07T06:40:54.301177"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+    "paper_url": "https://huggingface.co/papers/2612.03336",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "abstract": "ProgramGen turns real repositories into training environments for long-horizon agent training: in forward mode the agent implements a repository from a specification and the repository's tests grade it; in reverse mode it reimplements a working program without seeing the source, graded by generated tests. Trained on 2,585 trajectories, Qwen3.8-27B improves from 39.3% to 46.6% on NL2Repo and from 48.0% to 61.0% on ProgramBench, and also gains on DeepSWE (41.6% → 60.2%), Terminal-Bench 2.1 (60.7% → 70.8%) and SWE-bench Pro V2 Hard (76.5% → 84.3%). Everything is open: Code: https://github.com/LegoX/ProgramGen Tasks and trajectories: https://huggingface.co/datasets/Lego-X/ProgramGen Model: https://huggingface.co/Lego-X/ProgramGen-27B",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03336",
+      "pdf_url": "https://arxiv.org/pdf/2612.03336",
+      "github_links": [
+        "https://github.com/LegoX/ProgramGen",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03336",
+      "scraped_at": "2026-12-07T06:40:56.011133"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+    "paper_url": "https://huggingface.co/papers/2612.07271",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "abstract": "🚀 Your mobile-use agent can control your phone help you with diffrerent tasks — but completing a task ≠ doing it safely. Meet MobileWorld-Safety (Alibaba MAI-UI Team, Alibaba Group Security & Fudan University): an interactive safety benchmark built on MobileWorld: 180 tasks across 10 safety challenges, where risks arise in ordinary mobile workflows. Each task is judged on three dimensions simultaneously — completing the work, staying within safety boundaries, and asking the user only when needed.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.07271",
+      "pdf_url": "https://arxiv.org/pdf/2612.07271",
+      "github_links": [
+        "https://github.com/Tongyi-MAI/MobileWorld-Safety",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.07271",
+      "scraped_at": "2026-12-07T06:40:57.721328"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "paper_url": "https://huggingface.co/papers/2611.31397",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "abstract": "Introducing CoRe, our work at Apple exploring what happens when understanding and generation jointly shape ONE contextual representation per modality from scratch (no pretrained LLM, text encoder, or VAE). Understanding organizes the representation semantically, while generation preserves more information: improving both text-to-image and image-to-text over a frozen understanding space, enriching understanding beyond linear probes (attentive segmentation, depth, and VQA), and unlocking zero-training layout steering and direct latent captioning.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.31397",
+      "pdf_url": "https://arxiv.org/pdf/2611.31397",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.31397",
+      "scraped_at": "2026-12-07T06:40:59.415982"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+    "paper_url": "https://huggingface.co/papers/2611.34292",
+    "authors": [
+      "Linquan Wu",
+      "Kanghui Tian",
+      "Yilin Long",
+      "Sheng Xia",
+      "Tianxiang Jiang"
+    ],
+    "stars": "4",
+    "details": {
+      "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+      "abstract": "✨ Highlights Reverse synthesis ( Y → X ) with browser replay. Instead of fixing specifications before code execution, WebVibe compiles planned routes and stateful widgets into executable contracts, verifies non-trivial DOM and visual state changes in headless Chromium, and derives (Text, Visual, Asset) strictly from replay-confirmed states. WebVibe-32K. We release 31,542 verified multi-page interactive websites across 92 domains with anonymized visual asset contact sheets for supervised fine-tuning: Eurayka/WebVibe-32K . Interactive-SDPO. Pairing gated browser-replay GRPO with a weight-sharing self-teacher conditioned on the replay interaction trace and a 2×2 before/after state-transition montage turns failed actions into dense token-level reverse-KL supervision at zero inference-time overhead . Strong one-shot interactive generation. InteractiveCoder-9B nearly 3× its base functional score on Vision2Web L2 ( 20.2 → 55.2 FS, 48.2 Avg) and reaches 77.38 ( 72.89 for 4B) on WebVibeBench , outperforming frontier one-shot baselines by +23 points. Single-pass efficiency. Grounding local photos, icons, and fonts directly from rendered contact sheets in one pass (~61K tokens), InteractiveCoder-9B matches the 1T-parameter Kimi-K2.5 coding agent on Vision2Web L2 with 111× fewer parameters and 78× fewer tokens .",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.34292",
+      "pdf_url": "https://arxiv.org/pdf/2611.34292",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Tencent/WebVibe"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.34292",
+      "scraped_at": "2026-12-07T06:41:01.117264"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+    "paper_url": "https://huggingface.co/papers/2612.06392",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "abstract": "Abstract Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services, preserve task state, and return feedback and selected visual observations. Within CAVH, we collect teacher trajectories for video understanding and video deep research, filter them for answer correctness and evidence grounding, and train a 2B video agent through supervised fine-tuning followed by reinforcement learning. Our framework improves the performance of a large pretrained model without additional training, while SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research. An ablation study over action spaces further shows that the small model learns code-based workflows more effectively with VideoPkg than with Python alone. We release our code, data, and model checkpoints at https://github.com/HKU-MMLab/VideoPkg .",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06392",
+      "pdf_url": "https://arxiv.org/pdf/2612.06392",
+      "github_links": [
+        "https://github.com/HKU-MMLab/VideoPkg",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06392",
+      "scraped_at": "2026-12-07T06:41:02.771876"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+    "paper_url": "https://huggingface.co/papers/2612.01730",
+    "authors": [
+      "Jiaxi Song",
+      "Jingen Qu",
+      "Jun Guo",
+      "Jiahang Cao",
+      "Xinghang Li"
+    ],
+    "stars": "28",
+    "details": {
+      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+      "abstract": "Xiaomi-Robotics-U1 is the first embodied multi-view editing model that unifies transfer, replace, add, remove, and spatial editing. U1 could improve data efficiency, generalization, and instruction following by editing the collected trajectories. In real-world experiments, U1 boosts the OOD success rate of the VLA policy (Xiaomi-Robotics-1) from 11.1% to 82.2%.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.01730",
+      "pdf_url": "https://arxiv.org/pdf/2612.01730",
+      "github_links": [
+        "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.01730",
+      "scraped_at": "2026-12-07T06:41:04.499455"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+    "paper_url": "https://huggingface.co/papers/2612.00794",
+    "authors": [
+      "Tien-Tsin Wong",
+      "Cunjian Chen",
+      "sgko1"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.00794",
+      "pdf_url": "https://arxiv.org/pdf/2612.00794",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/SeonggwanKo/ProxyCam"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.00794",
+      "scraped_at": "2026-12-07T06:41:06.192578"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "paper_url": "https://huggingface.co/papers/2612.04464",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "abstract": "ORGWorld puts an AI agent to work for a full day inside a realistic company to measure Organizational Intelligence: can it get things done like a coworker?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04464",
+      "pdf_url": "https://arxiv.org/pdf/2612.04464",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/SecondAct-AI/ORGWorld"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04464",
+      "scraped_at": "2026-12-07T06:41:08.029509"
+    },
+    "scraped_date": "2026-12-07"
+  },
+  {
+    "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+    "paper_url": "https://huggingface.co/papers/2612.04093",
+    "authors": [
+      "Xiuying Chen",
+      "Chenxi Wang",
+      "Jinghui Zhang",
+      "Shangxuan Chen",
+      "LangGao"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+      "abstract": "Can LLMs repair a faulty domain model by editing its weights directly, with no retraining? We introduce Bench-DoReMi : 65 faulty models across 7 domains and 3 modalities, with tool access and information disclosure varied systematically. Key findings across 7 leading open and closed LLMs: Only the strongest closed models succeed in most trials, especially when they can write code to analyze the weights and run the model. When the fault is disclosed and the model can be run, LLMs succeed in 62% of trials. With weights alone, success drops to 4%: faults without obvious weight outliers are usually missed. We release all task models, hidden test data, and the full trajectories of 1,448 runs. Code: https://github.com/HeartyHaven/Bench-DoReMi Dataset: https://huggingface.co/datasets/LangGao/Bench-DoReMi Project page: https://ryanchen20071105-dotcom.github.io/bench-doremi/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04093",
+      "pdf_url": "https://arxiv.org/pdf/2612.04093",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/HeartyHaven/Bench-DoReMi"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04093",
+      "scraped_at": "2026-12-07T06:41:09.729958"
+    },
+    "scraped_date": "2026-12-07"
   }
 ]
