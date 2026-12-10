@@ -1,0 +1,1030 @@
+[
+  {
+    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+    "paper_url": "https://huggingface.co/papers/2612.13820",
+    "authors": [],
+    "stars": "17",
+    "details": {
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "abstract": "Hi everyone! We're the authors of PsyPhys-Bench. VLMs are increasingly used to infer human states from video, but existing human-centric benchmarks mostly test facial cues. PsyPhys-Bench asks whether VLMs can also perceive physiological signals (pulse, breathing) and the states that depend on them: 10,110 test items from 21 public datasets, in two tiers: signal perception (emotion, gaze, eye state, heart rate, respiration, SpO2) and state recognition (attention, drowsiness, recent exercise) Physiological labels recomputed from contact sensors (BVP, respiration belt, oximeter), with inputs matched to each signal (lossless 6 fps face crops over 10 s for the pulse, 30 s of upper body for breathing) Audited splits and honest baselines: every numeric estimate is compared with a constant predictor, every class score with chance, and intervals resample whole subjects 31 VLMs (5 proprietary, 26 open-weight from 2B to 552B), 45 runs counting thinking modes Key findings: VLMs read emotion and eye state well above chance, but their physiological estimates do not follow the sensors (best r = 0.17); the best heart-rate error, 15.0 bpm, barely beats a constant predictor's 16.2 Answers come from a prior: Qwen3.5-397B answers 72 bpm for 86% of heart-rate clips States follow their signals: road attention is above chance in 42 of 45 runs, recent exercise in only 3 The bottleneck is perception: given the sensor heart rate as text, InternVL3-78B rises from 52.7% to 71.5% on recent exercise The pulse is in the frames (a training-free rPPG method reads it at r = 0.85) but is lost in the visual encoder: a linear probe reads heart rate from the patch embedding (r = 0.83-0.86) but not after the projector (r <= 0.11) PsyPhys-VLM adds skin-color averaging and frame comparison beside a frozen 2B encoder and reaches 4.9 bpm on held-out data Project page & leaderboard: https://facephys.github.io/PsyPhys-Bench/ Code: https://github.com/FacePhys/PsyPhys-Bench Benchmark index: https://huggingface.co/datasets/FacePhys/PsyPhys-Bench Questions and feedback are welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13820",
+      "pdf_url": "https://arxiv.org/pdf/2612.13820",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/FacePhys/PsyPhys-Bench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13820",
+      "scraped_at": "2026-12-10T13:23:11.027390"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Coding2Anything",
+    "paper_url": "https://huggingface.co/papers/2612.11844",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Coding2Anything",
+      "abstract": "Github: https://github.com/OpenDCAI/Coding2Anything arxiv page: https://arxiv.org/abs/2612.11844 welcome to discussion! 🥰",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11844",
+      "pdf_url": "https://arxiv.org/pdf/2612.11844",
+      "github_links": [
+        "https://github.com/OpenDCAI/Coding2Anything",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11844",
+      "scraped_at": "2026-12-10T13:23:13.073147"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+    "paper_url": "https://huggingface.co/papers/2612.11463",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "abstract": "Hi everyone! We're the authors of CausalViT: A Native Causal Vision Encoder at Million-Token Scale 👋 🌐 Project Page & Interactive Demo: https://causalvit.github.io/ 📄 arXiv: https://arxiv.org/abs/2612.11463 TL;DR Long videos, live streams, and multi-turn multimodal agents quickly push visual inputs to millions of tokens—yet vision encoders are still split between frame-wise ViTs (no temporal modeling, dumping redundant tokens onto the LLM) and global 3D attention (non-causal, quadratic $O(T^2)$ cost). CausalViT models temporal dynamics natively inside the vision encoder at constant $O(1)$ history memory , and PatchSelector prunes 60%–75% of redundant visual tokens before they ever reach the LLM. Key Highlights 3:1 Hybrid Causal Backbone (KDA + MoTA) Every frame remains bidirectionally connected spatially while strictly causal across time. KDA (3/4 of layers) propagates long-range history via a fixed-size recurrent state (up to 56.6× faster than DSA at 4M tokens, 16.6 vs. 76.1 GiB peak memory). MoTA (1/4 of layers) attends directly to aligned 3×3 neighborhoods over the last W = 8 frames with continuous-time encoding for variable-rate streams. Two-Stage Pretraining & Frozen Transfer Pretrained on 20B image–text pairs (Stage 1), followed by 5B images + 1M video hours (Stage 2), with halo-shared TileLang kernels and frame-intact hybrid CP. As a standalone frozen encoder, CausalViT outperforms the strongest ViT baseline by +3.40 on 6 image benchmarks ( Qwen3-0.6B ) and +3.97 on long-video understanding ( Qwen3.5-0.8B-LM , also +4.59 over SigLIP 2 and +2.39 over native Qwen3.5-0.8B ). Query-Independent PatchSelector & D2S-OPD Scoring frozen CausalViT features purely from visual temporal/spatial cues (no prompt or LLM attention needed, reusable across turns and LLMs); a single selector trained on 0.8B via caption-likelihood GRPO transfers across decoders: Qwen3.5-0.8B-LM : keeping 25% tokens incurs only a -0.38 drop ( 43.13 vs. 43.50 ). Qwen3.5-4B-LM + D2S-OPD : keeping 40% tokens reaches 57.63 , surpassing the unadapted 100% baseline ( 57.36 ). Training-free transfer to a large-scale LLM at 40% retention delivers a 2.23× prefill speedup at 256K while improving video accuracy by +0.38 ( 77.92 vs. 77.53 ). If you'd like to see how PatchSelector dynamically masks real videos at 10% / 25% / 40% budgets (or explore the KDA + MoTA receptive fields interactively), check out the live demos on our project page . Happy to answer any questions or discuss in the thread!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11463",
+      "pdf_url": "https://arxiv.org/pdf/2612.11463",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11463",
+      "scraped_at": "2026-12-10T13:23:15.024595"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+    "paper_url": "https://huggingface.co/papers/2612.15097",
+    "authors": [],
+    "stars": "1.86k",
+    "details": {
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "abstract": "Github Repo: https://github.com/Tencent/WeMM-Embedding WeMM-Embedding-Omni is an omnimodal embedding model family from WeChat Vision that advances the WeMM-Embedding series across modalities, tasks, and scales. It maps text, images, visual documents, audio, and video into a shared vector space. Built on WeMM-Video , it natively encodes videos together with their soundtracks and accepts interleaved inputs across modalities. Spanning 0.9B to 35B-A3B, the family achieves state-of-the-art performance across multimodal benchmarks, combining leading vision-language capabilities with particularly strong margins in audio and audio-visual video understanding.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15097",
+      "pdf_url": "https://arxiv.org/pdf/2612.15097",
+      "github_links": [
+        "https://github.com/Tencent/WeMM-Video",
+        "https://github.com/huggingface",
+        "https://github.com/Tencent/WeMM-Embedding"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15097",
+      "scraped_at": "2026-12-10T13:23:16.997558"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+    "paper_url": "https://huggingface.co/papers/2612.13082",
+    "authors": [],
+    "stars": "19",
+    "details": {
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "abstract": "Codes, Dataset, Env: https://github.com/qhjqhj00/OpticsLab Leaderboard: https://runlab.live/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13082",
+      "pdf_url": "https://arxiv.org/pdf/2612.13082",
+      "github_links": [
+        "https://github.com/qhjqhj00/OpticsLab",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13082",
+      "scraped_at": "2026-12-10T13:23:18.965736"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+    "paper_url": "https://huggingface.co/papers/2612.13699",
+    "authors": [],
+    "stars": "36",
+    "details": {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "abstract": "Hi everyone! We're the authors of TWMI-Bench (AAAI 2027). Agents now \"think with images\" by calling visual tools (function calling) or writing code, but existing evaluations mostly focus on a single image. TWMI-Bench evaluates Think-with-Multiple-Images: 1,349 human-verified tasks (3.06 images per task on average), 8 categories / 34 subcategories, 3 difficulty levels, and strong vs. weak inter-image dependency 4 protocols: Direct, Tool (61 single- and multi-image tools), Code, and Tool Search (10 common tools plus on-demand retrieval for large tool libraries) Flexible trajectory evaluation: every task comes with an expert reference trajectory that marks equivalent operations and swappable steps, so alternative valid paths get credit Key findings: The best model (GPT-5.4 Thinking, Tool Search) reaches only 62.86%; TWI-specialized models stay below 29% Tools don't always help: +11.16 pp for GPT-5.4 Thinking, but -4.92 pp for Thyme Expert trajectories make 888 multi-image tool calls; most models make fewer than 100 Better trajectories go with higher final accuracy Project page & leaderboard: https://lxysl.github.io/TWMI-Bench/ Code: https://github.com/lxysl/TWMI-Bench Dataset: https://huggingface.co/datasets/lxysl/TWMI-Bench Questions and feedback are welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13699",
+      "pdf_url": "https://arxiv.org/pdf/2612.13699",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/lxysl/TWMI-Bench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13699",
+      "scraped_at": "2026-12-10T13:23:20.934252"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+    "paper_url": "https://huggingface.co/papers/2612.14240",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+      "abstract": "Hi everyone! We are the authors of SAMTok-v2 , and we are excited to share our work and full open-source release (models from 0.8B to 27B, tokenizer, datasets, benchmarks, and code) with the community. Like SAMTok, SAMTok-v2 represents any image object as two discrete tokens , so an unmodified Qwen3.5 / Qwen3.8 MLLM can read regions and generate masks through standard next-token prediction. In SAMTok-v2, we rebuild the whole stack around four updates: Flexible-prompt object tokenizer ( SAMTok-v2-Tokenizer ): Encodes point, box, or mask prompts (or any combination) into the same two-token budget, lifting point-prompt reconstruction IoU from 5.6 to 62.6 and box-prompt IoU from 12.3 to 67.7 . DenseWorld-v2 at scale: Dense phrase-to-mask grounded annotations over 11.2M SA-1B images and 104K COCO images for mid-training with general VQA replay. One unified checkpoint via RL + MOPD: Four task experts (RES, REGC, DGC, VQA) are merged into a single student via cold-start SFT and route-balanced multi-teacher on-policy distillation. A single SAMTok-v2-4B checkpoint achieves 65.5 grounded recall on DGC-Bench (vs. 28.4 for SAMTok and 28.8 for Sa2VA), 79.5 on GRES, 68.6 on REGC, and 79.1 on General VQA (within 0.5 points of Qwen3.5-4B). Cleaned & decoupled benchmarks: Re-RES (21.7K repaired RefCOCO/+/g val expressions with COCONut masks) and DGC-Bench (300 SA-1B + 300 COCO images with full object pools). Resources: 🌐 Project Page: https://samtok-v2.harboryuan.workers.dev/ 📂 Code & Training/Eval Recipes: https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2 📓 Quickstart Demo Notebook: https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2/blob/main/notebooks/demo.ipynb 🤗 Models & Datasets Collection (0.8B / 2B / 4B / 9B / 27B, Tokenizer, DenseWorld-v2, Re-RES, DGC-Bench): https://huggingface.co/collections/MSALabPKU/samtok-v2 Happy to answer any questions or discuss details here!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14240",
+      "pdf_url": "https://arxiv.org/pdf/2612.14240",
+      "github_links": [
+        "https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2/blob/main/notebooks/demo.ipynb",
+        "https://github.com/huggingface",
+        "https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14240",
+      "scraped_at": "2026-12-10T13:23:22.899169"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+    "paper_url": "https://huggingface.co/papers/2612.13254",
+    "authors": [
+      "Chuan Xiao",
+      "Carry27",
+      "LumosJiang",
+      "iChubai",
+      "Juanxi"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "abstract": "Spec2Repo evaluates whether coding agents can build a complete software repository from an empty workspace using only a behavioral specification. It covers 150 tasks across five programming languages, with 16,597 tests checking behavior through public interfaces. In the reported evaluation, the best model passed 73.2% of the tested capabilities and fully solved 8.7% of the tasks.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13254",
+      "pdf_url": "https://arxiv.org/pdf/2612.13254",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13254",
+      "scraped_at": "2026-12-10T13:23:24.950465"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+    "paper_url": "https://huggingface.co/papers/2612.11116",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "abstract": "Hi everyone, author here! Most GUI grounding benchmarks assume any visible target is clickable. ClickWise tests actionability on 3,473 instruction-screenshot pairs across 97 real Ubuntu and Android apps with Actionable , Missing , Blocked , and Disabled states, plus recovery clicks to dismiss modals or enable controls. Main findings across 15 models: Visible ≠ clickable: GUI-specialized models average 90.6% click accuracy on Actionable and refuse up to 42% on Missing, but at most 2% on Blocked or Disabled (averaging 0.3% / 0.1% ). GUI fine-tuning hurts refusal: Mean refusal drops from 19.5% for general VLMs to 4.7% for GUI-specialized models, so 6 of 7 score lower overall than their own base VLM. Grounding–Judgment Gap: The same models often catch their own bad clicks when asked to verify them. A training-free Ground-then-Judge step raises GUI-specialized refusal from 4.7% to 54.3% and the 15-model Overall mean from 56.1 to 75.7 . The gains also generalize to ScreenSpot-Pro/v2, VenusBench-GD, and OSWorld-G. Browse failure cases and recovery targets here: Project Page · Code · Dataset Happy to answer questions or hear how others handle non-actionable UI states!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11116",
+      "pdf_url": "https://arxiv.org/pdf/2612.11116",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/yoonsik-park/clickwise"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11116",
+      "scraped_at": "2026-12-10T13:23:26.942205"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+    "paper_url": "https://huggingface.co/papers/2612.00978",
+    "authors": [],
+    "stars": "32",
+    "details": {
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "abstract": "Kairos3.2 Technical Report",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.00978",
+      "pdf_url": "https://arxiv.org/pdf/2612.00978",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/kairos-agi/kairos32"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.00978",
+      "scraped_at": "2026-12-10T13:23:28.966743"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.15486",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "abstract": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution spatial detail from multi-frame reasoning, by injecting features from a frozen 2D foundation model into intermediate encoder blocks. This enables the frozen decoder to read out sharp, high-resolution geometry without costly retraining and bypassing the need for scarce and expensive high-resolution 3D and 4D data. Applied to D4RT and without additional high-resolution supervision, CROSSBOW improves video depth and point map accuracy, yielding remarkably sharp geometry that recovers thin structures, separates visually similar surfaces, and delineates clean object boundaries against the sky.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15486",
+      "pdf_url": "https://arxiv.org/pdf/2612.15486",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15486",
+      "scraped_at": "2026-12-10T13:23:30.924537"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+    "paper_url": "https://huggingface.co/papers/2612.05870",
+    "authors": [
+      "Elena Tutubalina",
+      "Alexander Panchenko",
+      "Andrey Savchenko",
+      "SwetieePawsss"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "abstract": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering benchmarks, after fine-tuning each model to answer the forget and retain facts. Where this can be settled, facts are hidden, not removed. On TOFU, checkpoints that forget cleanly relearn facts in 16-31% of the steps a model trained without them needs. Training on half the forgotten facts restores some of the other half, and repeating the question lifts one checkpoint's forget recall from 0.08 to 0.78. Of the 24 configurations that forget cleanly at every seed, 15 relearn faster than a small invented set is learned, at all seeds. The others relearn more slowly at some or all seeds, but none shows removal: their cost comes with factors such as instability under data shuffling or a diverging optimizer. On RWKU, all four single-seed results that look like erasure come with broken generation, so high relearning cost alone does not show erasure.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05870",
+      "pdf_url": "https://arxiv.org/pdf/2612.05870",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05870",
+      "scraped_at": "2026-12-10T13:23:32.806236"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+    "paper_url": "https://huggingface.co/papers/2612.15485",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "abstract": "Project Page: https://cvlab-kaist.github.io/DiFF3R/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15485",
+      "pdf_url": "https://arxiv.org/pdf/2612.15485",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15485",
+      "scraped_at": "2026-12-10T13:23:34.769191"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "paper_url": "https://huggingface.co/papers/2612.13678",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "abstract": "Webpage-- https://program2video.github.io/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13678",
+      "pdf_url": "https://arxiv.org/pdf/2612.13678",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13678",
+      "scraped_at": "2026-12-10T13:23:36.816257"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+    "paper_url": "https://huggingface.co/papers/2612.01540",
+    "authors": [
+      "Zhihua Zhang",
+      "Luyao Ma",
+      "Zihan Liao",
+      "Sicong Li",
+      "Zhaoyang Zhu"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+      "abstract": "MedSWE-Bench evaluates coding agents on 81 biomedical software engineering tasks across 33 repositories. The best of the six models we evaluated solved 49.4% of the tasks.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.01540",
+      "pdf_url": "https://arxiv.org/pdf/2612.01540",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.01540",
+      "scraped_at": "2026-12-10T13:23:38.722627"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Exploring Visual Representations for World-Action Models",
+    "paper_url": "https://huggingface.co/papers/2612.12528",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "Exploring Visual Representations for World-Action Models",
+      "abstract": "Hi everyone! Sharing our new work, VR4WAM: Exploring Visual Representations for World–Action Models . Most world–action models act directly on the reconstruction latent of a video generator, trained to redraw every pixel. We isolate the choice of visual state by training 100+ 6B world–action models from scratch with the exact same architecture, and scale the resulting recipe to 24,454 hours of bimanual robot data across 10 embodiments: Measure out of domain: Offline pretraining action loss tracks in-domain success closely, but correlates much more weakly with out-of-domain generalization—evaluating visual states requires closed-loop out-of-domain testing. Represent, don't reconstruct: Frozen representation latents (DINOv3, SigLIP 2, V-JEPA 2.1, VGGT-Ω) generalize substantially better out of domain than pixel-reconstruction latents (Wan VAE, FLUX.2 AE), while different spaces retain complementary strengths across perturbation types. Align to a second space as a target, not an input: Feeding a weaker second space as an input inherits its out-of-domain failures; predicting it as a training target via Feature Forcing runs only one encoder at inference and attains the strengths of both spaces. Pretrain with the recipe: The choice of visual state is not washed out at scale—after 500k pretraining steps on ~24k hours of data, the coupled recipe consistently outperforms models pretrained on either space alone across unseen simulation benchmarks and real dual-arm robots. Code and all 15 checkpoints (3 pretrained 500k backbones + fine-tuned policies across 4 benchmarks) are open-sourced on the Hub ( Robbyant-Research/VR4WAM ). Happy to answer any questions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12528",
+      "pdf_url": "https://arxiv.org/pdf/2612.12528",
+      "github_links": [
+        "https://github.com/robbyant-research/VR4WAM",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12528",
+      "scraped_at": "2026-12-10T13:23:40.734514"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+    "paper_url": "https://huggingface.co/papers/2612.14355",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "abstract": "BRIDGE post-trains VLA policies to adapt to new tasks in-context from demonstrations. It turns all demonstration modalities (observations, instructions, and actions) into a form the policy can readily use when predicting the action for its current observation and instruction.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14355",
+      "pdf_url": "https://arxiv.org/pdf/2612.14355",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14355",
+      "scraped_at": "2026-12-10T13:23:42.586090"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+    "paper_url": "https://huggingface.co/papers/2612.15352",
+    "authors": [
+      "Bolin Ding",
+      "Zhaoyang Liu",
+      "Yue Wu",
+      "Hao Chen",
+      "JiajiDeng"
+    ],
+    "stars": "3",
+    "details": {
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "abstract": "What happens if you put an LLM-controlled robot to work for 10 days? We introduce Robot Daily Exam (RDE), where robot-use agents work across 6 everyday workplaces (Home, Office, Hospital, Library, Restaurant, Supermarket) with reset-free daily physics, stateful simulated humans, hidden workplace rules, and raw motor control (motors). A few surprising takeaways from benchmarking frontier MLLMs: Huge gap, real cross-day growth: In raw motors mode, GPT-6.2 Astra (31.7%) and Sol (31.5%) leave other models far behind (0.3%–6.6%), and the top five all improve over the 10 days (+1.9%–6.1%) by refining their own notes and control code. Learning the hard way wins: Hiding workplace rules hurts Day 1, yet agents learning through trial-and-error and human feedback overtake those given all rules upfront by Days 6–10. Simulated users get fooled by stronger models: User simulators rank models well (r = 0.998), but systematically overestimate completion—especially for fluent, stronger models—so they can't replace physical verification.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15352",
+      "pdf_url": "https://arxiv.org/pdf/2612.15352",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/tapeo-ai/robot-daily-exam"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15352",
+      "scraped_at": "2026-12-10T13:23:44.477813"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+    "paper_url": "https://huggingface.co/papers/2612.10052",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "abstract": "We turn the KV cache into a learned recurrent state. Every key-value pair is re-checked against the latest query each time it crosses a window boundary, and is then kept or evicted. Training runs chunk by chunk, with the compressed memory carried across chunks. With Qwen3-4B-Thinking post-trained by RLVR on prompts up to 160K tokens, RefMem matches full memory on six long-context benchmarks. It fits about 3x more context in a training step on an H200, and serves up to 6x more requests at once on SGLang, with 2.2x the throughput. Code and models are open.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.10052",
+      "pdf_url": "https://arxiv.org/pdf/2612.10052",
+      "github_links": [
+        "https://github.com/atom-llm/atom",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.10052",
+      "scraped_at": "2026-12-10T13:23:46.426205"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+    "paper_url": "https://huggingface.co/papers/2612.07627",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+      "abstract": "MaskWM is an object-centric world model that builds one state per tracked object from the masks of a frozen segmentation model: explicit 5D geometry computed from mask moments (center, size, orientation, elongation) plus appearance features pooled within the same mask. A Transformer predictor, trained without image reconstruction, rolls these states out autoregressively. Compared with the object-centric world models we evaluated, MaskWM reduces object-center trajectory error on CLEVRER (about 73% lower over 40 steps), PHYRE, and real-world GS Physics videos, and reaches 91.54% overall accuracy on CLEVRER physical reasoning.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.07627",
+      "pdf_url": "https://arxiv.org/pdf/2612.07627",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.07627",
+      "scraped_at": "2026-12-10T13:23:48.402836"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+    "paper_url": "https://huggingface.co/papers/2612.13801",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "abstract": "MiniMax code",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13801",
+      "pdf_url": "https://arxiv.org/pdf/2612.13801",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13801",
+      "scraped_at": "2026-12-10T13:23:50.350097"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+    "paper_url": "https://huggingface.co/papers/2611.40052",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "abstract": "Can AI monitors mitigate agent misbehavior by actively questioning agents rather than passively observing them? In our new paper, Interactive Monitoring: Can Questioning Mitigate Misbehavior? , we explore interactive oversight as a mechanism for AI control. Our results on SHADE-Arena suggest that behavior-grounded questioning can substantially reduce adversarial side-objective completion without taking control of the execution agent. We welcome feedback and discussion from the AI safety and AI control community!",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.40052",
+      "pdf_url": "https://arxiv.org/pdf/2611.40052",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.40052",
+      "scraped_at": "2026-12-10T13:23:52.362703"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+    "paper_url": "https://huggingface.co/papers/2612.15336",
+    "authors": [
+      "Kangye Ji",
+      "Yufeng Yao",
+      "Yuan Meng",
+      "Fansen Meng",
+      "Hanyun Cui"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15336",
+      "pdf_url": "https://arxiv.org/pdf/2612.15336",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15336",
+      "scraped_at": "2026-12-10T13:23:54.251892"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+    "paper_url": "https://huggingface.co/papers/2612.11425",
+    "authors": [
+      "Zheng Ma",
+      "Yilei Jiang",
+      "Mingyu Pei",
+      "Haosheng Zuo",
+      "NJURuizeMa"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "abstract": "Hi everyone! I'm one of the authors of Code2LiveDeck 👋 Can AI-generated presentations go beyond static slides? We study how to generate browser-executable presentations with animations and interactions that support live explanations—revealing content step by step, visualizing processes, and letting presenters adjust parameters on the spot. Our LiveDeck agent writes code, runs it in a browser, inspects the results, and revises the presentation. We introduce LiveDeck-SFT-8k to learn from complete authoring trajectories, use on-policy self-distillation to improve quality while reducing authoring turns, and evaluate both visual quality and runtime behavior with LiveDeckBench. The agent code is open source, and our project page includes interactive demos—from solar activity and black holes to Fourier synthesis. We'd love for you to try them and share your feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11425",
+      "pdf_url": "https://arxiv.org/pdf/2612.11425",
+      "github_links": [
+        "https://github.com/Ruize-Ma/Code2LiveDeck",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11425",
+      "scraped_at": "2026-12-10T13:23:56.279880"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+    "paper_url": "https://huggingface.co/papers/2612.14085",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+      "abstract": "Edit a photo 20 times in a row with an image editing model, and small unintended changes can pile up: colors shift, textures break down, faces change. ReCAST tackles this drift in two ways. First, a high-fidelity dataset of 13,708 editing sequences from real photos gives the model reliable references to learn from. Second, sequential resampling: during training, each earlier reference is partially noised and then denoised by the model, conditioned on the previously resampled image, so the model learns to make the current edit on top of its own accumulated errors, with the current turn's reference as the target. Resampling is used only during training, so it adds no cost at inference. On EdiVal-Bench, applying ReCAST to FLUX.3 Klein Base improves its Overall score by 18.1 points (52.5% → 70.6%), and it reaches 76.8% with its built-in prompt upsampler, outperforming leading closed-source models. Over 20 editing turns, ReCAST improves instruction following from 46.8% to 79.4% while reducing background LPIPS by 47.3% compared with pretrained FLUX.3 Klein Base. 📄 Paper: https://arxiv.org/abs/2612.14085 🌐 Project page: https://kim-dahye.github.io/recast/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14085",
+      "pdf_url": "https://arxiv.org/pdf/2612.14085",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14085",
+      "scraped_at": "2026-12-10T13:23:58.229621"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+    "paper_url": "https://huggingface.co/papers/2612.14021",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "abstract": "𝗥𝗼𝗯𝗼𝘁𝗗𝗟𝗦𝗦: 𝗺𝗮𝗸𝗲 𝘆𝗼𝘂𝗿 𝘀𝗶𝗺𝘂𝗹𝗮𝘁𝗶𝗼𝗻 𝗹𝗼𝗼𝗸 𝗹𝗶𝗸𝗲 𝘁𝗵𝗲 𝗿𝗲𝗮𝗹 𝘄𝗼𝗿𝗹𝗱.  Simulation is how robot learning scales, but simulated images don't look like real camera images. RobotDLSS is a one-step diffusion renderer that produces photorealistic video from simulator frames and reference images. It runs at 14.5 FPS on a single H100 and works across diverse robots and cameras.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14021",
+      "pdf_url": "https://arxiv.org/pdf/2612.14021",
+      "github_links": [
+        "https://github.com/allenai/RobotDLSS",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14021",
+      "scraped_at": "2026-12-10T13:24:00.179065"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
+    "paper_url": "https://huggingface.co/papers/2612.13495",
+    "authors": [
+      "tardellirs"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
+      "abstract": "Two common choices inflate the reported skill of data-driven forecasts of solar activity indices. Centred smoothing hides the real lead time. On the 13-month smoothed sunspot number, a nominal horizon h is an effective lead time of only h-6 months (h-40 days on the 81-day F10.7 mean). Forecasts quoted up to six months ahead have zero or negative lead. Decomposition leakage. A VMD that sees the test period cuts the one-month error to 0.50 of the no-decomposition value, and to 0.12 in a variant tuned after seeing the results. Phase-randomised surrogates show the same gain. A causal VMD gives no gain. At equal information dates, no data-driven model (DLinear, LSTM, AR and others) beats a re-implemented 1949 McNish-Lincoln forecast. We propose a minimum reporting protocol. Code and the pre-specified protocol are open.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13495",
+      "pdf_url": "https://arxiv.org/pdf/2612.13495",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/tardellirs/solar-forecast-leakage"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13495",
+      "scraped_at": "2026-12-10T13:24:02.202752"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+    "paper_url": "https://huggingface.co/papers/2612.14481",
+    "authors": [
+      "Zeyu Zheng",
+      "Chun Chen",
+      "Can Wang",
+      "Zhenyu Zhou",
+      "rebmit233"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "abstract": "Hi everyone! We are excited to share our work CAMR ( Conditional Attraction and Marginal Repulsion ). In few-step text-to-image generation, the training costs of DMD and drifting models both stem from estimating the evolving conditional generator distribution. CAMR keeps conditional attraction and replaces conditional repulsion with marginal references . It combines the teacher's conditional-unconditional score difference with a sample-derived field that attracts toward paired real images and repels from the evolving generator marginal via a cross-prompt FIFO queue, evaluated over channel statistics and frozen DINOv2 features: No auxiliary score model or large per-prompt sample sets ~5× faster training (~80% less time) than DMD2 under the same 4,000 updates, with 26.1% lower peak memory in full fine-tuning Superior 4-step quality vs. DMD2 across SD3 Medium, SD3.5 Medium, and SD3.5 Large Paper: https://arxiv.org/abs/2612.14481 Project Page: https://zju-pi.github.io/diff-distiller/camr/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14481",
+      "pdf_url": "https://arxiv.org/pdf/2612.14481",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/zju-pi/diff-distiller"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14481",
+      "scraped_at": "2026-12-10T13:24:04.044080"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+    "paper_url": "https://huggingface.co/papers/2612.09588",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "abstract": "MFlashKV",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.09588",
+      "pdf_url": "https://arxiv.org/pdf/2612.09588",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.09588",
+      "scraped_at": "2026-12-10T13:24:06.082695"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+    "paper_url": "https://huggingface.co/papers/2612.14375",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+      "abstract": "In this paper, we used RL to train a prompt rewriter to force an image generation model to generate \"ugly\" images",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14375",
+      "pdf_url": "https://arxiv.org/pdf/2612.14375",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14375",
+      "scraped_at": "2026-12-10T13:24:08.003018"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "paper_url": "https://huggingface.co/papers/2612.15467",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "abstract": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15467",
+      "pdf_url": "https://arxiv.org/pdf/2612.15467",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15467",
+      "scraped_at": "2026-12-10T13:24:09.906532"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+    "paper_url": "https://huggingface.co/papers/2612.03679",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "abstract": "Model Encoder Parameters nlpai-lab/LEAN-base ModernBERT-base 149M nlpai-lab/LEAN-large ModernBERT-large 395M",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03679",
+      "pdf_url": "https://arxiv.org/pdf/2612.03679",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/dltmddbs100/LEAN"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03679",
+      "scraped_at": "2026-12-10T13:24:11.816385"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+    "paper_url": "https://huggingface.co/papers/2612.15482",
+    "authors": [
+      "Alexei A. Efros",
+      "Eli Shechtman",
+      "Krishna Kumar Singh",
+      "Viet Nguyen",
+      "thaoshibe"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "abstract": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15482",
+      "pdf_url": "https://arxiv.org/pdf/2612.15482",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15482",
+      "scraped_at": "2026-12-10T13:24:13.662315"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+    "paper_url": "https://huggingface.co/papers/2612.15489",
+    "authors": [
+      "Alexei A. Efros",
+      "Eli Shechtman",
+      "Krishna Kumar Singh",
+      "Viet Nguyen",
+      "thaoshibe"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15489",
+      "pdf_url": "https://arxiv.org/pdf/2612.15489",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15489",
+      "scraped_at": "2026-12-10T13:24:15.603465"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Learning Variable Length Visual Tokens for Efficient Vision Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.06803",
+    "authors": [
+      "Sachin Kumar",
+      "Yuki M Asano",
+      "Valentin Hofmann",
+      "YusenPeng"
+    ],
+    "stars": "8",
+    "details": {
+      "title": "Learning Variable Length Visual Tokens for Efficient Vision Language Models",
+      "abstract": "VLVLM code",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06803",
+      "pdf_url": "https://arxiv.org/pdf/2612.06803",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Yusen-Peng/VLVLM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06803",
+      "scraped_at": "2026-12-10T13:24:17.486228"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+    "paper_url": "https://huggingface.co/papers/2612.14271",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "abstract": "Many vision and robotics applications require grounding language to objects, surfaces, and free space in 3D. Yet non (not FAR-1, Molmo-3, or LingBot-Navi) ground 3D free space, even GPT6 struggles. Meet FreeGround. It grounds all from RGB only and sets a new record on 3D object referring. Whether its, searching, inspecting, cleaning, placing in, or moving to a spatially referenced area, we require defining free space regions ! Simple object or point grounding won't cut it. FreeGround grounds all the above. Our key insight: unify object and free space grounding by estimating a probability distribution over all 3D space using a mixture of Gaussians. Now instead of confidently predicting boxes or discrete points, we predict in continuous 3D space with Gaussians while spreading mass when uncertain ! To teach it, we built FreeGroundKit, a data engine that creates free space questions from 3D segmented scenes. Using it, we create FreeGroundQA with 3.2M question–density pairs. 1,312 scenes. And a hand-curated 1,000-question test set. And to our surprise it generalized to outdoors !",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14271",
+      "pdf_url": "https://arxiv.org/pdf/2612.14271",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/FreeGround/FreeGround"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14271",
+      "scraped_at": "2026-12-10T13:24:19.424098"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+    "paper_url": "https://huggingface.co/papers/2612.14317",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+      "abstract": "Speech generators usually pick their target by how well it reconstructs audio. We argue for a second criterion, writability: how close a generator trained under a fixed budget gets to that target's own reconstruction ceiling. We train the same 350M autoregressive talker, with the same data, architecture, steps and audio exposure, to write ten targets (acoustic codec tokens, semantic tokens, and the audio-encoder space of a speech LLM) and compare them on long Chinese and English replies. Companion paper to our Sophon-Realtime v2 technical report (arXiv:2612.12517). The open models are linked on this page (Apache-2.0).",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14317",
+      "pdf_url": "https://arxiv.org/pdf/2612.14317",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14317",
+      "scraped_at": "2026-12-10T13:24:21.357692"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+    "paper_url": "https://huggingface.co/papers/2612.09279",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+      "abstract": "Most model-merging methods assume weights live in a flat, Euclidean space. Orthogonal Finetuning (OFT) breaks that assumption: its adapters are rotations on the manifold SO(n), where a plain average falls off the manifold. We extend a classic framework for deriving merge rules to Riemannian manifolds, introducing tangent-space task vectors and a closed-form merge weighted by each task's diagonal Fisher information. On 24 released OFT finetunes (12 generative tasks, Llama 3.1 8B and Qwen 2.5 3B), Fisher-weighted Riemannian merging achieves the best average performance and stays stable as more tasks are merged.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.09279",
+      "pdf_url": "https://arxiv.org/pdf/2612.09279",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/EduardoTerres/RiemannianFisherModelMerging"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.09279",
+      "scraped_at": "2026-12-10T13:24:23.347751"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+    "paper_url": "https://huggingface.co/papers/2612.15426",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "abstract": "Code will be made available at https://github.com/basakmelisocal/conformal-3dgs",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15426",
+      "pdf_url": "https://arxiv.org/pdf/2612.15426",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/basakmelisocal/conformal-3dgs"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15426",
+      "scraped_at": "2026-12-10T13:24:25.245488"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+    "paper_url": "https://huggingface.co/papers/2612.13810",
+    "authors": [],
+    "stars": "26",
+    "details": {
+      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13810",
+      "pdf_url": "https://arxiv.org/pdf/2612.13810",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13810",
+      "scraped_at": "2026-12-10T13:24:27.335579"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+    "paper_url": "https://huggingface.co/papers/2609.27461",
+    "authors": [
+      "Xiongkuo Min",
+      "Zicheng Zhang",
+      "Zijian Chen",
+      "Dingyi Rong",
+      "Shawnzeyu"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+      "abstract": "Pause an MVCAP clip and you see a field of dots. Play it and a string of characters, a rotating object, or a human action comes into view. Across our six-choice tasks, human participants reached 99.6% accuracy, while the best GUI agent we evaluated reached 16.8% (chance is 16.7%). You can explore all 600 challenges and compare each one with its foreground-only control in the MVCAP-Bench dataset .",
+      "arxiv_page_url": "https://arxiv.org/abs/2609.27461",
+      "pdf_url": "https://arxiv.org/pdf/2609.27461",
+      "github_links": [
+        "https://github.com/zeyu1998/MVCAP",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2609.27461",
+      "scraped_at": "2026-12-10T13:24:29.299474"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+    "paper_url": "https://huggingface.co/papers/2612.14415",
+    "authors": [
+      "XingjianZhangDev"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+      "abstract": "Author here. ProofKV was accepted to Findings of EACL 2027. A multi-hop question needs every link of an evidence chain, but KV-cache eviction and prompt compression score tokens or chunks one at a time. On MuSiQue, SnapKV keeps 90.5% of the gold-evidence tokens across its caches and still answers at 14.3 F1, because no cache holds a complete chain. ProofKV reads a document once into a reusable evidence index, composes evidence chains for each question with a small scorer, and prefills the decoder only over the chains that fit a KV-byte budget. On HotpotQA with Qwen2.5-7B at 16K tokens, it keeps 2.1% of the prompt and scores 73.3 F1, vs. 57.8 for the full prompt. With the index reused across queries, serving is 1.16–1.84× faster than full context. Scorer checkpoints: https://huggingface.co/XingjianZhangDev/ProofKV-scorer . Per-example result records: https://huggingface.co/datasets/XingjianZhangDev/ProofKV",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14415",
+      "pdf_url": "https://arxiv.org/pdf/2612.14415",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14415",
+      "scraped_at": "2026-12-10T13:24:31.182586"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+    "paper_url": "https://huggingface.co/papers/2612.14376",
+    "authors": [
+      "XingjianZhangDev"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+      "abstract": "Author here. AuthorityKV was accepted to the EACL 2027 Main Conference. KV-cache compression can change which instruction a model obeys. Across three instruction-tuned models and three widely used compressors (H2O, K-norm, StreamingLLM), compression reversed 2,055 of 7,200 decisions that the uncompressed models got right. AuthorityKV is a training-free rule at the same memory budget: keep protected spans first, evict demoted spans first, and let the original scorer rank everything in between. Using only chat roles and source provenance, it removes 91% of the reversals; with annotated span boundaries it removes all of them. System-prompt compliance on System-IFEval rises by 36–46 points. It plugs into any score-based compressor and is built on NVIDIA KVPress. The code includes a one-command CPU demo, and the benchmark and experiment records are at https://huggingface.co/datasets/XingjianZhangDev/AuthorityKV",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14376",
+      "pdf_url": "https://arxiv.org/pdf/2612.14376",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/XingjianZhang-dev/AuthorityKV"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14376",
+      "scraped_at": "2026-12-10T13:24:33.054314"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+    "paper_url": "https://huggingface.co/papers/2612.12549",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+      "abstract": "Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step diffusion into one- or few-step generators. To better understand the distillation mechanism, we analyze U-Net/DiT weight changes between one-step image generators and their multi-step teacher counterparts. Our analysis reveals that changes in weight direction far exceed those in weight norm and exhibit a low-rank structure, suggesting that direction is a key factor in distillation. We further observe similar direction-dominated weight changes in few-step video distillation. Motivated by this insight, we propose the Low-rank Rotation of weight Direction (LoRaD), a parameter-efficient adapter tailored to diffusion distillation. LoRaD models these structured directional changes with learnable rotations whose angle matrix is factorized into two low-rank matrices. We further integrate LoRaD into Variational Score Distillation (VSD), resulting in Weight Direction-aware Distillation (WaDi), a parameter-efficient diffusion distillation framework. For one-step image generation, WaDi achieves state-of-the-art (SOTA) FID scores on COCO 2014 and COCO 2017 while training only about 10% of the U-Net/DiT parameters. Furthermore, the distilled model also plugs into downstream pipelines such as ControlNet. For four-step video generation, WaDi achieves SOTA VBench Total Scores in both bidirectional and causal settings on Wan2.1 while training only about 20% of the DiT parameters. WaDi further scales to the 33B MiniMax-H3 audio-video model, achieving the highest Total Score on VideoGen-Eval.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12549",
+      "pdf_url": "https://arxiv.org/pdf/2612.12549",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12549",
+      "scraped_at": "2026-12-10T13:24:34.930244"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+    "paper_url": "https://huggingface.co/papers/2612.08720",
+    "authors": [
+      "Ruqiya"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "abstract": "Hi everyone! Sharing our preprint on causally auditing Natural Language Autoencoders (NLAs) rather than trusting fluent activation descriptions at face value. Core question: NLAs translate internal LLM activations into fluent English, yet fluency does not guarantee faithfulness. Can we verify what an NLA claims to read by writing contrasting descriptions back through its reconstructor and testing behavioural movement against matched controls? Key findings (all pre-registered across 70 registration/amendment files): Zero-label human write-back: Encoding two human-authored refusal vs. compliance sentences through the frozen NLA reconstructor moves refusal across doses on Qwen2.5-7B-Instruct at layer 20 (median $\\rho = +0.612$) and layer 21 ($+0.412$, zero degenerate outputs), whereas construction-matched placebos, non-refusal topic pairs, and ActAdd on the identical sentences read $+0.000$. Closing the read–write loop: Writing back a direction built from the NLA's own verbaliser readings moves refusal at $+0.756$ (vs. $+0.000$ with shuffled labels), and both directions preserve matched 100-problem GSM8K accuracy at $\\alpha = -0.75$. Hedged replies: On 60 hedged responses marked safe by an output monitor, injecting the written pair raises refusal from 38% to 70% (vs. 25% for the placebo). Why isotropic random steering controls fail: Norm-matched isotropic random vectors place only 0.024–0.035 of their energy inside the activation PCA subspace ($\\approx k/d$, vs. 0.994 for a fitted vector), breaking fluency and motivating in-subspace random controls. Honest boundaries: Aggregate steering does not prove single-reading faithfulness, the fixed English pair fails to transfer to Gemma-3-12B , and retraining the verbaliser preserves 58%–64% fidelity while nearly eliminating explicit harm terms—making the pre-registered falsification protocol itself the portable contribution. Happy to answer any questions or discuss interpretability controls!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.08720",
+      "pdf_url": "https://arxiv.org/pdf/2612.08720",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.08720",
+      "scraped_at": "2026-12-10T13:24:36.818896"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+    "paper_url": "https://huggingface.co/papers/2611.41415",
+    "authors": [
+      "Chengfeng Zhao",
+      "Yanzhe Liang",
+      "Andrea Emir Sevincel",
+      "Jiahao Lu",
+      "Charlie839242"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+      "abstract": "StreamTAP3D is a streaming framework that causally tracks 3D points from monocular RGB video with bounded memory, using hybrid long-short-term memory and coupled 2D-3D refinement to remain competitive without future frames.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.41415",
+      "pdf_url": "https://arxiv.org/pdf/2611.41415",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Charlie839242/StreamTAP3D"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.41415",
+      "scraped_at": "2026-12-10T13:24:38.779310"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "How Predictable Is Expert Routing in MoE Models?",
+    "paper_url": "https://huggingface.co/papers/2612.13265",
+    "authors": [
+      "Ang Li",
+      "Huanwei Di",
+      "Shwai He",
+      "Ximeng Sun",
+      "DaizeDong"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "How Predictable Is Expert Routing in MoE Models?",
+      "abstract": "Author here. Code, the per-model results and the trained predictors are at https://github.com/DaizeDong/moe-routing-predictability , and the web version with all figures is at https://daizedong.github.io/posts/2026/12/moe-routing-predictability/ . Happy to answer questions here.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13265",
+      "pdf_url": "https://arxiv.org/pdf/2612.13265",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/DaizeDong/moe-routing-predictability"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13265",
+      "scraped_at": "2026-12-10T13:24:40.699393"
+    },
+    "scraped_date": "2026-12-10"
+  },
+  {
+    "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+    "paper_url": "https://huggingface.co/papers/2612.14234",
+    "authors": [
+      "Ming-Ching Chang",
+      "Xin Li",
+      "Chih-Chung Hsu",
+      "Yu-Fan Lin"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+      "abstract": "Frozen Vision-Language-Action (VLA) policies like pi0.5 often ignore the language instruction and follow spatial or training priors—even though their VLM image K/V tokens already encode which object the instruction names. Instruction Write-Back is a training-free, inference-time intervention that rescales the model's own instruction-minus-neutral K/V difference in image tokens to a fixed norm (r = 0.45) while locking the neutral text rows—no retraining, no extra action-expert rollouts, and no external masks: Lifts frozen pi0.5 color-referring accuracy from 50.8% → 94.2% (+43.3 pp, 0 wrong picks) on fresh held-out states. Beats dev-tuned action-space CFG (CoRL'26) and PSG (arXiv'26) by +17.5 pp on paired states. Doubles three-suite LIBERO-CF counterfactual success ( 11.4% → 22.8% ) at the exact same fixed r = 0.45. Tracing 14 checkpoints across 5 VLA families separates Type A (instruction-infused image K/V, steerable) from Type B (text-confined, e.g., OpenVLA-OFT / GR00T N1.7). Interactive rollouts with live ||ΔK|| heatmaps & dose slider: https://vanlinlin.github.io/instruction-writeback/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14234",
+      "pdf_url": "https://arxiv.org/pdf/2612.14234",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14234",
+      "scraped_at": "2026-12-10T13:24:42.575304"
+    },
+    "scraped_date": "2026-12-10"
+  }
+]
