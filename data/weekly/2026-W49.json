@@ -4315,5 +4315,1022 @@
       "scraped_at": "2026-12-11T13:59:31.586990"
     },
     "scraped_date": "2026-12-11"
+  },
+  {
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "paper_url": "https://huggingface.co/papers/2612.17181",
+    "authors": [],
+    "stars": "199",
+    "details": {
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "abstract": "🚀 The First survey dedicated to 3D Coding: turning 3D worlds into executable programs! 🤝 Jointly released by 21 institutions & 29 researchers : Halley-Lab · THU · PKU · USTC · CUHK-SZ · HKU · HKUST · ZJU · NJU · RUC · PolyU · ICT-CAS · UIUC · UCLA · NUS · INSAIT · ETH Zurich and more. 🎓 Senior advisors : Marc Pollefeys, Luc Van Gool, Ping Luo, Chenfanfu Jiang, Houqiang Li, Xiaoguang Han, and Yiwu Zhong. 📚 115 pages · 600+ references · 500+ methods, corpora & benchmarks · 8 representation families · 50 datasets · 71 benchmarks audited · 17 prior surveys compared Meshes, NeRFs, and 3DGS look photorealistic at rest, yet break the moment you edit, simulate, or manufacture them . 3D Coding represents geometry, materials, articulation, and dynamics as executable code ( CadQuery , Blender bpy /GeoNodes, GLSL / MaterialX , URDF / MJCF , Three.js / Godot , Manim ) — unlocking deterministic execution, multi-channel verification, and a native interface for coding agents. ✨ Core Contributions 🧩 Unified Framework : Organizes 500+ works across 8 executable ecosystems , from 2D sketches and parametric CAD to shaders, articulated physics, interactive scenes, 4D animation, and Code World Models. 🔁 Execution-Guided Learning & Agents : Traces how tracebacks, B-rep probes, renders, and physics rollouts drive the shift from SFT and search to RLVR , MCP coding agents , and persistent Code World Models . 📊 Evaluation Audit (\"Looks Right\" ≠ \"Coded Right\") : Audits 50 datasets & 71 benchmarks , quantifies 4 score-comparison confounders , reveals that only 1/71 benchmarks tests counterfactual edits on newly inferred code, and proposes a 4-stage Counterfactual Editability Protocol . 🏭 5 Industrial Domains : Connects 3D code to CAD/CAE & fabrication, BIM & digital twins, robotics Sim2Real & autonomous driving, Web 3D & games, and visual media. 🔭 Highlight: An Evidence-Backed Roadmap of 7 Open Challenges Core 3D Coding Pipeline 🧠 Frontier Models (Runnable ≠ Valid Geometry) : Self-critique adds little once scripts run. Key bottlenecks: visual-to-code error attribution, metric numeric decoding, API drift (~85% of failures on Blender 4.x→5.0), operation-level RL credit, semantic BIM edits ( 3.4% pass), and multi-file coupling ( 34.2% of Unreal repairs alter unrelated objects). ⚡ System 1 × System 2 Compute : Fast decoders lack topology/physics guarantees, while agent loops spend minutes guessing continuous values. Calls for selective escalation , separating structural rewrites $\\mathcal{S}$ from continuous fitting $\\theta$, and distilling System 2 traces into fast policies. 📦 Data Scaling & Verification : Human 3D code is scarce and synthetic scripts stay short (median 39 lines ). Multi-turn trajectories beat single-turn by +11.75 pts , demanding diverse generator lineages and reference-free verifiers for topology, editability, and physics. 📏 Evaluation Beyond Static Scores : Moving to post-edit metamorphic tests, model × harness × budget curves (0.479 vs. 0.450 for the same model across harnesses), and variance-audited judges ( 7/32 WorldBench verdicts flip across runs). Interfaces with Generative & Physical AI 🗿 3D Coding × Native 3D Generators : Hybrid programs combining parametric code for functional mechanisms with latent 3D diffusion leaves for freeform organic surfaces — plus procedural code as structural supervision for 3D foundation models. 🎬 3D Coding × Video World Models : Two-way state sync via geometric buffers (depth/normals/masks) with line-level defect attribution, learned code-vs.-video control routing, and real-time rendering loops. 🤖 Programmable Worlds for Embodied AI : Frontier MLLMs recover only 7.7% of physical parameters from video (±20%) — motivating active Real2Sim probing, deformables/fluids, multi-sensor sandboxes (fisheye, LiDAR, tactile), and robot morphology–policy co-design . 🌐 Project Page : https://halley-lab.github.io/3d-coding/ 💻 Awesome-3D-Coding (continuously updating) : https://github.com/Halley-Lab/Awesome-3D-Coding ⭐ Working on CAD, procedural 3D, coding agents, or world models? Feedback, stars, and PRs are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17181",
+      "pdf_url": "https://arxiv.org/pdf/2612.17181",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Halley-Lab/Awesome-3D-Coding"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17181",
+      "scraped_at": "2026-12-12T13:55:43.498929"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "paper_url": "https://huggingface.co/papers/2612.14777",
+    "authors": [],
+    "stars": "10",
+    "details": {
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "abstract": "Object Anchor uses persistent object-level anchors to improve consistency across viewpoints and time in generative video rendering. The project page includes the full demo, model weights, and the HyperScene dataset: https://genuxtech.com/research/object-anchor/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14777",
+      "pdf_url": "https://arxiv.org/pdf/2612.14777",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/GenuX-Tech/ObjectAnchor"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14777",
+      "scraped_at": "2026-12-12T13:55:45.417938"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "paper_url": "https://huggingface.co/papers/2612.17246",
+    "authors": [],
+    "stars": "21",
+    "details": {
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "abstract": "Ask a vision–language model which side of a book a cup is on. It answers correctly. Now swap the two objects and ask again. Does its answer follow the image? A single correct answer leaves that question open. Our survey uses examples like this to examine latent knowledge in foundation models. We compare what a prompt can elicit, what a probe can recover from hidden states, and what changes when researchers intervene on the signals behind an answer. We also look at knowledge transfer across models. Can the recipient use what it gained on new inputs after the donor is removed? Which of its original abilities does it retain? Reading list and survey resources",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17246",
+      "pdf_url": "https://arxiv.org/pdf/2612.17246",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/muzishen/Awesome-Latent-Knowledge"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17246",
+      "scraped_at": "2026-12-12T13:55:47.249272"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "paper_url": "https://huggingface.co/papers/2612.15631",
+    "authors": [],
+    "stars": "2.67k",
+    "details": {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "abstract": "A central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into latent spaces to extract meaning, but these representations often remain implicit and difficult to interpret. To bridge this semantic gap at its root, we need an explicit, unified, and interpretable representation. This motivates our proposal: Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code. Vision | Drawing with code 🎨 — Images and videos use <path> to draw shapes, <linearGradient> to depict light and shadow, and <animateTransform> to set objects in motion. Language | Writing with code ✍️ — <text> lays out multilingual text, while <path> traces letterforms and calligraphic strokes. Audio | Synthesizing sound with code 🎵 — <cosine> stores quantized cosine coefficients, and <band> represents low-level noise. A JavaScript decoder uses both to reconstruct speech, sound effects, and music. Github： https://github.com/QwenLM/Qwen-SVG Project Page： https://qwen.ai/blog?id=qwen-svg&show-html=home Blog： https://qwen.ai/blog?id=qwen-svg Technical Report： https://arxiv.org/abs/2612.15631",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15631",
+      "pdf_url": "https://arxiv.org/pdf/2612.15631",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/QwenLM/Qwen-SVG"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15631",
+      "scraped_at": "2026-12-12T13:55:49.303296"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "paper_url": "https://huggingface.co/papers/2612.17172",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17172",
+      "pdf_url": "https://arxiv.org/pdf/2612.17172",
+      "github_links": [
+        "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17172",
+      "scraped_at": "2026-12-12T13:55:51.340079"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+    "paper_url": "https://huggingface.co/papers/2612.15910",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "abstract": "Structured SVG generation from images",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15910",
+      "pdf_url": "https://arxiv.org/pdf/2612.15910",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15910",
+      "scraped_at": "2026-12-12T13:55:53.197569"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "paper_url": "https://huggingface.co/papers/2612.15464",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "abstract": "Hi everyone! Imagine giving a character animation model a clip of Michael Jackson doing the moonwalk and saying, “Same footwork, but keep your hands on your hips.” That’s the idea behind EditAnimate. You pick a character photo, borrow the moves from a video, and tell the model what you’d like to change. The tricky part is that a model can nail the footwork, ignore what you said about the hands, and still get a low training loss. We call this the reference shortcut. Our instruction contrast loss trains the model on the difference between two versions of the same motion, so those few words about the hands actually matter. You can find more videos on our project page: https://editanimate.github.io/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15464",
+      "pdf_url": "https://arxiv.org/pdf/2612.15464",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15464",
+      "scraped_at": "2026-12-12T13:55:55.097809"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "paper_url": "https://huggingface.co/papers/2612.16918",
+    "authors": [
+      "Huan Wang",
+      "Shuo Yang",
+      "SizheZhao",
+      "hzxie",
+      "zhaoweiyu"
+    ],
+    "stars": "26",
+    "details": {
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "abstract": "Project Page: https://weiyu0726.github.io/midivla/ GitHub: https://github.com/Weiyu0726/MiDiVLA",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16918",
+      "pdf_url": "https://arxiv.org/pdf/2612.16918",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Weiyu0726/MiDiVLA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16918",
+      "scraped_at": "2026-12-12T13:55:56.957397"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "paper_url": "https://huggingface.co/papers/2612.17346",
+    "authors": [],
+    "stars": "229",
+    "details": {
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "abstract": "We beat Nano Banana 2, GPT Image2, with TTS (Test Time Scaling) we beat Nano Banana 3!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17346",
+      "pdf_url": "https://arxiv.org/pdf/2612.17346",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Hongyang-Du/code_as_pixels"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17346",
+      "scraped_at": "2026-12-12T13:55:58.807474"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "paper_url": "https://huggingface.co/papers/2612.15230",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "abstract": "Hi everyone! 👋 We’re excited to share our latest paper. 📄 Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement TL;DR SearchEvo automatically refines a web search agent’s harness over successive practice runs while keeping the underlying language model frozen. View full-size overview Key Highlights Layer-by-layer improvement. SearchEvo traces failures through retrieval tools, evidence memory, loop control, and research planning, then tests one targeted change at a time. An edit in practice. When Qwen3.5-9B lost track of facts before drafting, SearchEvo changed the workflow so the agent saved each fact with its source URL and reread its notes before writing. This raised its factual accuracy score on practice tasks by 6.7 points . View full-size case study Transfer and model scale. In a separate experiment, a harness evolved on 25 DRACO practice tasks lifted Qwen3.5-9B’s score from 39.0 to 54.9 on the 76-task ResearchRubrics test split. On both benchmarks, Qwen3.8-27B with SearchEvo outscored all six baseline harnesses we tested with DeepSeek-V4.1-Flash-1017 (552B backbone). View full-size transfer results Happy to discuss which edits worked, which ones SearchEvo rolled back, and why!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15230",
+      "pdf_url": "https://arxiv.org/pdf/2612.15230",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15230",
+      "scraped_at": "2026-12-12T13:56:00.727006"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+    "paper_url": "https://huggingface.co/papers/2612.16321",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "abstract": "We present JoyAI-Retail-VL , a family of e-commerce-native multimodal foundation models designed to balance general visual understanding, domain-specific expertise, and inference efficiency. The model family includes three variants: a 27B Dense flagship model, a 35B-A3B MoE model for efficient serving, and a compact 4B Dense model for low-latency applications. We introduce a progressive training framework combining domain-adaptive mid-training, iterative SFT, reinforcement learning, and multi-business on-policy distillation to continuously acquire new capabilities while preserving existing ones. We also introduce JoyAI-Retail-VLBench , a comprehensive e-commerce benchmark covering 11 categories and 59 test sets with 13,109 questions. Our 27B model achieves the top overall performance on this benchmark in both thinking and non-thinking modes. The model family has also been deployed across large-scale real-world retail scenarios, handling billions of requests.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16321",
+      "pdf_url": "https://arxiv.org/pdf/2612.16321",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16321",
+      "scraped_at": "2026-12-12T13:56:02.644209"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Can Coding Agents Build Search Engines?",
+    "paper_url": "https://huggingface.co/papers/2612.16984",
+    "authors": [],
+    "stars": "35",
+    "details": {
+      "title": "Can Coding Agents Build Search Engines?",
+      "abstract": "📄 Daily Papers: https://huggingface.co/papers/2612.16984 📄 Paper: https://arxiv.org/abs/2612.16984 🌐 Homepage & Leaderboard: https://search-engine-bench.github.io 💻 GitHub: https://github.com/VectorSpaceLab/Search-Engine-Bench",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16984",
+      "pdf_url": "https://arxiv.org/pdf/2612.16984",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/VectorSpaceLab/Search-Engine-Bench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16984",
+      "scraped_at": "2026-12-12T13:56:04.563275"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.14377",
+    "authors": [],
+    "stars": "41",
+    "details": {
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "abstract": "This is an automated message from the Librarian Bot . I found the following papers similar to this paper. The following papers were recommended by the Semantic Scholar API Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning (2026) EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation (2026) WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation (2026) Frontier LLMs Enter the World of Robotics: A Cross-Model Evaluation on RoboColiseum (2026) AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control (2026) Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents (2026) Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution (2026) Please give a thumbs up to this comment if you found it helpful! If you want recommendations for any Paper on Hugging Face checkout this Space You can directly ask Librarian Bot for paper recommendations by tagging it in a comment: @librarian-bot recommend",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14377",
+      "pdf_url": "https://arxiv.org/pdf/2612.14377",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/kaname-madoka18/MobileRUA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14377",
+      "scraped_at": "2026-12-12T13:56:06.563774"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "paper_url": "https://huggingface.co/papers/2612.17335",
+    "authors": [],
+    "stars": "20",
+    "details": {
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "abstract": "ReMemSplat: Retrieval from Token Memory for Gaussian Splatting Streaming feed-forward 3D Gaussian Splatting enables scalable reconstruction of long sequences and scene updates by processing a stream of input images. However, existing methods predict pixel-aligned Gaussians, which leads to redundant Gaussians in overlapping regions, making the representation heavy, accumulating misalignment across chunks, and causing chunks to interfere with and corrupt each other's renderings. To address this, the paper introduces ReMemSplat, which extends query-based feed-forward 3DGS with two memories: 🔹 3D Gaussian spatial memory — retrieves previous Gaussians by rendering them into the current view, so queries are only initialized in newly observed or poorly reconstructed regions (no need to regenerate what's already been reconstructed) 🔹 Token memory — the decoder retrieves relevant tokens from this memory to better recover those regions 🔹 Streaming token refiner — retrieves existing tokens affected by the current chunk and refines them together with new ones, preventing any one chunk from degrading the renderings of others Results: Across five datasets, ReMemSplat outperforms both offline and streaming baselines, scales to sequence lengths where offline methods run out of memory, and supports continual scene updates. Nice approach to the redundant-Gaussian problem — instead of regenerating, it retrieves and reuses. Feels like a solid step toward combining memory efficiency with long-term consistency in streaming 3DGS.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17335",
+      "pdf_url": "https://arxiv.org/pdf/2612.17335",
+      "github_links": [
+        "https://github.com/cvlab-kaist/ReMemSplat",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17335",
+      "scraped_at": "2026-12-12T13:56:08.543769"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+    "paper_url": "https://huggingface.co/papers/2612.14489",
+    "authors": [],
+    "stars": "33",
+    "details": {
+      "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+      "abstract": "🚨 Real-time detection has a new state of the art. Introducing H2-DETR 🚀 🏆 61.0 COCO AP, the best of any real-time detector 🎭 51.1 mask AP, the first real-time model above 50 🪶 55.1 AP with only 10M parameters 📈 4.1–7.3 AP gains over YOLO26 with comparable parameter counts ⚡ Pushing the accuracy–latency frontier of real-time object detection and instance segmentation. 📄 Paper: https://arxiv.org/abs/2612.14489 💻 Code: https://github.com/Intellindust-AI-Lab/H2-DETR 🌐 Project: intellindust-ai-lab.github.io/projects/H2-DETR",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14489",
+      "pdf_url": "https://arxiv.org/pdf/2612.14489",
+      "github_links": [
+        "https://github.com/Intellindust-AI-Lab/H2-DETR",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14489",
+      "scraped_at": "2026-12-12T13:56:10.429877"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+    "paper_url": "https://huggingface.co/papers/2611.38678",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "abstract": "TL;DR: Causal teachers can beat bidirectional teachers in interactive video distillation. Because a DMD teacher only scores rather than samples, Causal Self Forcing (CSF) has a Diffusion-Forcing teacher score on-policy student rollouts under heavily noised history to prevent error propagation. Our 4-step 5B student outperforms bidirectional-teacher baselines on WBench (75.7 vs. 72.8) and surpasses 8B/14B models on 60s rollouts.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.38678",
+      "pdf_url": "https://arxiv.org/pdf/2611.38678",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.38678",
+      "scraped_at": "2026-12-12T13:56:12.309459"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "paper_url": "https://huggingface.co/papers/2612.17336",
+    "authors": [],
+    "stars": "27",
+    "details": {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17336",
+      "pdf_url": "https://arxiv.org/pdf/2612.17336",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/cdfan0627/Agentic-Video-Motion-Editing"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17336",
+      "scraped_at": "2026-12-12T13:56:14.252009"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+    "paper_url": "https://huggingface.co/papers/2612.16694",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "abstract": "Project page : https://carpedkm.github.io/projects/slice/index.html",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16694",
+      "pdf_url": "https://arxiv.org/pdf/2612.16694",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16694",
+      "scraped_at": "2026-12-12T13:56:16.154564"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "paper_url": "https://huggingface.co/papers/2612.17132",
+    "authors": [],
+    "stars": "17",
+    "details": {
+      "title": "Real-Time VLAs with World Model Foresight",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17132",
+      "pdf_url": "https://arxiv.org/pdf/2612.17132",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ky-ji/WM4VLA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17132",
+      "scraped_at": "2026-12-12T13:56:17.983224"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+    "paper_url": "https://huggingface.co/papers/2612.16310",
+    "authors": [],
+    "stars": "13",
+    "details": {
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "abstract": "SC-dLLM (Semi-Continuous Diffusion Language Model) enables the conversion of pretrained AR LLMs into continuous-state generators. The 7B model requires only 1.1B additional training tokens , approximately 1/41 of ELF’s training budget and 1/527 of Dream’s training budget. Rather than repeatedly resetting uncertain predictions to MASK, SC-dLLM retains and refines them in continuous space while committing confident predictions to discrete tokens. Across seven benchmarks, our 1.5B and 7B models outperform their autoregressive counterparts and discrete diffusion baselines in overall performance. On HumanEval Plus and MBPP Plus, SC-dLLM-7B outperforms Fast-dLLM v2 by 1.83 and 8.47 percentage points while achieving 1.27× and 1.14× throughput, respectively. Paper: https://arxiv.org/abs/2612.16310 Models: https://huggingface.co/xyangzhou/SC-dLLM Training Dataset: https://huggingface.co/datasets/xyangzhou/SC-dLLM-Train GitHub: https://github.com/xyangzhou/SC-dLLM Feel free to give it a try—we’d love to hear your feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16310",
+      "pdf_url": "https://arxiv.org/pdf/2612.16310",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/xyangzhou/SC-dLLM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16310",
+      "scraped_at": "2026-12-12T13:56:19.879593"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+    "paper_url": "https://huggingface.co/papers/2612.01299",
+    "authors": [],
+    "stars": "113",
+    "details": {
+      "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "abstract": "Excited to share 4K4World! 🌍 Very clear, very interesting Reconstruct a photorealistic 4K 3D scene from just a few photos, with feed-forward reconstruction in approximately 2 seconds. The reconstructed scene enables fun camera effects such as Hitchcock dolly zoom and slit-scan animations—including on casual smartphone captures! 🎬 Check out the video below. 🌐 Project: https://weiyixue999.github.io/4K4World.github.io/ 💻 Code: https://github.com/weiyixue999/4K4World 🤗 Try it: https://huggingface.co/spaces/WEIYIXUE/4K4World Code, model weights, and an online demo are available. We'd love to hear your feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.01299",
+      "pdf_url": "https://arxiv.org/pdf/2612.01299",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/weiyixue999/4K4World"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.01299",
+      "scraped_at": "2026-12-12T13:56:21.759489"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+    "paper_url": "https://huggingface.co/papers/2612.16424",
+    "authors": [],
+    "stars": "42",
+    "details": {
+      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "abstract": "Casual Exo2Ego generates a first-person video from a single third-person recording, even when the filming camera moves. We use the 3D structure of the scene and the subject’s motion to estimate their first-person camera path and guide video generation. Our method improves visual fidelity and video quality over prior approaches on Ego-Exo4D and Nymeria, and we show results on in-the-wild footage from DAVIS.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16424",
+      "pdf_url": "https://arxiv.org/pdf/2612.16424",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ShihMengLi/casual_exo2ego"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16424",
+      "scraped_at": "2026-12-12T13:56:23.680885"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+    "paper_url": "https://huggingface.co/papers/2612.13730",
+    "authors": [],
+    "stars": "19.8k",
+    "details": {
+      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "abstract": "Hi everyone! We are excited to share KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system for trillion-parameter MoE models that replaces GPU-CPU offloading with CPU-GPU co-compute. Key highlights: Layout-aware memory engine + skew-tolerant scheduling to eliminate repacking overheads, sustain efficient CPU execution, and avoid OOM failures up to 128K-token contexts. LoRA Experts that use residual GPU VRAM to accelerate convergence and improve final model quality. 4.0x–16.1x fine-tuning throughput over prior offloading systems across frontier MoE models, enabling BF16 fine-tuning of the 671B-parameter DeepSeek model (2K context) with just 10 GB of GPU VRAM alongside the host CPU. Code is available in KTransformers: https://github.com/kvcache-ai/ktransformers Feedback and questions are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13730",
+      "pdf_url": "https://arxiv.org/pdf/2612.13730",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/kvcache-ai/ktransformers"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13730",
+      "scraped_at": "2026-12-12T13:56:25.744816"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+    "paper_url": "https://huggingface.co/papers/2612.17345",
+    "authors": [],
+    "stars": "14",
+    "details": {
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17345",
+      "pdf_url": "https://arxiv.org/pdf/2612.17345",
+      "github_links": [
+        "https://github.com/Sytwu/VITRO",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17345",
+      "scraped_at": "2026-12-12T13:56:27.744912"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+    "paper_url": "https://huggingface.co/papers/2612.09618",
+    "authors": [
+      "Woojeong Baek",
+      "Younghyun Kim",
+      "Hyun-kyu Ko",
+      "Minjun Kim",
+      "woonhoko"
+    ],
+    "stars": "10",
+    "details": {
+      "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+      "abstract": "Key Idea When two agents enter a place neither has seen before, their videos should agree on what’s there. Worlds at Anchor uses shared 3D anchors to establish explicit correspondences between their views and keep the generated scenes consistent. Highlights 3D Anchor Attention: Each anchor projects into both agents’ views, letting video tokens exchange features through a shared 3D location. Anchor Sampling: We use depth from the initial frames to place anchors on visible surfaces and sample additional anchors along target camera rays to cover unseen regions. Anchor Refinement: An anchor sampled in an unseen region may initially lie in front of or behind a surface. During generation, we refine its depth along its sampling ray so it better aligns with the emerging scene geometry. SharedScene-Bench: Across five camera trajectory patterns, our model achieves the best cross-agent scene consistency among the evaluated methods in both static and dynamic scenes.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.09618",
+      "pdf_url": "https://arxiv.org/pdf/2612.09618",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/kowoonho/Worlds-at-Anchor"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.09618",
+      "scraped_at": "2026-12-12T13:56:29.603085"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+    "paper_url": "https://huggingface.co/papers/2612.16893",
+    "authors": [],
+    "stars": "13",
+    "details": {
+      "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+      "abstract": "C³-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16893",
+      "pdf_url": "https://arxiv.org/pdf/2612.16893",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/VisionXLab/C3-Edit"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16893",
+      "scraped_at": "2026-12-12T13:56:31.424303"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Perdura: The Model Decides, the Runtime Keeps State",
+    "paper_url": "https://huggingface.co/papers/2612.05288",
+    "authors": [],
+    "stars": "11",
+    "details": {
+      "title": "Perdura: The Model Decides, the Runtime Keeps State",
+      "abstract": "Most agent harnesses keep a transcript and leave the model to work out, at every step, what holds now. Perdura splits the labor: the model decides, the runtime keeps the task's state. Because the agent acts by writing code (CodeAct), the state of a task is the state of a running program: an execution ledger that settles every call, a persistent namespace of values, and a lifecycle of unfinished work. The model sees a projection of that state instead of the transcript. Score–cost frontier in 7 of 8 settings against Claude Code, Codex, Hermes and OpenClaw (WildClaw, ToolMaze, BEAM, SentinelBench × GLM-5.3-Flash, GPT-5.6 Terra) Remove any one state mechanism: a strong model keeps its score but pays 11–38% more Kill the runtime mid-task: it resumes from stored state, with no call sent twice (5 of 5) Open source (Apache-2.0): hand it a job that waits hours for a file, a time or your decision, and get a receipt of what it did.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05288",
+      "pdf_url": "https://arxiv.org/pdf/2612.05288",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/R0k1e/perdura-agent"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05288",
+      "scraped_at": "2026-12-12T13:56:33.336035"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "paper_url": "https://huggingface.co/papers/2612.16851",
+    "authors": [],
+    "stars": "8",
+    "details": {
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "abstract": "Our key components are: Sparse structure with voxel semantics. Height-aware semantic distribution lifting guides sparse structure generation. Voxel semantics are decoded from the generated structure. Mesh with face semantics. Predicted voxel semantics guide shape generation. Face semantics are then decoded, so every mesh face receives a label. Geometry- and semantics-guided appearance. Depth and semantics rendered from the mesh along a camera trajectory condition video diffusion. A text prompt sets the appearance.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16851",
+      "pdf_url": "https://arxiv.org/pdf/2612.16851",
+      "github_links": [
+        "https://github.com/cvlab-kaist/Planopolis",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16851",
+      "scraped_at": "2026-12-12T13:56:35.221109"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+    "paper_url": "https://huggingface.co/papers/2612.15683",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "abstract": "Unlocking physical AI that learns from how people handle everyday objects! 🚀 Introducing FORM-HOI, the largest exo-centric full-body 4D human-object interaction dataset: 43.6 hours, 50 people, 96 objects. With it, models reconstruct and predict these interactions better, and humanoids succeed up to 7× more often 🤖 Project page: https://nvidia-isaac.github.io/FORM-HOI/ Preview dataset (more coming soon): https://huggingface.co/datasets/nvidia/form-hoi",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15683",
+      "pdf_url": "https://arxiv.org/pdf/2612.15683",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15683",
+      "scraped_at": "2026-12-12T13:56:37.216732"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "DONK: Multiplayer World Models with Generative World State",
+    "paper_url": "https://huggingface.co/papers/2612.17162",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "abstract": "DONK generates the views of every player in a multiplayer game together with one shared row of entity states, the ball and the cars with their position, velocity, rotation and angular velocity, from the players' actions. The state can be read and edited at every step, and a one-step student generates all four Rocket League views in real time.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17162",
+      "pdf_url": "https://arxiv.org/pdf/2612.17162",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Enderfga/DONK"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17162",
+      "scraped_at": "2026-12-12T13:56:39.205358"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "paper_url": "https://huggingface.co/papers/2611.40844",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "abstract": "🚨 New Paper Alert: JARVIS-Bench 🏆 Published in NeurIPS 2026 (Evaluations and Datasets Track) ! Can AI agents truly understand humans, learn their implicit preferences, anticipate their needs, and proactively support them in everyday life? We introduce JARVIS-Bench , a comprehensive benchmark for lifelong personal intelligence agents, grounded in real-world, long-horizon multimodal human behavioral data. 👥 Real Human Data: Qualified users contributing 28–44 days of multimodal daily-life traces. 📊 Rich Dataset: 18,471 daily-life events and 4,200 ground-truth preference annotations across 8 lifestyle domains. 🎯 Four Core Capabilities: 🧠 Implicit Preference Reasoning ⚡ Proactive Help Prediction ❤️ Emotion-Aware Modeling 🔄 Cross-Domain Transfer 🧪 Large-Scale Evaluation: 54 LLMs from 11 model families, including GPT, Claude, Gemini, Grok, and leading open-weight models, evaluated across five levels of personal memory. 💡 Key Findings: Even the strongest frontier model achieves only around 50% accuracy in understanding users' implicit preferences with two weeks of behavioral history. Real behavioral traces contribute substantially more to personalization than explicit persona descriptions. Meanwhile, proactive assistance, emotional understanding, and cross-domain reasoning remain significant challenges. 🚀 Our Vision: Moving beyond reactive AI assistants toward lifelong personal intelligence agents that continuously learn, deeply understand, and proactively support humans throughout their lives. 📄 Paper: https://arxiv.org/abs/2611.40844",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.40844",
+      "pdf_url": "https://arxiv.org/pdf/2611.40844",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.40844",
+      "scraped_at": "2026-12-12T13:56:41.014964"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+    "paper_url": "https://huggingface.co/papers/2612.13194",
+    "authors": [],
+    "stars": "9",
+    "details": {
+      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+      "abstract": "TokenBrush turns realistic 3D Gaussian avatars into artistic 3D assets in under a second, with controllable style intensity, style blending, and localized stylization—all in a single feed-forward model.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13194",
+      "pdf_url": "https://arxiv.org/pdf/2612.13194",
+      "github_links": [
+        "https://github.com/Visionary-Laboratory/TokenBrush",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13194",
+      "scraped_at": "2026-12-12T13:56:43.079979"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+    "paper_url": "https://huggingface.co/papers/2612.16400",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "abstract": "We introduce B-MEM, a belief-grounded framework for procedural knowledge use in LLM agents that addresses the over-application of retrieved skills, where agents follow procedures that are unnecessary or infeasible in their current situation. Our approach integrates: An explicit natural-language belief state about the environment and task progress, inferred from past actions and observations. Belief-grounded skill adaptation that assesses each retrieved skill's applicability and utility, and rewrites its useful content into execution guidance. A single model for belief updating, skill adaptation, and acting, which can be trained further with reinforcement learning. Evaluation as an inference framework, as an RL training framework, and inside a production-grade CLI agent. Code is available at https://github.com/kms0805/B-Mem . Feedback and discussions are welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16400",
+      "pdf_url": "https://arxiv.org/pdf/2612.16400",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/kms0805/B-Mem"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16400",
+      "scraped_at": "2026-12-12T13:56:44.953992"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+    "paper_url": "https://huggingface.co/papers/2612.17119",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "abstract": "We introduce CAFE, a cost-efficient framework for explaining sparse autoencoder (SAE) features. CAFE will stop early when iterative refinement stagnates, based on a handoff rule.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17119",
+      "pdf_url": "https://arxiv.org/pdf/2612.17119",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/jiujiubuhejiu/CAFE"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17119",
+      "scraped_at": "2026-12-12T13:56:46.755194"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "paper_url": "https://huggingface.co/papers/2612.17284",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "abstract": "🍎 Apples fall down, not up. Surely a world model knows if a video is forward or backward… 🤫 Benchmarks may say yes, but there is a secret shortcut. ⏩ We reveal that video codecs leave asymmetric artifacts visible in embeddings, which can solve Arrow of Time without semantic understanding. 🌀 We introduce two complementary benchmarks: COCOCHAOS, which measures sensitivity to codec information, and AoT Codec-Free, which tests Arrow of Time understanding without video codec cues. 📊 Under both probing and violation-of-expectation evaluations, we show AoT results are sensitive to codec artifacts, which may overestimate world models’ capabilities.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17284",
+      "pdf_url": "https://arxiv.org/pdf/2612.17284",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/gmum/aot-cheat"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17284",
+      "scraped_at": "2026-12-12T13:56:48.668426"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+    "paper_url": "https://huggingface.co/papers/2612.16496",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+      "abstract": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric. Under this controlled protocol, preference-trained rewards may induce reward hacking; what works instead is zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM), which outperforms preference-trained and prompt-likelihood rewards without requiring larger backbones. Treating the prompt corpus as the RL environment, we construct scene-graph-controlled corpora and show that a two-stage short-to-long curriculum outperforms single-stage training and naive mixing. To improve rollout efficiency and diversity, we combine prefix-sharing tree sampling with training-free feature modulation and velocity norm regularization, cutting compute and gradient variance while raising accuracy. Collectively, applying this recipe yields Imago-2B, -4B, -6B, and -8B without sacrificing visual appeal, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. We release our code, prompt corpora, evaluation infrastructure, and model weights as an open recipe for T2I RL post-training.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16496",
+      "pdf_url": "https://arxiv.org/pdf/2612.16496",
+      "github_links": [
+        "https://github.com/SHI-Labs/Imago",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16496",
+      "scraped_at": "2026-12-12T13:56:50.722764"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+    "paper_url": "https://huggingface.co/papers/2612.17232",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+      "abstract": "EfficientStream is a streaming video LLM that keeps pace with a live camera, remembers events from long ago, and speaks only when it should. 📱 EfficientStream-0.8B streams live video on an iPhone 17 Pro for an hour on 8% of the battery, with 0.12 s to first token. ⚡ It caches the context instead of rebuilding it at every step, which makes it 2.6x faster at comparable accuracy. Evicted keys and values go to disk, so a question about the past brings them back without re-encoding any frame. ⏱️ Timing correction trains on the model's own rollouts so it answers once per event, raising OVO-Timing F1 by 7.8%. Code: https://github.com/ahmedheakl/EfficientStream",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17232",
+      "pdf_url": "https://arxiv.org/pdf/2612.17232",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ahmedheakl/EfficientStream"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17232",
+      "scraped_at": "2026-12-12T13:56:52.617254"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+    "paper_url": "https://huggingface.co/papers/2612.16034",
+    "authors": [
+      "Xueqing Liu",
+      "Yingming Zhou",
+      "Jiangrui Zheng",
+      "Guanqun Yang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+      "abstract": "GitHubAD (ECIR 2027 Resource Track) is a test collection for patch tracing: given a CVE description, rank the commits of the affected repository to find the one that fixes it. It is the only released patch-tracing collection that keeps the full default-branch history, here of 2,816 repositories for 8,401 CVEs. Earlier collections keep only the fixing commits, their IDs, or a capped sample, and a 5,000-commit cap would shrink the search for 4,670 of the 8,401 CVEs (55.59%). The release ships Qwen3-Embedding-8B vectors for 15.4M commits, BM25 scores, a top-100 shortlist per CVE, six archived runs on all 8,401 CVEs, and a two-annotator check of 218 CVE-commit pairs, which estimates that 92.28% of recorded fix commits are real fixes. Methods can be compared on identical inputs without cloning a repository or encoding a commit. Bulk files: https://huggingface.co/datasets/guanqun-yang/GitHubAD Labels, runs, loader, scorer: https://doi.org/10.5281/zenodo.23753278",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16034",
+      "pdf_url": "https://arxiv.org/pdf/2612.16034",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16034",
+      "scraped_at": "2026-12-12T13:56:54.617404"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "paper_url": "https://huggingface.co/papers/2612.15466",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "abstract": "Hi everyone! Author here 👋 As AI systems become increasingly capable, how can we distinguish genuine breakthroughs from reward hacking when the results are beyond our own ability to verify? Our paper explores a simple but surprising insight: Hacks are contagious; intelligence is less so. Discovering a verifier exploit may require substantial intelligence, but reusing it often does not. This asymmetry allows weaker models to help audit stronger models without having to match their capabilities. We introduce the D² Test (Demonstration and Diversification), and further show how agent networks can amplify both demonstrated and spontaneously discovered reward hacks. We hope this work opens up a new direction for auditing superhuman AI systems. Would love to hear your thoughts and feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15466",
+      "pdf_url": "https://arxiv.org/pdf/2612.15466",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15466",
+      "scraped_at": "2026-12-12T13:56:56.406770"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+    "paper_url": "https://huggingface.co/papers/2612.15170",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+      "abstract": "A discussion of gradient anomalies in multimodal training may offer one explanation for the difficulties of training models in multimodal settings.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15170",
+      "pdf_url": "https://arxiv.org/pdf/2612.15170",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15170",
+      "scraped_at": "2026-12-12T13:56:58.303513"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+    "paper_url": "https://huggingface.co/papers/2612.08451",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "abstract": "Code Repo: https://github.com/HolaYan/EffiMem_Code Website: https://holayan.github.io/EffiMem_Code/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.08451",
+      "pdf_url": "https://arxiv.org/pdf/2612.08451",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/HolaYan/EffiMem_Code"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.08451",
+      "scraped_at": "2026-12-12T13:57:00.161642"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "How to Train a Frontier LLM-based ASR Model",
+    "paper_url": "https://huggingface.co/papers/2612.15931",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "abstract": "X: https://x.com/kalyan_kpl/status/2131295422522277918",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15931",
+      "pdf_url": "https://arxiv.org/pdf/2612.15931",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15931",
+      "scraped_at": "2026-12-12T13:57:02.010727"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+    "paper_url": "https://huggingface.co/papers/2612.07307",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "abstract": "Hi everyone! I'm Peiyang Liu, first author of GoodCodeBench ( arXiv:2612.07307 ). Most coding benchmarks evaluate Fail-to-Pass bug fixing: turn a failing test green and you win. Yet in real pull requests, most code reviews happen on branches whose tests already pass — asking engineers to decouple modules, fix leaky APIs, simplify control flow, or remove duplication without breaking downstream callers. GoodCodeBench evaluates repository-level coding agents on 100 real Pass-to-Pass PR review tasks across 91 GitHub repositories , 13 languages , and 7 offline Docker lanes (2022–2026), combining offline build/test guards ( Gate 1 ), a three-family unanimous LLM judge panel ( Gate 2 : GPT-6 Astra, Claude Fable 5.2, Gemini 4 Carbon), and static complexity/clone telemetry ( Axis 3 ). Across 14 models (1,400 runs) executed in identical offline mini-swe-agent containers at each model's highest native reasoning tier, we find a widespread Green-Test Trap : 90.6% of patches ( 1,269 / 1,400 ) compile and keep existing tests green ( Gate 1 ), yet 51.9% of those green builds ( 658 / 1,269 ) still fail maintainability review due to half-finished migrations, cosmetic wrappers, untested edge-path regressions, or over-refactoring. Only 43.6% ( 611 / 1,400 ) are unanimously resolved, led by Claude Fable 5.2 (72%) and GPT-6.1 Terra (71%) , with Kimi-K3.1-Pro (41%) leading open-weight models — while models passing >95% of tests can score as low as 26% . Everything is open-sourced for full reproducibility: Code & Harness: https://github.com/PeiYangLiu/GoodCodeBench Dataset & 14-Model Leaderboard: https://huggingface.co/datasets/PeiyangLiu/GoodCodeBench Gated Runs (1,258 Candidate Patches & Structured Verdicts): https://huggingface.co/datasets/PeiyangLiu/GoodCodeBench-Runs 100 Pre-Built Offline Docker Images: https://hub.docker.com/r/ttv56/goodcodebench HF Collection: https://huggingface.co/collections/PeiyangLiu/goodcodebench-6b1ba06257e3f3c43095e765 Homepage: https://peiyangliu.github.io/GoodCodeBench Happy to answer any questions or discuss maintainability evaluation!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.07307",
+      "pdf_url": "https://arxiv.org/pdf/2612.07307",
+      "github_links": [
+        "https://github.com/PeiYangLiu/GoodCodeBench",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.07307",
+      "scraped_at": "2026-12-12T13:57:03.881278"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+    "paper_url": "https://huggingface.co/papers/2612.13611",
+    "authors": [
+      "Mingze Zhou",
+      "Jiachun Pan",
+      "Kesen Zhao",
+      "Fengda Zhang",
+      "Zijing Hu"
+    ],
+    "stars": "7",
+    "details": {
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "abstract": "Most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. We propose Visual Action-Grounded subtask Annotation (VAGA): a two-stage process that segments robot videos into action events and then aggregates them into higher-level subtasks. Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13611",
+      "pdf_url": "https://arxiv.org/pdf/2612.13611",
+      "github_links": [
+        "https://github.com/hu-zijing/VAGA",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13611",
+      "scraped_at": "2026-12-12T13:57:05.749054"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Preserving Task Principles in Recursive Self-Play",
+    "paper_url": "https://huggingface.co/papers/2612.14114",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "abstract": "Self-play can improve task accuracy while weakening adherence to basic rules—a phenomenon we call principle forgetting. We introduce Retention-Guided Self-Play (RGSP), which combines verified reference tasks with gradient constraints to retain these rules during training. Across four benchmarks and two model families, RGSP achieves higher mean accuracy than Skill Self-Play after five training rounds.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14114",
+      "pdf_url": "https://arxiv.org/pdf/2612.14114",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/yurunsheng1/RGSP"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14114",
+      "scraped_at": "2026-12-12T13:57:07.559726"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Flow Model Post-Training as Representation Distribution Matching",
+    "paper_url": "https://huggingface.co/papers/2612.16508",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "abstract": "Hi, I'm Lan, one of the authors. FlowRDM post-trains flow models with rewards. It samples a group for one prompt or one state, then matches the group to its own reward-weighted distribution in feature space. It needs no reward gradient and no likelihood. We use the same framework for image and video generation, world models, driving and robot control. Code and weights are public: https://github.com/vita-epfl/FlowRDM Implementation questions are welcome here.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16508",
+      "pdf_url": "https://arxiv.org/pdf/2612.16508",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/vita-epfl/FlowRDM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16508",
+      "scraped_at": "2026-12-12T13:57:09.383188"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+    "paper_url": "https://huggingface.co/papers/2609.38492",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+      "abstract": "Revised v2 (Dec 2026): 6 pages, full LaTeX source, 6-module audit (100 machine-checked theorems, 0 sorry, Lean v4.28.0 / Mathlib v4.28.0), Zenodo archive https://doi.org/10.5281/zenodo.25019442 .",
+      "arxiv_page_url": "https://arxiv.org/abs/2609.38492",
+      "pdf_url": "https://arxiv.org/pdf/2609.38492",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/pCwOrM/gap-lean4-port"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2609.38492",
+      "scraped_at": "2026-12-12T13:57:11.195990"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+    "paper_url": "https://huggingface.co/papers/2612.09231",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "abstract": "We present OmniDiMM , an Omni - Dim ensional M ultimodal Foundation M odel capable of any-to-any modelling across a diverse set of 1D, 2D and 3D modalities. Our method enables any-to-any prediction across: 1D : Captions, Metadata and Colour palettes 2D : RGB, Depth, Surface normals, Edges, Masks and Feature maps from DINOv2 and CLIP 3D : Mesh geometry, 3D gaussian splats, NeRF weights, 3D grid RGB & density, Voxels, UDFs, Bounding boxes and 3D part features This any-to-any prediction is enabled by a suite of novel tokenizers we develop for 3D modalities, which enable masked modelling of 3D modalities in the same space as existing 1D and 2D modalities. Our model is capable of a vast range of tasks out of the box beyond just the standard tasks of 3D generation from images. OmniDiMM can perform generation steered by coarse input modalities, decompose objects into parts, retrieve objects & views and much more without any additional training.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.09231",
+      "pdf_url": "https://arxiv.org/pdf/2612.09231",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/EPFL-VILAB/omnidimm"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.09231",
+      "scraped_at": "2026-12-12T13:57:13.161579"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+    "paper_url": "https://huggingface.co/papers/2612.16118",
+    "authors": [
+      "Wei Su",
+      "Yelu Zeng",
+      "Pinzhou Guan",
+      "Shuangxi Miao",
+      "zx-Xie"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "abstract": "We introduce TrustCC, a reliability-oriented framework for remote sensing image change captioning that addresses object hallucination and insufficient directional change modeling. Our approach integrates: Zero-shot semantic prior grounding using RemoteCLIP. Semantic-guided asymmetric change perception for modeling addition and removal cues. Dynamic visual-semantic fusion for reliable caption generation. Reference-based CHAIR evaluation for object hallucination assessment. TrustCC achieves competitive captioning performance and reduced object hallucination on LEVIR-CC and WHU-CDC. Code and weights will be available at https://github.com/zxXie-Air/TrustCC after a possible publication. Feedback and discussions are welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16118",
+      "pdf_url": "https://arxiv.org/pdf/2612.16118",
+      "github_links": [
+        "https://github.com/zxXie-Air/TrustCC",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16118",
+      "scraped_at": "2026-12-12T13:57:15.017946"
+    },
+    "scraped_date": "2026-12-12"
+  },
+  {
+    "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+    "paper_url": "https://huggingface.co/papers/2612.15277",
+    "authors": [],
+    "stars": "17",
+    "details": {
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "abstract": "a steerable wam in the era of agent !",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15277",
+      "pdf_url": "https://arxiv.org/pdf/2612.15277",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/hanyangyu1021/Steer-S1"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15277",
+      "scraped_at": "2026-12-12T13:57:16.912610"
+    },
+    "scraped_date": "2026-12-12"
   }
 ]
