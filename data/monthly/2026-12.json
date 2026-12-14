@@ -14460,5 +14460,771 @@
       "scraped_at": "2026-12-13T12:01:44.020443"
     },
     "scraped_date": "2026-12-13"
+  },
+  {
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "paper_url": "https://huggingface.co/papers/2612.16318",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16318",
+      "pdf_url": "https://arxiv.org/pdf/2612.16318",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16318",
+      "scraped_at": "2026-12-14T12:50:01.489253"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "paper_url": "https://huggingface.co/papers/2612.17072",
+    "authors": [
+      "Yutao Wang",
+      "Yunfan Lou",
+      "Tianyi Xia",
+      "ShiyuHuang",
+      "LPY"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "abstract": "TL;DR: OpenSauce lets coding agents turn what one lab learned about a robot task into a readable, shareable task skill , which another agent then adapts to a different robot through that robot's environment MCP , with no demonstrations and no training . 🎬 Video: robots assembling a tangram heart and drawing a group portrait, plus the full download-and-adapt loop on the project page. Why skills instead of weights? Development experience (action order, when a strategy applies, failure modes and fixes) usually stays in one lab's code or in policy weights that need new data and retraining for every embodiment. OpenSauce keeps it explicit: 📖 Task skill : platform-agnostic strategy, applicability conditions, failure modes and remedies, reference code 🔌 Environment MCP : platform-bound sensors, control interfaces, calibration and limits 🤖 Coding agent : combines the two into a program for the robot at hand Key results (8 simulation platforms, 2 real robot embodiments; frozen skills, fresh agent context, no help from skill authors): Mean test success: 41.1% → 93.3% (sim-to-sim), 30.0% → 89.4% (sim-to-real), 30.0% → 94.4% (real-to-real) Adaptation time −33.5% to −46.5% , tokens −29.8% to −47.7% vs. developing from scratch RoboDojo → RoboSuite: 100% for $0.88 in API cost, vs. at most 61.3% for π0.5 / FastWAM trained on 3,000 demos with up to 406 GPU-hours LIBERO-Plus perturbations: 83.3% vs. at most 70.7% Distill with a strong model, adapt with a cheap one: open-weight DeepSeek V4.1 Flash cuts adaptation cost by 73.9% (83.6% vs. 90.9% success) We also find that choices familiar from model training, such as when to stop, joint vs. separate learning, and hard-to-easy ordering, shape both cost and transfer during skill distillation. 🔗 Links Project page: https://robot-opensauce.github.io/ Skill Hub (upload / download / reproduce skills): https://robot-opensauce.com/ Discord: https://discord.gg/BPsNSDj6Ja OpenSauce is open source (Apache 2.0). We'd love for you to try a skill on your own robot and report back. Failed reproductions count as contributions too! 🍳",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17072",
+      "pdf_url": "https://arxiv.org/pdf/2612.17072",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17072",
+      "scraped_at": "2026-12-14T12:50:03.342341"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "paper_url": "https://huggingface.co/papers/2612.18627",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "abstract": "Hi everyone! 👋 We're excited to introduce Lento 1.0 , an open-weight, real-time generalist Robot-Use Agent (RUA) built on Qwen3.8-27B . Trained at a Minimal-Complete Agent-Robot Interface (Min ARI, $I^ $) * via pure-simulation closed-loop trajectory SFT (~6.6k trajectories, zero RL, zero real-robot data), Lento 1.0 achieves strong zero-shot generalization in both simulation and the real world. ✨ Key Highlights Inverted-U Effect of ARIs: Varying interface expressivity reveals a bias–variance trade-off favoring a minimal-complete 5-primitive interface ( ground , move_pose , move_delta , set_gripper , finish + mobile/bimanual extensions). This reduces manipulation to three transferable capabilities: semantic-spatial grounding, 3D relative motion, and closed-loop self-correction. Broad Zero-Shot Generalization (CoT-Free): Across 8 simulation benchmarks (4 seen + 6 unseen splits), Lento 1.0 lifts Base Qwen from 7.04% to 52.44% overall (56.90% seen, 49.47% unseen)—leading open-weight RUAs and approaching GPT-6 Astra (54.40%), while preserving general multimodal & reasoning capabilities (93.96% on AIME 2026). Zero-Shot Physical Deployment: Transfers directly from simulation to Franka FR3 (82.5% avg across 4 tabletop suites vs. 30.0% Base Qwen), bimanual ARX X5 , and bimanual YAM , handling open-ended world-knowledge tasks such as whiteboard drawing, equation solving, and physical 4×4 Sudoku. Real-Time Serving with RUAInfer & RLark: Achieves 0.57 s median simulation inter-action latency (1×B300), 0.89 s network-excluded real-world E2E latency (>10× faster than GPT-6 Astra), and 97 ms observation-to-policy wait via pre-settling cloud-edge overlap. 🔗 Resources 🌐 Project Page: lento-1.github.io 🤗 Model Weights: RLinf/Lento-1.0 💻 Code (RPent): github.com/RLinf/RPent ⚡ Serving (RUAInfer): github.com/RLinf/RUAInfer 🔗 Cloud-Edge (RLark): github.com/RLinf/RLark Feel free to check out the weights and code, and let us know if you have any questions or feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18627",
+      "pdf_url": "https://arxiv.org/pdf/2612.18627",
+      "github_links": [
+        "https://github.com/RLinf/RPent",
+        "https://github.com/RLinf/RUAInfer",
+        "https://github.com/RLinf/RLark",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18627",
+      "scraped_at": "2026-12-14T12:50:05.289656"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "paper_url": "https://huggingface.co/papers/2612.17541",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "abstract": "Robot policies learned from demonstrations know what to do with a partner, but not when . We introduce CollaParte , a benchmark that splits bimanual demonstrations so a learned policy controls only the left arm while the right arm moves on its own as a partner that pauses, slows down, or speeds up. Under a long partner pause, π0.5 drops from 46% to 10% success, yet recovers the full 46% if simply held still until the partner is ready. We trace this to action leakage in action chunking: while waiting, the predicted chunk already contains the departure after the wait, so the policy learns to guess when to move on. Fermata (replace, mask, or gate the leaked departure) raises π0.5 under long pauses from 10% to 27–34%, and on a real bimanual robot from 22% to 50% under an 8 s pause. Project page: https://worv-ai.github.io/collaparte/ Code: https://github.com/worv-ai/collaparte",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17541",
+      "pdf_url": "https://arxiv.org/pdf/2612.17541",
+      "github_links": [
+        "https://github.com/worv-ai/collaparte",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17541",
+      "scraped_at": "2026-12-14T12:50:07.208255"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "paper_url": "https://huggingface.co/papers/2612.18985",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "abstract": "The fully opened Robotic Data Platform based on Video World Model is released!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18985",
+      "pdf_url": "https://arxiv.org/pdf/2612.18985",
+      "github_links": [
+        "https://github.com/WayneJin0918/Echo-RoboWorld",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18985",
+      "scraped_at": "2026-12-14T12:50:08.970501"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+    "paper_url": "https://huggingface.co/papers/2612.10413",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+      "abstract": "Project page (interactive demos): https://da-eun07.github.io/superart",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.10413",
+      "pdf_url": "https://arxiv.org/pdf/2612.10413",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.10413",
+      "scraped_at": "2026-12-14T12:50:10.700496"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "paper_url": "https://huggingface.co/papers/2612.15490",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "abstract": "👋 Hi everyone! We're excited to share StreamJIT , our work on timely and proactive video interaction. Can a video assistant keep watching, prepare responses in advance, and speak up at exactly the right moment? We introduce a duplex inference architecture that performs continuous visual perception and candidate answer generation in parallel. By decoupling answer preparation from notification delivery, StreamJIT learns both what to say and when to say it. We also introduce JIT-Respond , a benchmark for evaluating complete monitoring request fulfillment in streaming video interaction. 🚀 Key results: 58% less waiting time (0.89s → 0.37s) after the notification decision, compared with triggered asynchronous generation. 2.5× higher request fulfillment rate (15.58% → 38.96%) compared with our Qwen3-VL-4B-Instruct baseline. We'd love to hear your thoughts and feedback! 🤗",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15490",
+      "pdf_url": "https://arxiv.org/pdf/2612.15490",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/YXY0807/StreamJIT"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15490",
+      "scraped_at": "2026-12-14T12:50:12.498052"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+    "paper_url": "https://huggingface.co/papers/2612.18226",
+    "authors": [
+      "Jiayu Liu",
+      "Yisen Gao",
+      "Zecong Tang",
+      "Yue Guo",
+      "zongqing0068"
+    ],
+    "stars": "5",
+    "details": {
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "abstract": "Hi everyone! Happy to share our paper CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information, along with our open-source code, checkpoints, and cold-start dataset. When equipping LLM agents with world models to anticipate action outcomes, existing methods mostly train the world model to reproduce the full next observation, spending capacity on task-irrelevant details that can bury what the decision actually needs, or rely on predefined summary formats. Even when jointly trained with the agent, the world model's objective typically remains fixed, passively receiving more training data as the agent improves. To address these issues, we propose CoWISE, which jointly trains the agent and the world model within a single shared backbone and lets downstream task outcomes determine both what world information to predict and in what form. A cold-start stage first teaches the world model to express action outcomes across diverse text forms (such as state changes, structured facts, and task-relevant summaries) as well as executable code. During joint reinforcement learning, the agent decides whether to keep or revise candidate actions based on these predictions, allowing the world model's learning objective to adapt continually as the agent evolves. Across four widely used general agent benchmarks, CoWISE with only 7B and 9B backbones outperforms all baselines and surpasses several frontier proprietary LLMs on average. Further analyses show that even without calling the world model at test time, the standalone agent retains most of the performance gains and stays highly robust to distracting observation noise, showing that the shared backbone helps the agent internalize both outcome anticipation and the ability to locate key information in complex observations. Meanwhile, the world model converges to distinct yet cross-backbone consistent output preferences across tasks, confirming that how world information is expressed should be learned from task outcomes rather than predefined. GitHub: https://github.com/HKUST-KnowComp/CoWISE Cold-Start Dataset: https://huggingface.co/datasets/zongqing0068/CoWISE-SFT ALFWorld Checkpoint (Qwen2.5-7B): https://huggingface.co/zongqing0068/CoWISE-ALFWorld-Qwen2.5-7B WebShop Checkpoint (Qwen3.5-9B): https://huggingface.co/zongqing0068/CoWISE-WebShop-Qwen3.5-9B Feedback and discussions are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18226",
+      "pdf_url": "https://arxiv.org/pdf/2612.18226",
+      "github_links": [
+        "https://github.com/HKUST-KnowComp/CoWISE",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18226",
+      "scraped_at": "2026-12-14T12:50:14.268701"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "paper_url": "https://huggingface.co/papers/2612.18769",
+    "authors": [],
+    "stars": "15",
+    "details": {
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "abstract": "TL;DR — What is RSI-Compass? We built RSI-Compass to turn self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical, leakage-free evaluation across realistic long-horizon R&D tasks (2–8 h sandboxes, independent verifiers, and LLM policy audits). 3 Key Takeaways from v0.1 (5 task families · 10 tasks · 6 frontier systems · 3 evolution paradigms): No single frontier system dominates (Tier 0): Strengths split clearly between AI systems and AI4S tasks. Outer-loop self-improvement works (Tier 1): Evolving a mid-tier model ( GLM 5.3 Flash ) via HyperAgents / Hill Climb boosts all 5 families and surpasses all 6 static frontier baselines on BioHarness-Omics ( 77.8 → 93.3 , vs. best static 88.9 ) and JEV Decision20K ( 43.9 → 52.2 , vs. best static 51.4 ). Naive evolution is brittle (Near-Transfer Paradox): Gains amplify on Protein Modeling ( +32% ) and LLM Post-Training ( +22% ), attenuate on harnesses, and trigger negative transfer ( −5% / −10% ) on JEV Mixed40K when aggressive updates overfit the Base task (whereas lighter Skills Evolve stays positive at +6% ). Links: Code & Verifiable Containers: https://github.com/hypervolve-ai/rsi-compass Project Page & Live Leaderboard: https://hypervolve-ai.github.io/rsi-compass/ Benchmark Assets: https://huggingface.co/datasets/hypervolve-ai/rsi-compass-assets Open questions for the community: What new task families or self-evolution methods would you most like to see in v0.2? Have you observed similar negative-transfer failure modes when evolving agent harnesses or training recipes across target scales?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18769",
+      "pdf_url": "https://arxiv.org/pdf/2612.18769",
+      "github_links": [
+        "https://github.com/hypervolve-ai/rsi-compass",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18769",
+      "scraped_at": "2026-12-14T12:50:16.029812"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "paper_url": "https://huggingface.co/papers/2612.18943",
+    "authors": [],
+    "stars": "2.35k",
+    "details": {
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "abstract": "huggingface: https://huggingface.co/Qwen/Qwen-Image-2.1 modelscope: https://modelscope.cn/models/Qwen/Qwen-Image-2.1 github: https://github.com/QwenLM/Qwen-Image-2.1 blog: https://qwen.ai/blog?id=qwen-image-2.1",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18943",
+      "pdf_url": "https://arxiv.org/pdf/2612.18943",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/QwenLM/Qwen-Image-2.1"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18943",
+      "scraped_at": "2026-12-14T12:50:17.814303"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.18324",
+    "authors": [
+      "Yijun Chen",
+      "Shengpeng Ji",
+      "Yifu Chen",
+      "Chong Deng",
+      "Tianle Liang"
+    ],
+    "stars": "5",
+    "details": {
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4% and 9.1% in VStyle Overall, and 5.6% and 4.4% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18324",
+      "pdf_url": "https://arxiv.org/pdf/2612.18324",
+      "github_links": [
+        "https://github.com/MM-Speech/WaveRL",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18324",
+      "scraped_at": "2026-12-14T12:50:19.617084"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+    "paper_url": "https://huggingface.co/papers/2612.16368",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16368",
+      "pdf_url": "https://arxiv.org/pdf/2612.16368",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16368",
+      "scraped_at": "2026-12-14T12:50:21.390971"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+    "paper_url": "https://huggingface.co/papers/2612.09384",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+      "abstract": "Hi everyone! We are excited to open-source SiliconCoder , a 27B code LLM built for semiconductor engineering across the chip design flow, jointly developed by researchers from Tsinghua University, Zhiman AI, UCAS, Tongji University, and Beihang University. Key Highlights Strong gains across 10 semiconductor coding benchmarks: Built on Qwen3.8-27B, SiliconCoder improves over its base model on all 10 benchmarks spanning RTL, VHDL, Python-embedded HDLs, SPICE netlists, and DRC scripting—raising the average score from 52.47% to 70.93% (+18.46 pts) , including +46.13 pts on PyHDL-Eval (19.64% → 65.77%) and +44.80 pts on Rule2DRC (4.90% → 49.70%). 27B matching a 2.8T teacher: With ~100× fewer parameters, SiliconCoder performs on par with its 2.8T distillation teacher Kimi K3 ( 70.93% vs. 70.97% ), outperforms it on 5 of the 10 benchmarks, and ranks 2nd among all evaluated open-weight models (behind only Kimi K3). 37.2% fewer output tokens: Average output length (including reasoning) drops from 13,423 to 8,432 tokens per problem (−37.2%), with every single benchmark showing both shorter outputs and higher accuracy. How It Works Knowledge-Tree-Driven Data Flywheel: We map six stages of the semiconductor design flow to 21 open-source packages and organize each package into a functional knowledge tree linking source code, user guides, and development records (PRs/issues). Anchoring single-node and cross-node verifiable coding tasks to tree nodes allows held-out validation errors to guide four rounds of targeted collection and synthesis, yielding 22,770 verified tasks . Two-Stage Training (Verified Distillation + Self-Selection & GT-Guided Repair): After Stage 1 distills verified teacher demonstrations (S1: 67.81%), Stage 2 assesses S1's mastery per task via pass-rate tiering. Solvable tasks are consolidated using S1's own verified responses, while unsolved tasks use the ground-truth answer as training-only privileged information to guide error reflection followed by continuation without the ground truth. Training with an easy-to-hard pass-rate curriculum brings the final model (S2) to 70.93% (+3.12 pts over S1) . Main Results Across 10 semiconductor coding benchmarks, SiliconCoder (27B) outperforms Qwen3.8-27B on every benchmark (52.47% → 70.93%, +18.46 pts) with 37.2% fewer output tokens, matching its 2.8T teacher Kimi K3 (70.97%) with ~100× fewer parameters. Feel free to try out the weights and let us know if you have any questions or feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.09384",
+      "pdf_url": "https://arxiv.org/pdf/2612.09384",
+      "github_links": [
+        "https://github.com/Zhiman-BJ/SiliconCoder",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.09384",
+      "scraped_at": "2026-12-14T12:50:23.208393"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+    "paper_url": "https://huggingface.co/papers/2612.13193",
+    "authors": [],
+    "stars": "58",
+    "details": {
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "abstract": "One shared harness, evolved through execution. Robota-RSI improves a strategy and tool library while keeping model weights fixed. Pre-training and consolidation produce Robota-Harness, shared across RoboDojo configurations and transferred directly to other backbones. Against Opus 5.5 without a harness, it raises RoboDojo success from 9.1% to 49.4%, and on the layouts both solve it runs 2.44× faster at $0.52 per episode, 62.2% less. On LIBERO, with a new platform adapter, it lifts the open-weight base Qwen3.8-27B from 2% to 38% success (1/48 → 18/48). Downstream post-training adapts a separate copy to each new task.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13193",
+      "pdf_url": "https://arxiv.org/pdf/2612.13193",
+      "github_links": [
+        "https://github.com/robota-ai/robota",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13193",
+      "scraped_at": "2026-12-14T12:50:25.098938"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+    "paper_url": "https://huggingface.co/papers/2612.03282",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+      "abstract": "✨ Highlights We propose Intact Semantic Representation-Guided Discrete Diffusion (IRD) , a joint image–representation modeling framework that combines the benefits of semantic guidance with high-fidelity image reconstruction. We identify incomplete semantic propagation during progressive unmasking as a key bottleneck in joint discrete diffusion, and address it with a dedicated self-conditioning mechanism that reuses previous predictions to provide intact semantic guidance. Our method achieves a state-of-the-art FID of 1.17 on class-conditional ImageNet 256×256 among masked discrete diffusion methods, achieving comparable generation quality to their leading continuous counterparts.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03282",
+      "pdf_url": "https://arxiv.org/pdf/2612.03282",
+      "github_links": [
+        "https://github.com/yuemingPAN/IRD",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03282",
+      "scraped_at": "2026-12-14T12:50:27.039748"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+    "paper_url": "https://huggingface.co/papers/2612.16349",
+    "authors": [
+      "Han Cai",
+      "Song Han",
+      "Yu Cheng",
+      "Yuyang Zhao",
+      "JusenK"
+    ],
+    "stars": "7",
+    "details": {
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "abstract": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional outputs, which separates how much attention each region receives from how this attention is distributed within the region. In video models, this distribution is highly regular. Once normalized within each key frame, the spatial attention of each head follows a head-specific pattern that recurs across frames and inputs, and a per-head template calibrated offline reduces the conditional KL divergence by 66.3% relative to a uniform pattern. Building on this structure, we propose Frame Attention, which computes exact attention on routed blocks and reconstructs the remaining blocks at low cost from the calibrated templates, weighted by attention masses estimated from pooled queries and keys. We evaluate Frame Attention on Wan2.1-1.3B and LTX-Video and further scale it to the 33B-parameter MiniMax-H3. With about 10% exact attention, it generates the videos closest to those of dense attention and achieves the highest overall VBench scores among the sparse methods, while running 5.3times faster than FlashAttention and 1.7times faster end to end. Code is available at https://github.com/JusenD/FrameAttention",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16349",
+      "pdf_url": "https://arxiv.org/pdf/2612.16349",
+      "github_links": [
+        "https://github.com/JusenD/FrameAttention",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16349",
+      "scraped_at": "2026-12-14T12:50:28.840461"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+    "paper_url": "https://huggingface.co/papers/2612.12662",
+    "authors": [
+      "Shasha Guo",
+      "Can Wang",
+      "Yuexiang Xie",
+      "Haoran Chen",
+      "gaohaowen"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+      "abstract": "Both videos show the bee. Which one gives it a close-up? Vibrics fixes a rubric for each request before scoring. It checks the rewritten prompt, available process records and final video to locate missed requirements. Vibrics-Refine uses that diagnosis to revise the shot plan. Vibrics-Bench spans 240 requests and 25 pipelines, yielding 6,000 videos. In 120 five-way comparisons, experts gave Vibrics-Refine 54.38% of first-place credit, compared with 17.08% for VISTA. The first three pairs are HappyWan demonstrations made after the study. The floating market comes from the LTX 2.5 refinement experiment. Watch the comparisons · Explore 16 sample requests and five tables",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12662",
+      "pdf_url": "https://arxiv.org/pdf/2612.12662",
+      "github_links": [
+        "https://github.com/Siaaaaaa1/vibrics-project",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12662",
+      "scraped_at": "2026-12-14T12:50:30.655702"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "paper_url": "https://huggingface.co/papers/2612.12533",
+    "authors": [
+      "Zhaoyang Liu",
+      "Haoran Chen",
+      "Liang Pang",
+      "Shasha Guo",
+      "gaohaowen"
+    ],
+    "stars": "3",
+    "details": {
+      "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+      "abstract": "How can one verified run both generate training data and guide credit assignment in reinforcement learning? An agent finds both bills and gets the $44.50 total right. But it creates one reminder when the user asked for one per bill. Should every step get the same penalty? In AnyTool-Agent, we build tasks from APIs and verify expert solutions in a sandbox. The full run becomes a supervised demonstration. We replay its key operations in a fresh sandbox to give EGPO a reference for scoring individual actions. When some rollouts succeed and others fail, a useful lookup can receive a smaller penalty even in a failed run. Try the demo · Get the training data · Run the 9B recipe",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12533",
+      "pdf_url": "https://arxiv.org/pdf/2612.12533",
+      "github_links": [
+        "https://github.com/Siaaaaaa1/anytool-agent",
+        "https://github.com/huggingface",
+        "https://github.com/Siaaaaaa1/anytool-agent#quickstart"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12533",
+      "scraped_at": "2026-12-14T12:50:32.408534"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+    "paper_url": "https://huggingface.co/papers/2612.03355",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "abstract": "We introduce LatentCommBench , a controlled benchmark and diagnostic study comparing 7 training-free and learned latent communication methods (exchanging hidden states or KV caches) across shared-input collaboration and private-evidence transfer. Evaluating accuracy, end-to-end latency, and payload under a unified accounting, we find that no latent method surpasses single-model or text-based baselines on average—the strongest learned interface still trails text communication by 11.81 points while transmitting ~12,700× the payload. Our mechanism analyses trace these shortfalls to ignored message content, cache contamination, numerical fragility in continuous recursion, and low signal-to-noise ratio, calling for text-anchored and causally verified evaluation of future latent channels. Feedback and discussion are welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03355",
+      "pdf_url": "https://arxiv.org/pdf/2612.03355",
+      "github_links": [
+        "https://github.com/timechess/LatentCommBench",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03355",
+      "scraped_at": "2026-12-14T12:50:34.278493"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+    "paper_url": "https://huggingface.co/papers/2612.18631",
+    "authors": [
+      "Masato Motomura",
+      "Susumu Takeuchi",
+      "Daichi Fujiki",
+      "Daiki Chijiwa",
+      "h-otsuka"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+      "abstract": "We prove that attention linearization using random features suffers from unavoidable approximation errors that grow exponentially, even under practical input configurations.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18631",
+      "pdf_url": "https://arxiv.org/pdf/2612.18631",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Hikari43/RF-for-TFL"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18631",
+      "scraped_at": "2026-12-14T12:50:36.033527"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "paper_url": "https://huggingface.co/papers/2612.17342",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "abstract": "What if Your metric depth model could achieve 187% accuracy by knowing to \"Google\"? Introducing MAGE from Google DeepMind and Cornell University, where we let agents search the Internet for solving physical scene scales using Accidental Rulers, turning relative geometry into accurate metric depth, and using those data to train a new SOTA metric depth model.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17342",
+      "pdf_url": "https://arxiv.org/pdf/2612.17342",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17342",
+      "scraped_at": "2026-12-14T12:50:37.831780"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+    "paper_url": "https://huggingface.co/papers/2612.17323",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "abstract": "A correct answer does not necessarily mean a model understands the scene. A correct answer does not necessarily mean a model understands the scene. Excited to share Thinking with Spatial Evidence (EvidenceThinker)! 🚀 We propose shifting video spatial reasoning from answer-centric to evidence-centric learning. Instead of simply predicting answers, we teach VLMs to identify question-relevant objects in 3D and reason over explicit geometric evidence. The key insight: Spatial intelligence is not just about knowing the answer, but knowing what evidence makes it correct. Our approach achieves +13.1 points on ReVSI over direct-answer training, with stronger robustness to benchmark biases. We believe evidence-centric learning is an important step toward more reliable spatial reasoning and embodied intelligence.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17323",
+      "pdf_url": "https://arxiv.org/pdf/2612.17323",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17323",
+      "scraped_at": "2026-12-14T12:50:39.636022"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+    "paper_url": "https://huggingface.co/papers/2612.14829",
+    "authors": [
+      "Xie Chen",
+      "Yifan Duan",
+      "Ningkai Wu",
+      "Zhanxun Liu",
+      "HengtaoWu"
+    ],
+    "stars": "45",
+    "details": {
+      "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+      "abstract": "X-Live:ConcurrentSpeakingandActinginReal-TimeVoiceAgents",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14829",
+      "pdf_url": "https://arxiv.org/pdf/2612.14829",
+      "github_links": [
+        "https://github.com/HengtaoWu/xlive",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14829",
+      "scraped_at": "2026-12-14T12:50:41.599227"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+    "paper_url": "https://huggingface.co/papers/2612.18043",
+    "authors": [
+      "Mohsen Imani",
+      "Ruimin Chen",
+      "Guanxiang Jing",
+      "Jingzhan Ge",
+      "Zhiling Chen"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+      "abstract": "RePract: when a precision assembly fails on the real robot, we detect it with a laser profiler, reproduce the failure in simulation, and let coding agents practice recovery there before redeploying. Laser inspection catches seating errors that look fine in RGB Failure records select simulation models and generate recovery states Agents practice on the states the current recovery program cannot solve 71.7% vs 52.3% (strongest baseline) on six sim-to-sim assembly tasks; 8/10 and 10/10 on two real-robot tasks after one practice round Project page: https://repract.github.io/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18043",
+      "pdf_url": "https://arxiv.org/pdf/2612.18043",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18043",
+      "scraped_at": "2026-12-14T12:50:43.454642"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+    "paper_url": "https://huggingface.co/papers/2612.18167",
+    "authors": [],
+    "stars": "42",
+    "details": {
+      "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+      "abstract": "The first self-evolving OCSR model",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18167",
+      "pdf_url": "https://arxiv.org/pdf/2612.18167",
+      "github_links": [
+        "https://github.com/dptech-corp/MolParser",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18167",
+      "scraped_at": "2026-12-14T12:50:45.274629"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+    "paper_url": "https://huggingface.co/papers/2612.12697",
+    "authors": [],
+    "stars": "108",
+    "details": {
+      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+      "abstract": "Loxi-Edit is a 1.3B, four-step autoregressive diffusion model for real-time, reference-guided character replacement. It replaces the performer in a live video stream with a character from a single reference image—whether a realistic person, an anime character, or an animal—while preserving the performer's motion, expressions, and scene. This repository provides a file-based inference entry point and a browser demo for Loxi-Edit . ✨ Highlights Real-time character replacement: Loxi-Edit sustains 41 FPS at 480×832 on four RTX PRO 6000 GPUs , exceeding a 24 FPS input stream's frame rate while maintaining a mean steady-state latency of 397 ms per frame for live performance and interactive applications. High-quality, temporally consistent results: Loxi-Edit preserves the driving performance and scene while maintaining the reference character's appearance over time. It achieves the highest MLLM-Scores among evaluated methods on both short- and long-video benchmarks ( 4.397 / 4.372 out of 5 , 100 cases each), outperforming runner-up XMax by 0.097 / 0.167 . In a blind study on 30 selected clips, it receives a 64.4% first-choice share among three streaming methods . Efficient autoregressive diffusion: a 1.3B, four-step model combines Dual-Stream Asymmetric Attention for motion conditioning with Stage-Local Forcing to reuse cleaner local history and Cross-Timestep Fine-Tuning to learn this dependency before distillation, supported by a progressive synthetic data pipeline.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12697",
+      "pdf_url": "https://arxiv.org/pdf/2612.12697",
+      "github_links": [
+        "https://github.com/Soul-AILab/Loxi-Edit",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12697",
+      "scraped_at": "2026-12-14T12:50:47.176011"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+    "paper_url": "https://huggingface.co/papers/2612.18922",
+    "authors": [
+      "Yuliang Liu",
+      "Haisu Guan",
+      "LangShiyun"
+    ],
+    "stars": "18",
+    "details": {
+      "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+      "abstract": "We are excited to share TRACER , a generalizable image forgery detection framework for diverse forgery forms. Can a single model detect diverse forms of image forgery? 🔍 Our Contributions We introduce Image Forgery Evidence Localization and Analysis , a unified task that focuses on identifying and analyzing anomaly evidence across diverse forgery forms. We propose TRACER , a dual-stream framework that jointly models fine-grained and logical evidence through Bidirectional Evidence Sharing and Hybrid Layer Interaction. We introduce Progressive Evidence Training , which gradually activates cross-stream interaction and further improves evidence localization and authenticity analysis. TRACER achieves state-of-the-art performance across diverse forgery scenarios, improving average localization mIoU by 8.5% and authenticity judgment accuracy by 21.7% . It also achieves 94.3% zero-shot accuracy on images generated by GPT Image 2. We have released our inference code and model weights. Training code and data are coming soon! 📄 arXiv 🌐 Project Page 💻 GitHub 🤗 Model Weights",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18922",
+      "pdf_url": "https://arxiv.org/pdf/2612.18922",
+      "github_links": [
+        "https://github.com/LangShiyun/TRACER",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18922",
+      "scraped_at": "2026-12-14T12:50:48.962836"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "paper_url": "https://huggingface.co/papers/2612.17741",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "abstract": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17741",
+      "pdf_url": "https://arxiv.org/pdf/2612.17741",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/nextBillyonair/SwingState"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17741",
+      "scraped_at": "2026-12-14T12:50:50.749037"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+    "paper_url": "https://huggingface.co/papers/2612.14598",
+    "authors": [
+      "Peng Xu",
+      "Xinze Liu",
+      "Dayan Wu",
+      "Bo Wang",
+      "Hengjie Zhu"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "abstract": "Welcome discussion!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14598",
+      "pdf_url": "https://arxiv.org/pdf/2612.14598",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Senmo996/VistaSpec-official-code"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14598",
+      "scraped_at": "2026-12-14T12:50:52.595885"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+    "paper_url": "https://huggingface.co/papers/2612.13924",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "abstract": "Can a coding agent spot a security fix before the advisory comes out? In PatchlessBench, each task asks an agent to review 200 recent commits across five repositories. The best agent missed 59% of high-severity fixes. Across eight configurations and three attempts each, 31 of 89 fixes went unflagged every time. For 22 of those 31, at least one agent was shown 90% or more of the changed code. Explore the PatchlessBench dataset",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13924",
+      "pdf_url": "https://arxiv.org/pdf/2612.13924",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13924",
+      "scraped_at": "2026-12-14T12:50:54.400843"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+    "paper_url": "https://huggingface.co/papers/2612.15773",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "abstract": "We introduce DecisionScore, a framework that uses decision models to evaluate summary faithfulness and coverage. The zero-shot version reaches 0.888 overall faithfulness at about 1/70 of G-Eval’s estimated API cost. Our fine-tuned 2B model evaluates either dimension with one forward pass per summary. Try the online demo with your own document and summary.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15773",
+      "pdf_url": "https://arxiv.org/pdf/2612.15773",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/HaohanYuan01/DecisionScore"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15773",
+      "scraped_at": "2026-12-14T12:50:56.089727"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+    "paper_url": "https://huggingface.co/papers/2612.12443",
+    "authors": [
+      "Lin William Cong",
+      "Hengshen Chen",
+      "Yixuan Zhang",
+      "whw199833",
+      "YICHEN013"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+      "abstract": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluating probability quality alongside valid-output coverage. A complementary trajectory-based method distills tool use and evidence analysis from a separate teacher corpus, then optimizes forecasts with an outcome-dominated reward. On the benchmark's 586-case market-blind development set, the final ProbTraj-SFT and ProbTraj-RL models achieve accuracies of 68.38% and 72.12%, with Brier scores of 0.2037 and 0.1453, respectively. The SFT-to-RL comparison shows a 3.74-percentage-point accuracy gain and a 28.67% relative reduction in Brier score. Together, our benchmark and post-training method provide a unified framework for developing and evaluating AI probabilistic forecasting systems.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12443",
+      "pdf_url": "https://arxiv.org/pdf/2612.12443",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12443",
+      "scraped_at": "2026-12-14T12:50:57.858715"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+    "paper_url": "https://huggingface.co/papers/2612.16782",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "abstract": "PwC: https://x.com/paperswithcodee/status/2132385450572595471",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16782",
+      "pdf_url": "https://arxiv.org/pdf/2612.16782",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16782",
+      "scraped_at": "2026-12-14T12:50:59.641477"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "Async Attention",
+    "paper_url": "https://huggingface.co/papers/2612.13771",
+    "authors": [
+      "Kristian Kersting",
+      "Philipp Scholl",
+      "Sohir Maskey",
+      "Jonas Knupp"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Async Attention",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13771",
+      "pdf_url": "https://arxiv.org/pdf/2612.13771",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13771",
+      "scraped_at": "2026-12-14T12:51:01.435265"
+    },
+    "scraped_date": "2026-12-14"
+  },
+  {
+    "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+    "paper_url": "https://huggingface.co/papers/2612.17179",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+      "abstract": "Specifically trained for RTL Verilog Testbench Stimulus generation and Functional Checking.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17179",
+      "pdf_url": "https://arxiv.org/pdf/2612.17179",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17179",
+      "scraped_at": "2026-12-14T12:51:03.217907"
+    },
+    "scraped_date": "2026-12-14"
   }
 ]
