@@ -1751,5 +1751,639 @@
       "scraped_at": "2026-12-15T18:42:10.783700"
     },
     "scraped_date": "2026-12-15"
+  },
+  {
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "paper_url": "https://huggingface.co/papers/2612.22573",
+    "authors": [
+      "Haishan Liu",
+      "Bin Yu",
+      "Shijie Lian",
+      "yichaodu",
+      "Sofilyzia"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "abstract": "Hi everyone! First author of 360°-JEPA here—happy to share a quick TL;DR and answer any questions! Planar foundation models (like DINOv3, SAM 3.1, or V-JEPA 2.1) degrade severely on 360° panoramas whenever camera tilt stretches equatorial objects into polar ERP regions. Instead of building custom spherical operators or rendering expensive multi-view specialist pseudo-labels, we asked: can plain ViTs master 360° geometry via latent prediction alone? Key takeaways: Occlusion-free spherical geometry: On a full sphere, pure 3D rotation has an exact closed-form ray bijection with zero new occlusion and zero depth dependency—turning projection warp into a pure JEPA supervision signal. Surprising mechanism: Controlled ablations show that predicting already visible rays across rotated frames (rather than masked completion) drives almost all tilt robustness (+13.06 of +13.65 rotated mIoU gain), directly suppressing warp-induced feature drift. Fast, universal & scalable: One unlabeled pass takes ~1.5 GPU-hours with zero deployment overhead, boosts 15/16 backbones, heals polar collapse on task-distilled panoramic models, and scales cleanly from 21M up to 6.7B parameters (54.98 upright / 54.49 rotated mIoU). We also release 360RepBench (14 frozen tracks across 39+ checkpoints) and PanoEnhance-10K (30k paired panoramas for deraining, dehazing, and denoising). Project page: https://deepcybo-physai.github.io/360-JEPA arXiv: https://arxiv.org/abs/2612.22573 X / Twitter : https://x.com/Sofilyzia_1/status/2132482939594420612",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.22573",
+      "pdf_url": "https://arxiv.org/pdf/2612.22573",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.22573",
+      "scraped_at": "2026-12-16T11:13:23.344894"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "paper_url": "https://huggingface.co/papers/2612.22951",
+    "authors": [],
+    "stars": "27",
+    "details": {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "abstract": "💻 Code: https://github.com/TencentARC/JiT-World 🤗 Model: https://huggingface.co/TencentARC/JiT-World 🌐 Project: https://volcverse.github.io/JiT-World/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.22951",
+      "pdf_url": "https://arxiv.org/pdf/2612.22951",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/TencentARC/JiT-World"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.22951",
+      "scraped_at": "2026-12-16T11:13:25.090285"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+    "paper_url": "https://huggingface.co/papers/2612.11004",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "abstract": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11004",
+      "pdf_url": "https://arxiv.org/pdf/2612.11004",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/SeerRay-Lab/AV-DuplexBench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11004",
+      "scraped_at": "2026-12-16T11:13:26.736244"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+    "paper_url": "https://huggingface.co/papers/2612.21257",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "abstract": "Introducing InnovatorVL-v2 , a dense 9B multimodal LLM built on Qwen3.5-9B-Base for general and scientific understanding! Key Highlights: Systematic Data Curation & Synthesis: Recursive self-improvement for continued pre-training, failure-guided evidence-grounded synthesis for SFT, and rank-based mixture optimization. VEC-RL (Visual Evidence-Calibrated RL): Outcome-Conditioned Visual Credit (OVC) redistributes sequence-level advantages across tokens. Strong Results across 22 Benchmarks: Achieves 80.18 (General), 59.71 (Scientific), and 61.56 (Spatial) averages — outperforming Qwen3.5-9B by +3.32 (General) and +17.70 (Scientific) and beating it on 21/22 benchmarks. 🌐 Project Page: https://turturturturtur.github.io/innovatorVLv2/ 🤗 Model Weights & Demo: https://huggingface.co/InnovatorLab/InnovatorVL-v2 💻 Eval Harness: https://github.com/turturturturtur/InnovatorVL-v2-eval-harness Feel free to try the model/Space and ask any questions here!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.21257",
+      "pdf_url": "https://arxiv.org/pdf/2612.21257",
+      "github_links": [
+        "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.21257",
+      "scraped_at": "2026-12-16T11:13:28.469390"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.13532",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "abstract": "🤖 How can robots learn from diverse contact experiences and close the tactile feedback loop? We introduce Touch in the Loop , a hierarchical visuo-tactile world action modeling framework for contact-rich manipulation, built upon diverse contact experiences and closed-loop tactile feedback. 🗂️ TouchAtlas — A large-scale visuo-tactile dataset comprising 32,081 trajectories across 105 tasks and 26 contact behaviors, capturing diversity in interaction strategies, contact behaviors, and execution outcomes. 🧭 TouchCompass — A hierarchical visuo-tactile world action model that closes the tactile feedback loop at two levels, correcting ongoing actions in real time and modulating the denoising process of the next action chunk with live tactile feedback. 📈 Real-world results — TouchCompass outperforms the strongest baseline by 23 points across 8 real-world manipulation tasks, with further improvements through TouchAtlas pretraining. 🌐 Project Page: https://bl9cksheep.github.io/touch-in-the-loop/ 🤗 Dataset: https://huggingface.co/datasets/bl9cksheep/TouchAtlas 💻 Code: https://github.com/bl9cksheep/touch-in-the-loop-code 🎬 Check out the video below to see Touch in the Loop in action! 👇",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13532",
+      "pdf_url": "https://arxiv.org/pdf/2612.13532",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/bl9cksheep/touch-in-the-loop-code"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13532",
+      "scraped_at": "2026-12-16T11:13:30.213229"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "paper_url": "https://huggingface.co/papers/2612.24800",
+    "authors": [],
+    "stars": "34",
+    "details": {
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "abstract": "Sage Evolve automates post-training with research agents. As model progress plateaus, black-box evaluation evolves to uncover new capability gaps. We’ve released Sage-Evolve-35B (35B total, 3B active), with strong gains in long-context reasoning and coding. Check out our interactive demos , and happy to discuss!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24800",
+      "pdf_url": "https://arxiv.org/pdf/2612.24800",
+      "github_links": [
+        "https://github.com/InternLM/Sage-Evolve",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24800",
+      "scraped_at": "2026-12-16T11:13:31.905754"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Finding scientific opportunities for artificial intelligence",
+    "paper_url": "https://huggingface.co/papers/2612.23625",
+    "authors": [
+      "Qi Li",
+      "Jiayuan Ding",
+      "Haolang Lu",
+      "Jiahao Zhao",
+      "Zhongxiang Sun"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "abstract": "What should an AI scientist work on next? 🤔 Hi everyone! 👋 We built AI Science Navigator to bridge the gap between emerging AI capabilities and open scientific questions. We analyzed 24,349 scientific question records across 24 fields. One finding stood out. Among questions that met our AI readiness criteria but showed limited AI progress, 47.2% had already seen substantial scientific progress when all scientific methods were considered. How can we identify where AI could make a genuinely new scientific contribution? We've made our question library, supporting evidence, and research plans publicly available. We'd love to hear what research opportunities you discover! 🌐 Explore AI Science Navigator 💻 GitHub",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.23625",
+      "pdf_url": "https://arxiv.org/pdf/2612.23625",
+      "github_links": [
+        "https://github.com/Jeryi-Sun/ai-science-navigator",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.23625",
+      "scraped_at": "2026-12-16T11:13:33.635182"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+    "paper_url": "https://huggingface.co/papers/2612.24999",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24999",
+      "pdf_url": "https://arxiv.org/pdf/2612.24999",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24999",
+      "scraped_at": "2026-12-16T11:13:35.337583"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+    "paper_url": "https://huggingface.co/papers/2612.15996",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "abstract": "We introduce Edge-Expert VLA (EE-VLA), an efficient and scalable framework for multi-view robotic manipulation. By integrating lightweight camera-specific visual experts that bypass the large VLM, EE-VLA achieves comparable or improved performance while substantially reducing computational overhead. Scaling from one to five cameras increases inference FLOPs by only 25%, compared to 214.5% with conventional approaches.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15996",
+      "pdf_url": "https://arxiv.org/pdf/2612.15996",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15996",
+      "scraped_at": "2026-12-16T11:13:37.003661"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+    "paper_url": "https://huggingface.co/papers/2612.24502",
+    "authors": [
+      "Weibo Gu",
+      "Peixian Chen",
+      "Wei Huang",
+      "Wei Liu",
+      "Kaichen Zhang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "abstract": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned audio, and text in causal one-second windows, so one model handles offline QA and incremental streaming, and its language model decides when to respond and at what output rate. To keep this video input efficient, its tokenizer uses codec bitcost to set the spatial granularity of RGB observations: predictable neighboring regions are merged into coarse tiles, while regions with higher coding cost retain finer granularity. This preserves full spatial coverage of every sampled frame and reuses the pretrained RGB vision encoder, allowing a single post-training stage on approximately 10.2B tokens to adapt Qwen3.5-9B to both settings. Across six benchmarks, TileStream uses 2.5--3.5 fewer visual tokens than dense input, and for a 256-frame prefix its time to first token falls from 10.50,s to 3.51,s. It achieves 63.08 on OVO-Bench and 57.51 on StreamingBench, outperforming codec-based models by over 9 points and matching its base model on OVO-Bench (+0.46), while improving StreamingBench by 9.28 points and Video-MME-v2 accuracy by 4.28 points. Our code will be publicly available at https://github.com/kcz358/TileStream .",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24502",
+      "pdf_url": "https://arxiv.org/pdf/2612.24502",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/kcz358/TileStream"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24502",
+      "scraped_at": "2026-12-16T11:13:38.748145"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+    "paper_url": "https://huggingface.co/papers/2612.20844",
+    "authors": [
+      "Xi Lin",
+      "Xiaotian Song",
+      "Rui Zhang",
+      "Tiantian Zhang",
+      "pgg3"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "abstract": "Hi everyone! Author here — excited to share Delta-Softmax Attention and Qwen3.5-9B-DeltaSoftmax ( Apache-2.0 ). Delta-Softmax makes full attention key-selectively erasable via a thresholded spherical-cap kernel ( B = 16 pages + Survival-Time RoPE ): persistent facts keep exact 0.0 drift , while stale states and closed drafts physically pop out of the KV pool in O(1) . Highlights: Beats Full KV Accuracy ( +0.38% / 130 MB on frozen Qwen3.5-9B ): 55.47% uncapped & 54.87% in a fixed 2 GB ( 0.0 B/tok ) pool vs. 53.28% full KV on LongBench v2 ( 80.13% / 78.86% vs. 77.60% on 5-task EvalScope). 0.0 B/tok to 262K ( 12.0× smaller state): Shrinks 262K state from 8.2 GB to 689 MB at 97% decode speed, beating StreamingLLM on 128K RULER ( 68.49% vs. 27.90% ). 345M Pretraining & 8× Extrapolation: 3:1 hybrid beats Gated DeltaNet PPL ( 12.45 vs. 12.53 ) at 11.9% packed active KV ( 62.0% vs. 11.2% on 4K RULER retrieval), with 100% 2× super-rank recall ( K = 256 ). CUDA Triton & Apple Silicon Metal ( 16 GB+ Mac): Native torch.mps and mlx-lm paged cache ( 4-bit / 8-bit weights + FP32 erasure gates). Links ( Apache-2.0 ): 🌐 Interactive Demo: https://papers.guo-ping.com/delta-softmax/ 💻 GitHub: https://github.com/pgg3/delta-softmax 🤗 9B Module ( 130 MB ): https://huggingface.co/pgg3/Qwen3.5-9B-DeltaSoftmax 🍎 MLX 4-bit / 8-bit: https://huggingface.co/pgg3/Qwen3.5-9B-DeltaSoftmax-MLX-4bit · https://huggingface.co/pgg3/Qwen3.5-9B-DeltaSoftmax-MLX-8bit Happy to answer any questions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20844",
+      "pdf_url": "https://arxiv.org/pdf/2612.20844",
+      "github_links": [
+        "https://github.com/pgg3/delta-softmax",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20844",
+      "scraped_at": "2026-12-16T11:13:40.446270"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+    "paper_url": "https://huggingface.co/papers/2612.24835",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "abstract": "Introducing Anneal , a unified egocentric video annotator built by adapting a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to jointly predict bimanual 3D hand poses, metric head-camera trajectories, and frame-aligned per-hand action language in one pass across monocular and synchronized stereo RGB streams. Key highlights: One-pass clip-level inference: processes a 16-second clip in 6.7 s on a single GPU without any hand detector, using bidirectional temporal context and world priors for occlusion infilling. Metric 3D hands & head camera: 1.000 / 0.992 / 1.000 hand frame accuracy and 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p) across ARCTIC, HOT3D, and EgoStandard; native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 / 13.3 mm translation RPE with lightweight KLT BA). Dual-slot bimanual action language: scores 69.33 on AnnealBench (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with 0.820 transition precision). Scaling: scaling egocentric training data to 20,000 hours reduces wrist error by 61% (57.9 -> 22.5 mm) and finger error by 48% (12.7 -> 6.6 mm) log-linearly without saturation. Project page & interactive demos: https://anneal.dex-gem.com",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24835",
+      "pdf_url": "https://arxiv.org/pdf/2612.24835",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24835",
+      "scraped_at": "2026-12-16T11:13:42.229098"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+    "paper_url": "https://huggingface.co/papers/2612.21700",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.21700",
+      "pdf_url": "https://arxiv.org/pdf/2612.21700",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/chrisx599/EVA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.21700",
+      "scraped_at": "2026-12-16T11:13:43.984945"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+    "paper_url": "https://huggingface.co/papers/2612.24271",
+    "authors": [
+      "Ziyang Ye",
+      "Yuxin Cheng",
+      "Jingxin Wang",
+      "Yuanhao Wang",
+      "Zhihao Xie"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+      "abstract": "siuuuuuuu",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24271",
+      "pdf_url": "https://arxiv.org/pdf/2612.24271",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24271",
+      "scraped_at": "2026-12-16T11:13:45.606233"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+    "paper_url": "https://huggingface.co/papers/2612.24370",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+      "abstract": "Astronomical World Modeling is coming! We just pressed fast-forward on the universe.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24370",
+      "pdf_url": "https://arxiv.org/pdf/2612.24370",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24370",
+      "scraped_at": "2026-12-16T11:13:47.268239"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+    "paper_url": "https://huggingface.co/papers/2612.24780",
+    "authors": [],
+    "stars": "5.4k",
+    "details": {
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "abstract": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4).",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24780",
+      "pdf_url": "https://arxiv.org/pdf/2612.24780",
+      "github_links": [
+        "https://github.com/baidu/Unlimited-SVG",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24780",
+      "scraped_at": "2026-12-16T11:13:49.026834"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+    "paper_url": "https://huggingface.co/papers/2612.15111",
+    "authors": [
+      "Anna Johansson",
+      "Daniel Lindmark",
+      "Erik Wallin",
+      "Karam Daaboul",
+      "Wibban"
+    ],
+    "stars": "8",
+    "details": {
+      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+      "abstract": "AGX Cave is an open-source framework for robot learning with a focus on complex machines and their interactions with deformable terrain. The paper covers applications in excavation, humanoid locomotion, forestry, space robotics, and industrial manipulation. Paper : https://arxiv.org/abs/2612.15111 Code : https://github.com/Algoryx/agxcave Physics engine : https://www.algoryx.se/agx-dynamics/ Since AGX Cave is under active development, we welcome any feedback and questions.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.15111",
+      "pdf_url": "https://arxiv.org/pdf/2612.15111",
+      "github_links": [
+        "https://github.com/Algoryx/agxcave",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.15111",
+      "scraped_at": "2026-12-16T11:13:50.842962"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+    "paper_url": "https://huggingface.co/papers/2612.12933",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "abstract": "How can a busy expert starve? In sparse MoE pretraining, experts in the first few layers can get plenty of tokens and still stop learning. This early-layer expert starvation can hide behind balanced routing and falling loss. Our team observed this during MoE pretraining. We also found signs of the same problem when we took a closer look at the MiMo and Qwen checkpoints . In MiMo, the first-layer experts we sampled had unusually similar gate projections. In Qwen, expert weight norms dipped in the first two layers. Marin’s training logs showed unusually weak gradients in early routed experts. Have you seen this pattern in your own MoE runs? In our baseline, shallow experts saw little of what came before each token. With Poisson Init , we use RoPE frequencies to give every layer a mix of short- and long-range attention heads. We rescale each head’s output to preserve variance. This adds no auxiliary loss or new hyperparameters. The animation shows how many recent tokens carry half of each head’s positional attention at initialization. Shallow experts kept learning. Attention and routed experts both contributed in every MoE block. We matched the baseline’s final validation loss with 39% fewer training tokens .",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12933",
+      "pdf_url": "https://arxiv.org/pdf/2612.12933",
+      "github_links": [
+        "https://github.com/marin-community/marin/issues/8818#issuecomment-5547222362",
+        "https://github.com/huggingface",
+        "https://github.com/jiangLLM/Poisson-Init"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12933",
+      "scraped_at": "2026-12-16T11:13:52.609375"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "paper_url": "https://huggingface.co/papers/2612.24280",
+    "authors": [
+      "Benying Tan",
+      "Mengze Hong",
+      "Yiming Li",
+      "Nanjun Zhou",
+      "Enhao Huang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "abstract": "This paper highlights a failure mode in multi-agent systems: repeated shared facts can drown out information held by only one agent. The proposed back-channel helps agents share missing facts rather than echo what is already known.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24280",
+      "pdf_url": "https://arxiv.org/pdf/2612.24280",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/EonHao/AgentEcho"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24280",
+      "scraped_at": "2026-12-16T11:13:54.277827"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "paper_url": "https://huggingface.co/papers/2612.24625",
+    "authors": [
+      "Di Jiang",
+      "Mengze Hong",
+      "Yiming Li",
+      "Kaichun Hu",
+      "Enhao Huang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "abstract": "CertMem takes an interesting approach to reliable long-term memory for LLM agents. Rather than forcing a single answer when facts conflict, it returns an answer only when supported across preferred repairs and otherwise explains the uncertainty.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24625",
+      "pdf_url": "https://arxiv.org/pdf/2612.24625",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24625",
+      "scraped_at": "2026-12-16T11:13:56.011631"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+    "paper_url": "https://huggingface.co/papers/2612.24932",
+    "authors": [
+      "Hao Wu"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+      "abstract": "Third paper in our N-gram memory series, after Delta N-gram (arXiv:2610.31125). A frozen LLM writes facts into a sparse N-gram table with forward passes only and reads them back by reciting: each generated token becomes the next 1–3-gram address.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24932",
+      "pdf_url": "https://arxiv.org/pdf/2612.24932",
+      "github_links": [
+        "https://github.com/af-74413592/looped-delta-ngram",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24932",
+      "scraped_at": "2026-12-16T11:13:57.653318"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+    "paper_url": "https://huggingface.co/papers/2612.21000",
+    "authors": [
+      "Pingrui Zhang",
+      "Xiaofang Wu",
+      "Chenxu Zhang",
+      "Haojian Huang",
+      "wenqqqq"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "abstract": "We introduce I-WAM , a world action model for in-context robot imitation from a single human RGB video using explicitly supervised interaction tokens ( region , state , and relation ) with fixed weights at test time. Trained on ~4.4K paired human–robot videos, I-WAM achieves 51.7% success on 7 unseen RoboTwin 2.0 tasks and 57.4% average success across 10 unseen real-robot tasks. Project Page: https://primorlee.github.io/I-WAM/ Code: https://github.com/primorLee/I-WAM Weights: https://huggingface.co/wenqqqq/I-WAM Data: https://huggingface.co/datasets/wenqqqq/I-WAM",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.21000",
+      "pdf_url": "https://arxiv.org/pdf/2612.21000",
+      "github_links": [
+        "https://github.com/primorLee/I-WAM",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.21000",
+      "scraped_at": "2026-12-16T11:13:59.392935"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+    "paper_url": "https://huggingface.co/papers/2612.24195",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+      "abstract": "UniBody replaces SAM 3D Body's two decoders with one: it reads the body crop and two small hand crops together, about a third of the vision tokens. Distilled from Fast SAM 3D Body on unlabeled images, it stays within a small, fixed margin of its teacher, or beats it, on all 20 metrics across five benchmarks. It runs 1.8× faster for one person and 3.1× faster for 16 (8.9× and 7.5× faster than SAM 3D Body), on 2.3× to 3.3× less GPU energy.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24195",
+      "pdf_url": "https://arxiv.org/pdf/2612.24195",
+      "github_links": [
+        "https://github.com/DaraVaram/UniBody",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24195",
+      "scraped_at": "2026-12-16T11:14:01.056414"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+    "paper_url": "https://huggingface.co/papers/2612.07945",
+    "authors": [],
+    "stars": "25",
+    "details": {
+      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.07945",
+      "pdf_url": "https://arxiv.org/pdf/2612.07945",
+      "github_links": [
+        "https://github.com/lhyfst/CutTex",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.07945",
+      "scraped_at": "2026-12-16T11:14:02.832557"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Fish Audio Automatic Turn Detection Technical Report",
+    "paper_url": "https://huggingface.co/papers/2612.21921",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
+      "abstract": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines. Across multiple languages, ATD triggers revocable speculative reply drafting after semantically complete utterances and waits through brief mid-sentence pauses. During assistant playback, it separates backchannels such as \"mm-hmm\" from true barge-ins while filtering out third-party voices and background sounds. ATD combines a causal audio encoder with a 4B-parameter hybrid language-model backbone. It streams the user's audio in 320 ms chunks alongside a binary assistant-state token, predicting a turn token per chunk in a single forward pass. On one NVIDIA H200, our internal multi-session serving engine reaches 7.5 ms median per-chunk latency for a single session and 53.3 ms 99th-percentile latency across 640 concurrent real-time sessions under sustained load. We release ATD's model weights on Hugging Face ( fishaudio/realtime1-mini-atd ). Readers can also explore and build voice agents at fish.ai/ .",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.21921",
+      "pdf_url": "https://arxiv.org/pdf/2612.21921",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.21921",
+      "scraped_at": "2026-12-16T11:14:04.541460"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+    "paper_url": "https://huggingface.co/papers/2612.20089",
+    "authors": [],
+    "stars": "9",
+    "details": {
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "abstract": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of research across multimodal training, latent reasoning, agentic vision, video understanding, and inference efficiency. We analyze how training signals can favor shortcuts, when latent states lose visual information, what bounded memory can preserve for future queries, and when another reasoning step can reduce accuracy. Our survey draws on 48 selected foundational works, 991 preprints indexed from May to November 2026, and 127 open-source repositories. Across 20 benchmarks, we distinguish tests of text-only performance from comparisons that change the visual evidence while keeping the question fixed. We propose measuring whether predictions respond correctly to changes in visual evidence and comparing methods under matched compute budgets. We close with six testable research questions for 2026-2028 and beyond, including when adaptive allocation of compute outperforms a tuned fixed policy.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20089",
+      "pdf_url": "https://arxiv.org/pdf/2612.20089",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/isLinXu/awesome-visual-reasoning"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20089",
+      "scraped_at": "2026-12-16T11:14:06.232150"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+    "paper_url": "https://huggingface.co/papers/2612.18018",
+    "authors": [
+      "Miaolei Zhang",
+      "Quzhe Huang",
+      "Yanru Li",
+      "Yixuan Qiu",
+      "TingSun"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "abstract": "TL;DR: Prefill is non-streaming decode, and decode is streaming prefill. InferGen compiles any unmodified PyTorch forward() into stateful incremental inference in 3.8-26.2s with zero lines of model code, lowering directly into vLLM, SGLang, Transformers, and a native runtime. Key results: 183/183 causal architecture families in HF Transformers 5.22.2 pass step-by-step within 1e-4 relative error (149 directly derived at 1.19e-7 median error; 34 fail closed to fallback paths) 1.00x geometric mean throughput vs. handwritten native vLLM across 6 heterogeneous models (dense, MoE, linear attention, SSM, short conv, cross-layer KV sharing) 1.09x-1.18x native SGLang on hybrid LFM2-2.6B Up to 78.0x over handwritten serial decoders and 789.1x over compiled recomputation on unsupported architectures (Ouro-2.6B, Modded-NanoGPT #41 & #85) Happy to answer any questions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18018",
+      "pdf_url": "https://arxiv.org/pdf/2612.18018",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18018",
+      "scraped_at": "2026-12-16T11:14:07.903260"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.20218",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "abstract": "EgoShift (WACV 2027) tests whether vision-language models use the image when they track an object after the camera turns. The questions state the turn, and the turn alone rules out some answers. We compute the highest score this action-only shortcut can reach, then build every turn to sit exactly at that limit. Across 36 systems, no frontier model we tested scores above 50% at 90° and 180°, and most repeat the answer they give with no image. The benchmark, model responses and audit code are public.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20218",
+      "pdf_url": "https://arxiv.org/pdf/2612.20218",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/UTSA-VIRLab/EgoShift"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20218",
+      "scraped_at": "2026-12-16T11:14:09.590359"
+    },
+    "scraped_date": "2026-12-16"
+  },
+  {
+    "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+    "paper_url": "https://huggingface.co/papers/2612.24482",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "abstract": "Check out our latest paper on EO semantic segmentation",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24482",
+      "pdf_url": "https://arxiv.org/pdf/2612.24482",
+      "github_links": [
+        "https://github.com/wolfilip/FMRefineSeg",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24482",
+      "scraped_at": "2026-12-16T11:14:11.266673"
+    },
+    "scraped_date": "2026-12-16"
   }
 ]
