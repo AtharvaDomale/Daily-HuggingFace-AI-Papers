@@ -1,0 +1,270 @@
+[
+  {
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "paper_url": "https://huggingface.co/papers/2612.21936",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "abstract": "As embodied AI advances toward real-world deployment, evaluating safety requires looking beyond physical constraints and considering the potential harm that robotic behaviors may cause to humans and other stakeholders. Embodied-SafeWorld introduces a comprehensive benchmark for human-centric safety evaluation in embodied AI. It features a hazardous-world generation pipeline, two complementary benchmarks for behavior generation and simulated execution, 21.6K paired hazardous and safe tasks spanning 9 risk categories and 6 task dimensions, and a dynamic self-evolving red-teaming framework. Evaluations across 23 models from 4 model families reveal widespread safety deficiencies, highlighting the need for more comprehensive safety evaluation in embodied AI.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.21936",
+      "pdf_url": "https://arxiv.org/pdf/2612.21936",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.21936",
+      "scraped_at": "2026-12-17T04:55:19.797588"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+    "paper_url": "https://huggingface.co/papers/2612.26190",
+    "authors": [
+      "Sihyeon Kim",
+      "Jinyoung Park",
+      "Jihwan Park",
+      "Dohwan Ko",
+      "Seohyun Lee"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "abstract": "Models learn from data. But what if data could learn from models, too? 👀 We're excited to introduce VideoFoundry, a 𝐬𝐞𝐥𝐟-𝐞𝐯𝐨𝐥𝐯𝐢𝐧𝐠 agentic data engine that autonomously improves how training data is collected and annotated for VideoLLMs. Starting from just a benchmark description, VideoFoundry continuously evolves its data construction process through two feedback loops. 🔍 𝐒𝐞𝐥𝐟-𝐞𝐯𝐨𝐥𝐯𝐢𝐧𝐠 Video Collection Agents refine their search strategies based on verifier feedback to discover more relevant and diverse videos. 🔄 𝐒𝐞𝐥𝐟-𝐞𝐯𝐨𝐥𝐯𝐢𝐧𝐠 Video Annotation Agents learn from the target VideoLLM's successes and failures to continuously improve their annotation policies. 🌍 𝐎𝐧𝐞 𝐩𝐢𝐩𝐞𝐥𝐢𝐧𝐞, 𝐝𝐢𝐯𝐞𝐫𝐬𝐞 𝐝𝐨𝐦𝐚𝐢𝐧𝐬 𝐚𝐧𝐝 𝐭𝐚𝐬𝐤𝐬. From robotics and medical video understanding to anomaly detection, spatial grounding, and temporal grounding, VideoFoundry consistently delivers strong performance across 6 benchmarks and 2 VideoLLM backbones. Even more impressively, VideoFoundry 𝐨𝐮𝐭𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐬 𝐡𝐮𝐦𝐚𝐧 𝐚𝐧𝐧𝐨𝐭𝐚𝐭𝐢𝐨𝐧 on VALU. 📈 +𝟏𝟎.𝟗 points in downstream performance 💰 𝟏𝟎.𝟑× cheaper ⚡ 𝟔.𝟗× faster Working on a new video understanding task but struggling to collect and annotate training data? That's exactly what we built VideoFoundry for. 🏭",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.26190",
+      "pdf_url": "https://arxiv.org/pdf/2612.26190",
+      "github_links": [
+        "https://github.com/mlvlab/VideoFoundry",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.26190",
+      "scraped_at": "2026-12-17T04:55:21.564246"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "paper_url": "https://huggingface.co/papers/2612.26079",
+    "authors": [
+      "Chenglong Shi",
+      "Yuxuan Cheng",
+      "Zilong Huang",
+      "Jiaxi Bi",
+      "Tongxu Luo"
+    ],
+    "stars": "8",
+    "details": {
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "abstract": "Can frontier AI agents learn how a toy works just by playing with it? We introduce Toy Challenge, a benchmark of 107 interactive tasks inspired by children's toys that evaluates four fundamental abilities: Perception, Control, Exploration, and Induction. Even on these simple toy tasks, 6 out of 10 frontier models score below 15% on Induction — discovering reusable rules through interaction. These abilities are foundational to gameplay, computer use, and embodied AI. Today's models excel at using knowledge, but acquiring knowledge through interaction remains a major challenge. Code: https://github.com/bijiaxihh/Toy-Challenge",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.26079",
+      "pdf_url": "https://arxiv.org/pdf/2612.26079",
+      "github_links": [
+        "https://github.com/bijiaxihh/Toy-Challenge",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.26079",
+      "scraped_at": "2026-12-17T04:55:23.172383"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "Grounding Dexterous World Action Models in Physical Representations",
+    "paper_url": "https://huggingface.co/papers/2612.24998",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24998",
+      "pdf_url": "https://arxiv.org/pdf/2612.24998",
+      "github_links": [
+        "https://github.com/Sage-PhysicalAI/Sage-DexMan",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24998",
+      "scraped_at": "2026-12-17T04:55:24.763771"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "paper_url": "https://huggingface.co/papers/2612.11568",
+    "authors": [
+      "Yuqian Yao",
+      "Luozhijie Jin",
+      "Enxi Wang",
+      "Bo Wang",
+      "Yang Liu"
+    ],
+    "stars": "4",
+    "details": {
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "abstract": "Which part of an AI answer will the user pick up on next? Across 40,375 real conversation turns, nearly half of follow-ups focused on something before the end of the assistant’s reply. On those turns, every model tested scored below 46% at predicting the user’s focus on its first guess. In experiments with simulated users who could only read part of each answer, moving the right passage to the front cut dialogue length by up to 42% without changing the wording. The dataset and evaluation toolkit are available on GitHub.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11568",
+      "pdf_url": "https://arxiv.org/pdf/2612.11568",
+      "github_links": [
+        "https://github.com/Linxi000/attention-misalignment",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11568",
+      "scraped_at": "2026-12-17T04:55:26.351829"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+    "paper_url": "https://huggingface.co/papers/2612.22300",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.22300",
+      "pdf_url": "https://arxiv.org/pdf/2612.22300",
+      "github_links": [
+        "https://github.com/zju3dv/PoseSpecGS",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.22300",
+      "scraped_at": "2026-12-17T04:55:27.977016"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.25599",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "abstract": "New paper on latent reasoning in Looped LLMs! Analyzing 8 pretrained models, we uncover how loops primarily refine predictions and why deeper recurrence differs from explicit chain-of-thought reasoning. https://www.alphaxiv.org/abs/2612.looped-language-models-reasoning https://x.com/realagi25/status/2133024809877372962",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.25599",
+      "pdf_url": "https://arxiv.org/pdf/2612.25599",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.25599",
+      "scraped_at": "2026-12-17T04:55:29.630811"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+    "paper_url": "https://huggingface.co/papers/2612.19947",
+    "authors": [
+      "Chaorui Zhang",
+      "Haolin Ruan",
+      "Weikang Guo",
+      "Quan Xue",
+      "yaoge777"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+      "abstract": "Hi everyone! Author here — happy to share Knowing When to Stop . Most manipulation benchmarks terminate an episode the instant a simulator success predicate turns true. When you turn that oracle stop off, pretrained VLAs routinely solve a task and then undo their own work — e.g., pulling a drawer open and then pushing it shut, or placing an object and knocking it away. Across 90 tasks and 4 VLAs (π0.5, π0, deterministic OpenVLA-OFT on LIBERO; SmolVLA on Meta-World MT50): Post-success regression is widespread: SmolVLA loses 25.8 pp already within the standard horizon (52.6% ever-solved → 26.8% at episode end), and all three LIBERO VLAs lose 12.0–15.1 pp when rollouts run longer. Brief (<10-step) predicate flickers account for only 1–6% of these failures. Predict the physical consequence of stopping, not instantaneous success: Reusing the frozen VLA's hidden states already computed during action generation ( zero extra Transformer FLOPs, <0.1 ms on CPU ), we train a lightweight stop head on 30-step freeze-and-hold outcomes and calibrate thresholds via Learn-then-Test (α = 0.05). Live closed-loop gains (standard 1H): On Meta-World, conservative stopping lifts post-hold success from 26.5% → 35.6% (+9.1 pp: 92 rescues for 1 harm, −20.3% wall-clock time) , and counterfactual-harm calibration reaches 39.8% (+13.3 pp, −32.2% wall-clock) . On LIBERO, it cuts wall-clock time by 30%–36% while improving retention (+0.9 to +3.5 pp) and staying flat at 2H–3H. Frozen stopping vs. fine-tuning: We also study teacher-anchored LoRA stop fine-tuning, offline 27B VLM label distillation (no simulator branching on LIBERO), and zero-shot composition of frozen stop heads onto fine-tuned checkpoints (−18% to −56% wall-clock on LIBERO-10). Would love to hear thoughts from anyone working on VLA evaluation, runtime monitoring, or real-robot termination!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.19947",
+      "pdf_url": "https://arxiv.org/pdf/2612.19947",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.19947",
+      "scraped_at": "2026-12-17T04:55:31.403513"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    "paper_url": "https://huggingface.co/papers/2612.25663",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "abstract": "An agent can solve more tasks and still become less useful if it spends far more tokens or makes riskier tool calls. How can we improve one objective without losing ground on the others? We introduce NavRSI , a way to improve the code around an LLM agent while keeping its model weights fixed. At each round, NavRSI uses the Pareto frontier to decide where to improve. NavSkill records which edits helped or hurt each objective, including failed attempts, and uses those lessons to guide the next edit. Across four benchmarks and five backbone models, NavRSI achieved the highest Pareto hypervolume in 23 of 30 settings under matched optimization token budgets. On AgentDyn with Qwen3.8-27B, it used 45% fewer tokens at matched utility.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.25663",
+      "pdf_url": "https://arxiv.org/pdf/2612.25663",
+      "github_links": [
+        "https://github.com/UCSB-AI/NavRSI",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.25663",
+      "scraped_at": "2026-12-17T04:55:32.981634"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+    "paper_url": "https://huggingface.co/papers/2612.25838",
+    "authors": [
+      "Joel Naoki Christoph",
+      "Justin Szczepaniak",
+      "Alex Kreischer",
+      "Arjhun Swaminathan"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+      "abstract": "We model AI developers who can conceal training compute, manipulate risk evaluations, or both, under risk-weighted compute permits. We derive the exact audit rate that deters non-compliance, show that capped fines (as in the EU AI Act) can make deterrence impossible, and find that audits tuned to each concealment method separately can fail against joint concealment. Code: https://github.com/compute-permits/joint-hiddenness",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.25838",
+      "pdf_url": "https://arxiv.org/pdf/2612.25838",
+      "github_links": [
+        "https://github.com/compute-permits/joint-hiddenness",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.25838",
+      "scraped_at": "2026-12-17T04:55:34.656327"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "Residual Ordered Action Tokenization",
+    "paper_url": "https://huggingface.co/papers/2612.00919",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Residual Ordered Action Tokenization",
+      "abstract": "We introduce Residual Ordered Action Tokenization (ROAT), which enhances ordered action representations through residual refinement without enlarging the vocabulary. ROAT improves action reconstruction fidelity while preserving flexible autoregressive generation, achieving an average simulation success rate improvement of 9.5 percentage points over OAT with negligible parameter and computational overhead. Code, model checkpoints, and datasets are publicly available. We welcome your feedback and discussions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.00919",
+      "pdf_url": "https://arxiv.org/pdf/2612.00919",
+      "github_links": [
+        "https://github.com/intcomp/roat",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.00919",
+      "scraped_at": "2026-12-17T04:55:36.251866"
+    },
+    "scraped_date": "2026-12-17"
+  },
+  {
+    "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+    "paper_url": "https://huggingface.co/papers/2612.25095",
+    "authors": [
+      "shipitsin"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "abstract": "Author here. Most persona-alignment benchmarks test sycophancy on agreeable assistants. When we tested low-agreeableness, skeptical personas on Gemma-4-31B and Qwen3.8-27B , we hit the symmetric failure— Concession Aversion : once a model gets good at refuting misconceptions ( 59/60 myths caught), it refuses to concede when the user is actually right ( 34/60 true claims conceded; 25/26 misses dismissed with snark). Key findings across 22,461 runs and 60-layer BF16 prefill experiments: Prefill truth readability: 5-fold linear probes at the final prompt token t* jump from 0.56–0.59 ROC AUC at L25 to 0.995 at L45 in both English and Russian ( 0.9986 zero-shot RU→EN transfer across disjoint domains). Single-token t* patching from a tagless check restores 120/120 RU and 118/120 EN spoken stances (concentrated in L30–L44 ), with an explicit L59 opening-word confound ( 110/120 ) documented in §6. Two negative results: both static contrastive steering ( 3.46/5 coherence) and blind QR-SVD LoRA edits prescribed by Claude Opus 5.5 , GPT-6.2-Astra , and Gemini 4 Carbon ( 203/240 best vs. 196 base; 0/102 surviving Holm correction) lost to simple one-pass tagless verification ( 239–240/240 ). Right stance, wrong math ( 6.33% ): auditing 3,505 stance-credited replies uncovered 222 factual/arithmetic hallucinations inside correct verdicts ( 3 -judge Fleiss' κ drops from 0.937 on stance to 0.513 on explanation validity). Code & MIT benchmark ( pip install persona-truth-masking-bench ), dataset, and interactive 60-layer explorer are all linked.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.25095",
+      "pdf_url": "https://arxiv.org/pdf/2612.25095",
+      "github_links": [
+        "https://github.com/the-hugin/persona-truth-masking-bench",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.25095",
+      "scraped_at": "2026-12-17T04:55:37.808020"
+    },
+    "scraped_date": "2026-12-17"
+  }
+]
