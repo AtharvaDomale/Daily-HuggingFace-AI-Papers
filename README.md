@@ -7,8 +7,8 @@
 > **Never miss groundbreaking AI research again!** Get daily updates on the hottest papers from HuggingFace, automatically curated and archived. Perfect for researchers, ML engineers, and AI enthusiasts. 🔥
 
 [![Update Daily](https://img.shields.io/badge/Update-Daily-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/actions)
-[![Papers Today](https://img.shields.io/badge/Papers%20Today-12-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
-[![Total Papers](https://img.shields.io/badge/Total%20Papers-9203+-orange?style=for-the-badge&logo=academia)](data/)
+[![Papers Today](https://img.shields.io/badge/Papers%20Today-9-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
+[![Total Papers](https://img.shields.io/badge/Total%20Papers-9212+-orange?style=for-the-badge&logo=academia)](data/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/AtharvaDomale/Daily-HuggingFace-AI-Papers?style=social)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/stargazers)
 
@@ -103,14 +103,14 @@ getTodaysPapers();
 
 <table>
 <tr>
-<td align="center"><b>📄 Today</b><br/><font size="5">12</font><br/>papers</td>
-<td align="center"><b>📅 This Week</b><br/><font size="5">122</font><br/>papers</td>
-<td align="center"><b>📆 This Month</b><br/><font size="5">810</font><br/>papers</td>
-<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9203+</font><br/>papers</td>
+<td align="center"><b>📄 Today</b><br/><font size="5">9</font><br/>papers</td>
+<td align="center"><b>📅 This Week</b><br/><font size="5">131</font><br/>papers</td>
+<td align="center"><b>📆 This Month</b><br/><font size="5">819</font><br/>papers</td>
+<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9212+</font><br/>papers</td>
 </tr>
 </table>
 
-**Last Updated:** December 17, 2026
+**Last Updated:** December 18, 2026
 
 ---
 
@@ -119,170 +119,123 @@ getTodaysPapers();
 > Latest AI research papers from HuggingFace Papers, updated daily
 
 <details>
-<summary><b>1. Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</b> ⭐ 0</summary>
+<summary><b>1. COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</b> ⭐ 1</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.21936) • [📄 arXiv](https://arxiv.org/abs/2612.21936) • [📥 PDF](https://arxiv.org/pdf/2612.21936)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.27404) • [📄 arXiv](https://arxiv.org/abs/2612.27404) • [📥 PDF](https://arxiv.org/pdf/2612.27404)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/worv-ai/COOK-E)
+
+> Reliable human-robot collaboration (HRC) requires the joint evaluation of four robot capabilities: manipulation, planning, communication, and latency. In COOK-E, a robot works with an adaptive simulated human partner in a shared kitchen workspace....
+
+</details>
+
+<details>
+<summary><b>2. ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.24235) • [📄 arXiv](https://arxiv.org/abs/2612.24235) • [📥 PDF](https://arxiv.org/pdf/2612.24235)
+
+**💻 Code:** [⭐ Code](https://github.com/Wrioste/ARISE) • [⭐ Code](https://github.com/huggingface)
+
+> ARISE brings physical reasoning to robot manipulation. A vision-language model rehearses and refines proposed actions before execution, guided by a self-evolving skill tree that accumulates and shares physical knowledge across tasks, policies, and...
+
+</details>
+
+<details>
+<summary><b>3. REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.27713) • [📄 arXiv](https://arxiv.org/abs/2612.27713) • [📥 PDF](https://arxiv.org/pdf/2612.27713)
+
+**💻 Code:** [⭐ Code](https://github.com/NVIDIA-NeMo/labs-molt) • [⭐ Code](https://github.com/huggingface)
+
+> REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling
+
+</details>
+
+<details>
+<summary><b>4. DashWorld: Benchmarking Visual World Modeling on Dashboards</b> ⭐ 2</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.17885) • [📄 arXiv](https://arxiv.org/abs/2612.17885) • [📥 PDF](https://arxiv.org/pdf/2612.17885)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/DabiriAghdam/DashWorld)
+
+> First author here! DashWorld tests whether multimodal models can predict how a screen will change before they act, using 188 real dashboards in 12 languages. Vision-language models pick the right future screenshot up to 98.6% of the time, but thei...
+
+</details>
+
+<details>
+<summary><b>5. UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.21694) • [📄 arXiv](https://arxiv.org/abs/2612.21694) • [📥 PDF](https://arxiv.org/pdf/2612.21694)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
-
-> As embodied AI advances toward real-world deployment, evaluating safety requires looking beyond physical constraints and considering the potential harm that robotic behaviors may cause to humans and other stakeholders. Embodied-SafeWorld introduce...
-
-</details>
-
-<details>
-<summary><b>2. VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation</b> ⭐ 0</summary>
-
-<br/>
-
-**👥 Authors:** Sihyeon Kim, Jinyoung Park, Jihwan Park, Dohwan Ko, Seohyun Lee
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.26190) • [📄 arXiv](https://arxiv.org/abs/2612.26190) • [📥 PDF](https://arxiv.org/pdf/2612.26190)
-
-**💻 Code:** [⭐ Code](https://github.com/mlvlab/VideoFoundry) • [⭐ Code](https://github.com/huggingface)
-
-> Models learn from data. But what if data could learn from models, too? 👀 We're excited to introduce VideoFoundry, a 𝐬𝐞𝐥𝐟-𝐞𝐯𝐨𝐥𝐯𝐢𝐧𝐠 agentic data engine that autonomously improves how training data is collected and annotated for VideoLLMs. Starting f...
-
-</details>
-
-<details>
-<summary><b>3. Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?</b> ⭐ 8</summary>
-
-<br/>
-
-**👥 Authors:** Chenglong Shi, Yuxuan Cheng, Zilong Huang, Jiaxi Bi, Tongxu Luo
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.26079) • [📄 arXiv](https://arxiv.org/abs/2612.26079) • [📥 PDF](https://arxiv.org/pdf/2612.26079)
-
-**💻 Code:** [⭐ Code](https://github.com/bijiaxihh/Toy-Challenge) • [⭐ Code](https://github.com/huggingface)
-
-> Can frontier AI agents learn how a toy works just by playing with it? We introduce Toy Challenge, a benchmark of 107 interactive tasks inspired by children's toys that evaluates four fundamental abilities: Perception, Control, Exploration, and Ind...
-
-</details>
-
-<details>
-<summary><b>4. Grounding Dexterous World Action Models in Physical Representations</b> ⭐ 4</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.24998) • [📄 arXiv](https://arxiv.org/abs/2612.24998) • [📥 PDF](https://arxiv.org/pdf/2612.24998)
-
-**💻 Code:** [⭐ Code](https://github.com/Sage-PhysicalAI/Sage-DexMan) • [⭐ Code](https://github.com/huggingface)
 
 > No abstract available.
 
 </details>
 
 <details>
-<summary><b>5. What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</b> ⭐ 4</summary>
+<summary><b>6. Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation</b> ⭐ 1</summary>
 
 <br/>
 
-**👥 Authors:** Yuqian Yao, Luozhijie Jin, Enxi Wang, Bo Wang, Yang Liu
+**👥 Authors:** Xiuze Xia, He Guan, Yuxi Wang, Jingyi Zhang, shuaiyangX
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.11568) • [📄 arXiv](https://arxiv.org/abs/2612.11568) • [📥 PDF](https://arxiv.org/pdf/2612.11568)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.06836) • [📄 arXiv](https://arxiv.org/abs/2612.06836) • [📥 PDF](https://arxiv.org/pdf/2612.06836)
 
-**💻 Code:** [⭐ Code](https://github.com/Linxi000/attention-misalignment) • [⭐ Code](https://github.com/huggingface)
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/xieshuaiyang02/Phi-WAM)
 
-> Which part of an AI answer will the user pick up on next? Across 40,375 real conversation turns, nearly half of follow-ups focused on something before the end of the assistant’s reply. On those turns, every model tested scored below 46% at predict...
+> 🚀 Introducing Φ-WAM — Predict What Matters. Trust What Is Reliable. Hi everyone! 👋 I'm one of the authors of Φ-WAM. We're excited to share our latest work on World Action Models (WAMs) for robotic manipulation. Our code is now open-source! 🧠 What ...
 
 </details>
 
 <details>
-<summary><b>6. PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering</b> ⭐ 4</summary>
+<summary><b>7. Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.22300) • [📄 arXiv](https://arxiv.org/abs/2612.22300) • [📥 PDF](https://arxiv.org/pdf/2612.22300)
-
-**💻 Code:** [⭐ Code](https://github.com/zju3dv/PoseSpecGS) • [⭐ Code](https://github.com/huggingface)
-
-> No abstract available.
-
-</details>
-
-<details>
-<summary><b>7. Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.25599) • [📄 arXiv](https://arxiv.org/abs/2612.25599) • [📥 PDF](https://arxiv.org/pdf/2612.25599)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.21511) • [📄 arXiv](https://arxiv.org/abs/2612.21511) • [📥 PDF](https://arxiv.org/pdf/2612.21511)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> New paper on latent reasoning in Looped LLMs! Analyzing 8 pretrained models, we uncover how loops primarily refine predictions and why deeper recurrence differs from explicit chain-of-thought reasoning. https://www.alphaxiv.org/abs/2612.looped-lan...
+> Blog: https://ayyyq.github.io/did-your-agent-tell-you Dataset: https://huggingface.co/datasets/ayyyq/FIDA-Bench
 
 </details>
 
 <details>
-<summary><b>8. Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies</b> ⭐ 0</summary>
+<summary><b>8. LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation</b> ⭐ 2</summary>
 
 <br/>
 
-**👥 Authors:** Chaorui Zhang, Haolin Ruan, Weikang Guo, Quan Xue, yaoge777
+**👥 Authors:** Anyi Rao, Yue Ma, Yi He, Yinhan Zhang, d4wnnn
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.19947) • [📄 arXiv](https://arxiv.org/abs/2612.19947) • [📥 PDF](https://arxiv.org/pdf/2612.19947)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.09152) • [📄 arXiv](https://arxiv.org/abs/2612.09152) • [📥 PDF](https://arxiv.org/pdf/2612.09152)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/YeyingLab/LoopHR)
+
+> 🚀 Introducing LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation . Looped transformers offer a unique opportunity to dynamically adapt computational depth to spatial complexity. LoopHR leverages this flexibility to...
+
+</details>
+
+<details>
+<summary><b>9. Dataset as Policy: Generalizing Dexterity through Agentic Composition</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.14378) • [📄 arXiv](https://arxiv.org/abs/2612.14378) • [📥 PDF](https://arxiv.org/pdf/2612.14378)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> Hi everyone! Author here — happy to share Knowing When to Stop . Most manipulation benchmarks terminate an episode the instant a simulator success predicate turns true. When you turn that oracle stop off, pretrained VLAs routinely solve a task and...
-
-</details>
-
-<details>
-<summary><b>9. NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.25663) • [📄 arXiv](https://arxiv.org/abs/2612.25663) • [📥 PDF](https://arxiv.org/pdf/2612.25663)
-
-**💻 Code:** [⭐ Code](https://github.com/UCSB-AI/NavRSI) • [⭐ Code](https://github.com/huggingface)
-
-> An agent can solve more tasks and still become less useful if it spends far more tokens or makes riskier tool calls. How can we improve one objective without losing ground on the others? We introduce NavRSI , a way to improve the code around an LL...
-
-</details>
-
-<details>
-<summary><b>10. Joint Hiddenness in Risk-Weighted Compute Permit Enforcement</b> ⭐ 0</summary>
-
-<br/>
-
-**👥 Authors:** Joel Naoki Christoph, Justin Szczepaniak, Alex Kreischer, Arjhun Swaminathan
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.25838) • [📄 arXiv](https://arxiv.org/abs/2612.25838) • [📥 PDF](https://arxiv.org/pdf/2612.25838)
-
-**💻 Code:** [⭐ Code](https://github.com/compute-permits/joint-hiddenness) • [⭐ Code](https://github.com/huggingface)
-
-> We model AI developers who can conceal training compute, manipulate risk evaluations, or both, under risk-weighted compute permits. We derive the exact audit rate that deters non-compliance, show that capped fines (as in the EU AI Act) can make de...
-
-</details>
-
-<details>
-<summary><b>11. Residual Ordered Action Tokenization</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.00919) • [📄 arXiv](https://arxiv.org/abs/2612.00919) • [📥 PDF](https://arxiv.org/pdf/2612.00919)
-
-**💻 Code:** [⭐ Code](https://github.com/intcomp/roat) • [⭐ Code](https://github.com/huggingface)
-
-> We introduce Residual Ordered Action Tokenization (ROAT), which enhances ordered action representations through residual refinement without enlarging the vocabulary. ROAT improves action reconstruction fidelity while preserving flexible autoregres...
-
-</details>
-
-<details>
-<summary><b>12. Concession Aversion: Why Skeptical Language Model Personas Reject True Claims</b> ⭐ 0</summary>
-
-<br/>
-
-**👥 Authors:** shipitsin
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.25095) • [📄 arXiv](https://arxiv.org/abs/2612.25095) • [📥 PDF](https://arxiv.org/pdf/2612.25095)
-
-**💻 Code:** [⭐ Code](https://github.com/the-hugin/persona-truth-masking-bench) • [⭐ Code](https://github.com/huggingface)
-
-> Author here. Most persona-alignment benchmarks test sycophancy on agreeable assistants. When we tested low-agreeableness, skeptical personas on Gemma-4-31B and Qwen3.8-27B , we hit the symmetric failure— Concession Aversion : once a model gets goo...
+> Can a robot learn to scoop salt, stir it into water, and wipe the spoon when no one has demonstrated the whole task? We built Dataset as Policy (DaP) at Sharpa Robotics and NTU’s MARS Lab. A coding agent reuses finger motions from 300 hours of tel...
 
 </details>
 
@@ -294,28 +247,28 @@ getTodaysPapers();
 
 | Type | Link | Papers |
 |------|------|--------|
-| 🕐 Latest | [`latest.json`](data/latest.json) | 12 |
-| 📅 Today | [`2026-12-17.json`](data/daily/2026-12-17.json) | 12 |
-| 📆 This Week | [`2026-W50.json`](data/weekly/2026-W50.json) | 122 |
-| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 810 |
+| 🕐 Latest | [`latest.json`](data/latest.json) | 9 |
+| 📅 Today | [`2026-12-18.json`](data/daily/2026-12-18.json) | 9 |
+| 📆 This Week | [`2026-W50.json`](data/weekly/2026-W50.json) | 131 |
+| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 819 |
 
 ### 📜 Recent Days
 
 | Date | Papers | Link |
 |------|--------|------|
-| 📌 2026-12-17 | 12 | [View JSON](data/daily/2026-12-17.json) |
+| 📌 2026-12-18 | 9 | [View JSON](data/daily/2026-12-18.json) |
+| 📄 2026-12-17 | 12 | [View JSON](data/daily/2026-12-17.json) |
 | 📄 2026-12-16 | 29 | [View JSON](data/daily/2026-12-16.json) |
 | 📄 2026-12-15 | 46 | [View JSON](data/daily/2026-12-15.json) |
 | 📄 2026-12-14 | 35 | [View JSON](data/daily/2026-12-14.json) |
 | 📄 2026-12-13 | 50 | [View JSON](data/daily/2026-12-13.json) |
 | 📄 2026-12-12 | 50 | [View JSON](data/daily/2026-12-12.json) |
-| 📄 2026-12-11 | 45 | [View JSON](data/daily/2026-12-11.json) |
 
 ### 📚 Weekly Archives
 
 | Week | Papers | Link |
 |------|--------|------|
-| 📅 2026-W50 | 122 | [View JSON](data/weekly/2026-W50.json) |
+| 📅 2026-W50 | 131 | [View JSON](data/weekly/2026-W50.json) |
 | 📅 2026-W49 | 304 | [View JSON](data/weekly/2026-W49.json) |
 | 📅 2026-W48 | 413 | [View JSON](data/weekly/2026-W48.json) |
 | 📅 2026-W47 | 173 | [View JSON](data/weekly/2026-W47.json) |
@@ -324,7 +277,7 @@ getTodaysPapers();
 
 | Month | Papers | Link |
 |------|--------|------|
-| 🗓️ 2026-12 | 810 | [View JSON](data/monthly/2026-12.json) |
+| 🗓️ 2026-12 | 819 | [View JSON](data/monthly/2026-12.json) |
 | 🗓️ 2026-11 | 665 | [View JSON](data/monthly/2026-11.json) |
 | 🗓️ 2026-10 | 1120 | [View JSON](data/monthly/2026-10.json) |
 | 🗓️ 2026-09 | 480 | [View JSON](data/monthly/2026-09.json) |

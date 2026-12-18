@@ -1,0 +1,191 @@
+[
+  {
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "paper_url": "https://huggingface.co/papers/2612.27404",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "abstract": "Reliable human-robot collaboration (HRC) requires the joint evaluation of four robot capabilities: manipulation, planning, communication, and latency. In COOK-E, a robot works with an adaptive simulated human partner in a shared kitchen workspace. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), a human-robot collaboration benchmark comprising five long-horizon collaborative kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. Visit our project page! https://worv-ai.github.io/COOK-E/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.27404",
+      "pdf_url": "https://arxiv.org/pdf/2612.27404",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/worv-ai/COOK-E"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.27404",
+      "scraped_at": "2026-12-18T04:16:45.059296"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+    "paper_url": "https://huggingface.co/papers/2612.24235",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "abstract": "ARISE brings physical reasoning to robot manipulation. A vision-language model rehearses and refines proposed actions before execution, guided by a self-evolving skill tree that accumulates and shares physical knowledge across tasks, policies, and robot embodiments without retraining.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.24235",
+      "pdf_url": "https://arxiv.org/pdf/2612.24235",
+      "github_links": [
+        "https://github.com/Wrioste/ARISE",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.24235",
+      "scraped_at": "2026-12-18T04:16:46.671743"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+    "paper_url": "https://huggingface.co/papers/2612.27713",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "abstract": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.27713",
+      "pdf_url": "https://arxiv.org/pdf/2612.27713",
+      "github_links": [
+        "https://github.com/NVIDIA-NeMo/labs-molt",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.27713",
+      "scraped_at": "2026-12-18T04:16:48.260131"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+    "paper_url": "https://huggingface.co/papers/2612.17885",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "abstract": "First author here! DashWorld tests whether multimodal models can predict how a screen will change before they act, using 188 real dashboards in 12 languages. Vision-language models pick the right future screenshot up to 98.6% of the time, but their descriptions capture at most 53.2% of the expected changes. The best image editor gets 53.9% of the required changes. 🌐 https://dashworldbench.github.io/ 💻 https://github.com/DabiriAghdam/DashWorld",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.17885",
+      "pdf_url": "https://arxiv.org/pdf/2612.17885",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/DabiriAghdam/DashWorld"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.17885",
+      "scraped_at": "2026-12-18T04:16:49.803293"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+    "paper_url": "https://huggingface.co/papers/2612.21694",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.21694",
+      "pdf_url": "https://arxiv.org/pdf/2612.21694",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.21694",
+      "scraped_at": "2026-12-18T04:16:51.369130"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.06836",
+    "authors": [
+      "Xiuze Xia",
+      "He Guan",
+      "Yuxi Wang",
+      "Jingyi Zhang",
+      "shuaiyangX"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+      "abstract": "🚀 Introducing Φ-WAM — Predict What Matters. Trust What Is Reliable. Hi everyone! 👋 I'm one of the authors of Φ-WAM. We're excited to share our latest work on World Action Models (WAMs) for robotic manipulation. Our code is now open-source! 🧠 What should a robot predict about the future, and how much should it trust those predictions? Existing World Action Models often predict future images or generic latent representations. However, not all future changes are equally relevant to robot control, and even relevant predictions can be unreliable under occlusions, contact ambiguity, and distribution shifts. We propose Φ-WAM , a latent World Action Model that introduces Selective Foresight through two complementary mechanisms: 🎯 Control-Relevant Future Prediction Φ-WAM learns control-relevant latent transitions from human and robot videos, guiding future prediction toward robot motion, task-relevant objects, and their interactions while reducing sensitivity to irrelevant visual changes. ⚖️ Evidence-Calibrated Action Generation Φ-WAM treats predicted futures as uncertain auxiliary evidence. A consistency-supervised residual gating mechanism adaptively regulates their influence on action generation while keeping current observations as the primary source of control information. 📊 Key Results 98.5% average success rate across all four LIBERO suites. 55.0% zero-shot success rate on LIBERO-Plus Long across seven distribution shifts, using only third-person RGB observations. 75.6% average success rate in real-world manipulation, outperforming the strongest evaluated baseline, VLA-JEPA, by 20.0 percentage points . 💡 Our central insight Control objectives should determine what is worth predicting, and prediction reliability should determine how much those predictions influence actions. We hope Φ-WAM encourages further exploration of control-oriented world modeling and reliable predictive reasoning for embodied intelligence. 🔗 Resources 📄 Paper 🌐 Project Page & Real-World Demos 💻 GitHub — Code Released! We'd love to hear your thoughts, feedback, and questions! If you find our work interesting, an upvote or a GitHub star would be greatly appreciated! 🤗",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06836",
+      "pdf_url": "https://arxiv.org/pdf/2612.06836",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/xieshuaiyang02/Phi-WAM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06836",
+      "scraped_at": "2026-12-18T04:16:52.992688"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+    "paper_url": "https://huggingface.co/papers/2612.21511",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "abstract": "Blog: https://ayyyq.github.io/did-your-agent-tell-you Dataset: https://huggingface.co/datasets/ayyyq/FIDA-Bench",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.21511",
+      "pdf_url": "https://arxiv.org/pdf/2612.21511",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.21511",
+      "scraped_at": "2026-12-18T04:16:54.498155"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+    "paper_url": "https://huggingface.co/papers/2612.09152",
+    "authors": [
+      "Anyi Rao",
+      "Yue Ma",
+      "Yi He",
+      "Yinhan Zhang",
+      "d4wnnn"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+      "abstract": "🚀 Introducing LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation . Looped transformers offer a unique opportunity to dynamically adapt computational depth to spatial complexity. LoopHR leverages this flexibility to allocate computation where visual details matter most, enabling efficient high-resolution image generation while preserving global coherence and fine-grained details. Project page: https://loophr.github.io",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.09152",
+      "pdf_url": "https://arxiv.org/pdf/2612.09152",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/YeyingLab/LoopHR"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.09152",
+      "scraped_at": "2026-12-18T04:16:56.114336"
+    },
+    "scraped_date": "2026-12-18"
+  },
+  {
+    "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+    "paper_url": "https://huggingface.co/papers/2612.14378",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "abstract": "Can a robot learn to scoop salt, stir it into water, and wipe the spoon when no one has demonstrated the whole task? We built Dataset as Policy (DaP) at Sharpa Robotics and NTU’s MARS Lab. A coding agent reuses finger motions from 300 hours of teleoperation in SharpaDex. For the salt task, it borrows spoon handling from one demonstration task and towel wiping from another, then writes the missing steps, including stirring. The robot completed all eight stages in 8 of 10 trials, without new demonstrations or policy training. Across five real-robot test cases, including opening unfamiliar bottles and moving objects under flashing lights, DaP succeeded in 40 of 50 trials. Which everyday task would you try composing from demonstrations? Watch the robot at 8× speed · Explore SharpaDex on Hugging Face",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.14378",
+      "pdf_url": "https://arxiv.org/pdf/2612.14378",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.14378",
+      "scraped_at": "2026-12-18T04:16:57.741076"
+    },
+    "scraped_date": "2026-12-18"
+  }
+]
