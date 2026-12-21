@@ -19700,5 +19700,131 @@
       "scraped_at": "2026-12-20T03:57:41.086998"
     },
     "scraped_date": "2026-12-20"
+  },
+  {
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "paper_url": "https://huggingface.co/papers/2612.28863",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "abstract": "Hi everyone — I'm the first author. TwinEnv-Bench asks a simple question: do software agents actually adapt to the host they run on, or do they just memorize the \"greenhouse\" sandbox they were trained in? We pair 93 scripting/systems/data-engineering tasks across a baseline Linux sandbox and a single-variable shifted one (same prompt, same workspace, host-isolated verifiers), and contrast error-surfacing shifts with silent, deployment-latent ones. Across 9 frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 (33.6% strict three-run reliability), with zero reverse transitions. Failing latent runs mostly exit early at baseline effort, and 57% of probed failures still don't turn observed host constraints into boundary-safe code. A generic \"probe first\" system prompt recovers up to +29.5 points on latent shifts — but at +62% to +149% token overhead, it hurts strong models on exposed shifts (−11.7), and breaks when external harnesses suppress probing. Our takeaway: unprompted evaluation should be the canonical yardstick, and proactive environment exploration needs to be internalized into the policy, not bolted on via prompting. Happy to answer questions about the counterfactual pairing design or the verifier isolation.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.28863",
+      "pdf_url": "https://arxiv.org/pdf/2612.28863",
+      "github_links": [
+        "https://github.com/TraceLite-AI/TwinEnv-Bench",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.28863",
+      "scraped_at": "2026-12-21T04:22:39.184479"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "paper_url": "https://huggingface.co/papers/2612.10994",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "abstract": "Can terminal agents tell us what training tasks they need next? We introduce Recursive Task Evolution (RTE) , a step toward recursive self-improvement (RSI) for terminal agents. RTE turns an agent’s own attempts into new executable training tasks through skill grafting and state grafting. With just 5.8K reviewed trajectories, RTE improves Qwen3.5-27B on Terminal-Bench 2.1: 🚀 Pass@1: 42.70% → 62.64% (+19.94 pp) 🚀 Pass@4: 61.80% → 76.40% (+14.60 pp) The learner itself guides what to build next. 🤗 The RTE-27B checkpoint and dataset are coming soon. We’d love to hear your thoughts and feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.10994",
+      "pdf_url": "https://arxiv.org/pdf/2612.10994",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.10994",
+      "scraped_at": "2026-12-21T04:22:40.816002"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+    "paper_url": "https://huggingface.co/papers/2612.11317",
+    "authors": [
+      "Tianyu Zhao",
+      "Shimian Li",
+      "Sihao Yuan",
+      "Zinc-X",
+      "SerenaYi"
+    ],
+    "stars": "15",
+    "details": {
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "abstract": "What can a single molecular structure tell us about how the molecule moves? We introduce LQ-Molecule , a model that generates all-atom trajectories for proteins, protein–ligand complexes and RNA. It remembers past conformations across multiple timescales. Starting from one structure, it can generate hundreds of nanoseconds of motion. Given two structures, it can also propose a path between them. Across five benchmarks covering 262 systems, we evaluated which conformations the model visits, how motion is correlated over time and how well it preserves local geometry. Model weights · Code",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11317",
+      "pdf_url": "https://arxiv.org/pdf/2612.11317",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/LingQiong-AI-Lab/LQ-Molecule"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11317",
+      "scraped_at": "2026-12-21T04:22:42.358329"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+    "paper_url": "https://huggingface.co/papers/2612.20556",
+    "authors": [],
+    "stars": "114",
+    "details": {
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "abstract": "The first effort to formalize a real harness system like DeepSeek Harness. vHarness adopts a carefully designed microkernel architecture to decouple the minimal but critical core from the frequently evolving harness services, and can prevent lots of bugs in history commits by design.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20556",
+      "pdf_url": "https://arxiv.org/pdf/2612.20556",
+      "github_links": [
+        "https://github.com/vharness/veriDSH",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20556",
+      "scraped_at": "2026-12-21T04:22:44.025262"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+    "paper_url": "https://huggingface.co/papers/2612.30215",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "abstract": "We introduce WorldWalker, a general-purpose embodied agent that can navigate unfamiliar spaces, use digital tools, and answer questions about its surroundings.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30215",
+      "pdf_url": "https://arxiv.org/pdf/2612.30215",
+      "github_links": [
+        "https://github.com/ZYT-AIM/WorldWalker",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30215",
+      "scraped_at": "2026-12-21T04:22:45.602126"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+    "paper_url": "https://huggingface.co/papers/2612.22483",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "abstract": "Robot agents see in pixels and act in millimeters. What should connect the two? In Uni-MapX, perception, planning, and control share a single 3D map. The map persists across decisions, so the agent can still locate surfaces outside the current camera view. As the robot moves, Uni-MapX matches features across images from its RGB wrist cameras to build a metric point cloud without a depth sensor. Each point records when the robot last observed it and how precise the measurement is. New observations can remove outdated points. Unseen regions remain unknown. The language model can query the map, take measurements, and preview a sequence of actions before the robot moves. The controller checks the planned motion against the same surfaces, accounting for both arms and anything they carry. We evaluated two planners with the same frozen controller across 46 RoboDojo task configurations, without task-specific training. Each planner ran 230 episodes. Averaged equally across the four benchmark dimensions, Uni-MapX scored 98.58/100 with GPT-6.3 Astra High and 92.36/100 with Gemini 4 Neon High. We released the code and evaluation records ( https://huggingface.co/datasets/linsedsd/Uni-MapX-RoboDojo ) for all 460 scored episodes, including failures. Explore 5,657 planner decisions and trace each score back to the code the agent wrote.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.22483",
+      "pdf_url": "https://arxiv.org/pdf/2612.22483",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/zhaolin-Sun-AI/Uni-MapX"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.22483",
+      "scraped_at": "2026-12-21T04:22:47.231387"
+    },
+    "scraped_date": "2026-12-21"
   }
 ]
