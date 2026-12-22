@@ -7,8 +7,8 @@
 > **Never miss groundbreaking AI research again!** Get daily updates on the hottest papers from HuggingFace, automatically curated and archived. Perfect for researchers, ML engineers, and AI enthusiasts. 🔥
 
 [![Update Daily](https://img.shields.io/badge/Update-Daily-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/actions)
-[![Papers Today](https://img.shields.io/badge/Papers%20Today-6-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
-[![Total Papers](https://img.shields.io/badge/Total%20Papers-9334+-orange?style=for-the-badge&logo=academia)](data/)
+[![Papers Today](https://img.shields.io/badge/Papers%20Today-10-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
+[![Total Papers](https://img.shields.io/badge/Total%20Papers-9344+-orange?style=for-the-badge&logo=academia)](data/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/AtharvaDomale/Daily-HuggingFace-AI-Papers?style=social)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/stargazers)
 
@@ -103,14 +103,14 @@ getTodaysPapers();
 
 <table>
 <tr>
-<td align="center"><b>📄 Today</b><br/><font size="5">6</font><br/>papers</td>
-<td align="center"><b>📅 This Week</b><br/><font size="5">6</font><br/>papers</td>
-<td align="center"><b>📆 This Month</b><br/><font size="5">941</font><br/>papers</td>
-<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9334+</font><br/>papers</td>
+<td align="center"><b>📄 Today</b><br/><font size="5">10</font><br/>papers</td>
+<td align="center"><b>📅 This Week</b><br/><font size="5">16</font><br/>papers</td>
+<td align="center"><b>📆 This Month</b><br/><font size="5">951</font><br/>papers</td>
+<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9344+</font><br/>papers</td>
 </tr>
 </table>
 
-**Last Updated:** December 21, 2026
+**Last Updated:** December 22, 2026
 
 ---
 
@@ -119,82 +119,138 @@ getTodaysPapers();
 > Latest AI research papers from HuggingFace Papers, updated daily
 
 <details>
-<summary><b>1. TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</b> ⭐ 2</summary>
+<summary><b>1. CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</b> ⭐ 20</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.28863) • [📄 arXiv](https://arxiv.org/abs/2612.28863) • [📥 PDF](https://arxiv.org/pdf/2612.28863)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.18102) • [📄 arXiv](https://arxiv.org/abs/2612.18102) • [📥 PDF](https://arxiv.org/pdf/2612.18102)
 
-**💻 Code:** [⭐ Code](https://github.com/TraceLite-AI/TwinEnv-Bench) • [⭐ Code](https://github.com/huggingface)
+**💻 Code:** [⭐ Code](https://github.com/cyberplayground-bench/cyberplayground) • [⭐ Code](https://github.com/huggingface)
 
-> Hi everyone — I'm the first author. TwinEnv-Bench asks a simple question: do software agents actually adapt to the host they run on, or do they just memorize the "greenhouse" sandbox they were trained in? We pair 93 scripting/systems/data-engineer...
+> Hi everyone, first author here! Happy to share CyberPlayground. TL;DR: We built a controllable, contamination-free benchmark for repository-level agentic vulnerability discovery (graded via independently replayed executable proofs of vulnerability...
 
 </details>
 
 <details>
-<summary><b>2. Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents</b> ⭐ 0</summary>
+<summary><b>2. Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.10994) • [📄 arXiv](https://arxiv.org/abs/2612.10994) • [📥 PDF](https://arxiv.org/pdf/2612.10994)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.32252) • [📄 arXiv](https://arxiv.org/abs/2612.32252) • [📥 PDF](https://arxiv.org/pdf/2612.32252)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io)
+**💻 Code:** [⭐ Code](https://github.com/waltonfuture/Riemann-8K/) • [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/waltonfuture/Riemann-8K)
 
-> Can terminal agents tell us what training tasks they need next? We introduce Recursive Task Evolution (RTE) , a step toward recursive self-improvement (RSI) for terminal agents. RTE turns an agent’s own attempts into new executable training tasks ...
+> Riemann-8K contains 8,058 proof demonstrations for 4,782 exercises drawn from 4,139 intermediate theorems in a Lean formalization of the Riemann hypothesis. Each demonstration pairs a teacher model’s reasoning with a formal solution checked by Lea...
 
 </details>
 
 <details>
-<summary><b>3. LQ-Molecule: Modeling all-atom biomolecular dynamics</b> ⭐ 15</summary>
+<summary><b>3. Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</b> ⭐ 1</summary>
 
 <br/>
 
-**👥 Authors:** Tianyu Zhao, Shimian Li, Sihao Yuan, Zinc-X, SerenaYi
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.25624) • [📄 arXiv](https://arxiv.org/abs/2612.25624) • [📥 PDF](https://arxiv.org/pdf/2612.25624)
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.11317) • [📄 arXiv](https://arxiv.org/abs/2612.11317) • [📥 PDF](https://arxiv.org/pdf/2612.11317)
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/COOLPKU/SpaghettiCodeBench)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/LingQiong-AI-Lab/LQ-Molecule)
-
-> What can a single molecular structure tell us about how the molecule moves? We introduce LQ-Molecule , a model that generates all-atom trajectories for proteins, protein–ligand complexes and RNA. It remembers past conformations across multiple tim...
+> Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer ...
 
 </details>
 
 <details>
-<summary><b>4. vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</b> ⭐ 114</summary>
+<summary><b>4. Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.20556) • [📄 arXiv](https://arxiv.org/abs/2612.20556) • [📥 PDF](https://arxiv.org/pdf/2612.20556)
+**👥 Authors:** Linjun Li, Yihang Zhang, Yongbo He, Zihan Zhang, Wenxu Jia
 
-**💻 Code:** [⭐ Code](https://github.com/vharness/veriDSH) • [⭐ Code](https://github.com/huggingface)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.19105) • [📄 arXiv](https://arxiv.org/abs/2612.19105) • [📥 PDF](https://arxiv.org/pdf/2612.19105)
 
-> The first effort to formalize a real harness system like DeepSeek Harness. vHarness adopts a carefully designed microkernel architecture to decouple the minimal but critical core from the frequently evolving harness services, and can prevent lots ...
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Hi everyone! We are excited to introduce OEABench, a fine-grained benchmark for evaluating evidence attribution in omni models. Rather than only measuring whether a model can perceive audio and visual content, OEABench asks whether it can correctl...
 
 </details>
 
 <details>
-<summary><b>5. WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</b> ⭐ 2</summary>
+<summary><b>5. Waifu2D: We Animate Illustrations For You</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.30215) • [📄 arXiv](https://arxiv.org/abs/2612.30215) • [📥 PDF](https://arxiv.org/pdf/2612.30215)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.20310) • [📄 arXiv](https://arxiv.org/abs/2612.20310) • [📥 PDF](https://arxiv.org/pdf/2612.20310)
 
-**💻 Code:** [⭐ Code](https://github.com/ZYT-AIM/WorldWalker) • [⭐ Code](https://github.com/huggingface)
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> We introduce WorldWalker, a general-purpose embodied agent that can navigate unfamiliar spaces, use digital tools, and answer questions about its surroundings.
+> We present Waifu2D, a method that brings static 2D illustrations to life. Given an anime-style illustration, we generate natural, expressive animations while preserving the 2D style. We hope this makes character animation accessible to creators wi...
 
 </details>
 
 <details>
-<summary><b>6. Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents</b> ⭐ 4</summary>
+<summary><b>6. StateFlow: Modeling Out-of-Sight State Evolution of Video World Model</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.22483) • [📄 arXiv](https://arxiv.org/abs/2612.22483) • [📥 PDF](https://arxiv.org/pdf/2612.22483)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.31529) • [📄 arXiv](https://arxiv.org/abs/2612.31529) • [📥 PDF](https://arxiv.org/pdf/2612.31529)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/zhaolin-Sun-AI/Uni-MapX)
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> Robot agents see in pixels and act in millimeters. What should connect the two? In Uni-MapX, perception, planning, and control share a single 3D map. The map persists across decisions, so the agent can still locate surfaces outside the current cam...
+> We introduce StateFlow, a video world model for out-of-sight state evolution: when the camera looks away and returns, the world should keep evolving while preserving consistent static attributes. StateFlow combines Space-Time Aware Memory with a t...
+
+</details>
+
+<details>
+<summary><b>7. Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.26994) • [📄 arXiv](https://arxiv.org/abs/2612.26994) • [📥 PDF](https://arxiv.org/pdf/2612.26994)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Observations, insights, and recipes for scaling diffusion reinforcement learning.
+
+</details>
+
+<details>
+<summary><b>8. From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Jingang Wang, Bowen Ding, Huaisheng Zhu, Xin Ye, Ruishan Fang
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.33053) • [📄 arXiv](https://arxiv.org/abs/2612.33053) • [📥 PDF](https://arxiv.org/pdf/2612.33053)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> No abstract available.
+
+</details>
+
+<details>
+<summary><b>9. Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.32684) • [📄 arXiv](https://arxiv.org/abs/2612.32684) • [📥 PDF](https://arxiv.org/pdf/2612.32684)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models le...
+
+</details>
+
+<details>
+<summary><b>10. Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Dongping Chen, lyrinerain
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.19876) • [📄 arXiv](https://arxiv.org/abs/2612.19876) • [📥 PDF](https://arxiv.org/pdf/2612.19876)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> What happens when a robot queries a slow remote API (~845 ms median latency) during contact-rich dexterous manipulation? Fingertip contacts shift in tens of milliseconds, so objects drop before the next action chunk arrives. We introduce Sys0.5: a...
 
 </details>
 
@@ -206,28 +262,28 @@ getTodaysPapers();
 
 | Type | Link | Papers |
 |------|------|--------|
-| 🕐 Latest | [`latest.json`](data/latest.json) | 6 |
-| 📅 Today | [`2026-12-21.json`](data/daily/2026-12-21.json) | 6 |
-| 📆 This Week | [`2026-W51.json`](data/weekly/2026-W51.json) | 6 |
-| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 941 |
+| 🕐 Latest | [`latest.json`](data/latest.json) | 10 |
+| 📅 Today | [`2026-12-22.json`](data/daily/2026-12-22.json) | 10 |
+| 📆 This Week | [`2026-W51.json`](data/weekly/2026-W51.json) | 16 |
+| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 951 |
 
 ### 📜 Recent Days
 
 | Date | Papers | Link |
 |------|--------|------|
-| 📌 2026-12-21 | 6 | [View JSON](data/daily/2026-12-21.json) |
+| 📌 2026-12-22 | 10 | [View JSON](data/daily/2026-12-22.json) |
+| 📄 2026-12-21 | 6 | [View JSON](data/daily/2026-12-21.json) |
 | 📄 2026-12-20 | 58 | [View JSON](data/daily/2026-12-20.json) |
 | 📄 2026-12-19 | 58 | [View JSON](data/daily/2026-12-19.json) |
 | 📄 2026-12-18 | 9 | [View JSON](data/daily/2026-12-18.json) |
 | 📄 2026-12-17 | 12 | [View JSON](data/daily/2026-12-17.json) |
 | 📄 2026-12-16 | 29 | [View JSON](data/daily/2026-12-16.json) |
-| 📄 2026-12-15 | 46 | [View JSON](data/daily/2026-12-15.json) |
 
 ### 📚 Weekly Archives
 
 | Week | Papers | Link |
 |------|--------|------|
-| 📅 2026-W51 | 6 | [View JSON](data/weekly/2026-W51.json) |
+| 📅 2026-W51 | 16 | [View JSON](data/weekly/2026-W51.json) |
 | 📅 2026-W50 | 247 | [View JSON](data/weekly/2026-W50.json) |
 | 📅 2026-W49 | 304 | [View JSON](data/weekly/2026-W49.json) |
 | 📅 2026-W48 | 413 | [View JSON](data/weekly/2026-W48.json) |
@@ -236,7 +292,7 @@ getTodaysPapers();
 
 | Month | Papers | Link |
 |------|--------|------|
-| 🗓️ 2026-12 | 941 | [View JSON](data/monthly/2026-12.json) |
+| 🗓️ 2026-12 | 951 | [View JSON](data/monthly/2026-12.json) |
 | 🗓️ 2026-11 | 665 | [View JSON](data/monthly/2026-11.json) |
 | 🗓️ 2026-10 | 1120 | [View JSON](data/monthly/2026-10.json) |
 | 🗓️ 2026-09 | 480 | [View JSON](data/monthly/2026-09.json) |

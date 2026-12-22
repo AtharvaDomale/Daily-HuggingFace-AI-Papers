@@ -124,5 +124,214 @@
       "scraped_at": "2026-12-21T04:22:47.231387"
     },
     "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "paper_url": "https://huggingface.co/papers/2612.18102",
+    "authors": [],
+    "stars": "20",
+    "details": {
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "abstract": "Hi everyone, first author here! Happy to share CyberPlayground. TL;DR: We built a controllable, contamination-free benchmark for repository-level agentic vulnerability discovery (graded via independently replayed executable proofs of vulnerability and source-exposure tracking) to diagnose why frontier auditing agents succeed or fail. Even the strongest of 9 frontier models reaches only 61.7% verified recall, and our controlled experiments show that current agentic auditing paradigms still leave substantial model capability untapped. A glimpse of what we found: Asked to be as thorough as possible, agents read only 3.7% of a large repository and still stop on their own. The amount of code an agent reads barely grows with project size. It reads 59.1% of the code on projects under 30k lines and 3.7% on projects of at least 300k lines, so most of a large project never enters the model's input. The budget is not the reason: 93.4% of runs end voluntarily before the 2-hour limit. Running the same model again finds many new vulnerabilities. Repeated runs find different subsets, and 3 runs of one model verify 42% to 47% more vulnerabilities than a single run. Rerunning is a simple way to find more before moving to a stronger model. Turning on subagents finds more vulnerabilities, but at a steep cost. Subagents raise coverage of vulnerable code from 72.0% to 89.9% and verified recall from 37.4% to 44.5%, at 2.6 times the cost. Most newly reached vulnerabilities are still missed (36.6% identified vs. 62.9% on code a single agent already reached), because each subagent inspects its slice without shared audit context. Happy to answer any questions or hear your thoughts and feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.18102",
+      "pdf_url": "https://arxiv.org/pdf/2612.18102",
+      "github_links": [
+        "https://github.com/cyberplayground-bench/cyberplayground",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.18102",
+      "scraped_at": "2026-12-22T05:48:58.912247"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+    "paper_url": "https://huggingface.co/papers/2612.32252",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "abstract": "Riemann-8K contains 8,058 proof demonstrations for 4,782 exercises drawn from 4,139 intermediate theorems in a Lean formalization of the Riemann hypothesis. Each demonstration pairs a teacher model’s reasoning with a formal solution checked by Lean. After fine-tuning on Riemann-8K, Qwen3.8-27B solves more problems in one attempt than the original model does in four on each of four public benchmarks.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32252",
+      "pdf_url": "https://arxiv.org/pdf/2612.32252",
+      "github_links": [
+        "https://github.com/waltonfuture/Riemann-8K/",
+        "https://github.com/huggingface",
+        "https://github.com/waltonfuture/Riemann-8K"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32252",
+      "scraped_at": "2026-12-22T05:49:00.731117"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+    "paper_url": "https://huggingface.co/papers/2612.25624",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "abstract": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the reference (Token Tax). Across 10 builder models, Future Pass@20 ranges from 50.3% to 74.7%, below the 93.3% reference rate, and successful edits require 1.09× to 1.95× as many tokens as the reference. Diagnostic analysis shows that contract violations account for most failures, and higher structural burden in the built codebases correlates with higher token cost. In summary, this work provides a reproducible testbed for evaluating and developing coding agents that support sustainable software evolution beyond immediate task completion. The code and data are available at https://github.com/COOLPKU/SpaghettiCodeBench",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.25624",
+      "pdf_url": "https://arxiv.org/pdf/2612.25624",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/COOLPKU/SpaghettiCodeBench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.25624",
+      "scraped_at": "2026-12-22T05:49:02.558024"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+    "paper_url": "https://huggingface.co/papers/2612.19105",
+    "authors": [
+      "Linjun Li",
+      "Yihang Zhang",
+      "Yongbo He",
+      "Zihan Zhang",
+      "Wenxu Jia"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+      "abstract": "Hi everyone! We are excited to introduce OEABench, a fine-grained benchmark for evaluating evidence attribution in omni models. Rather than only measuring whether a model can perceive audio and visual content, OEABench asks whether it can correctly associate the evidence required by a question while resisting cross-modal distractions. It contains 5,154 questions across 10 directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Source-aware distractors further help diagnose what the model confuses, beyond whether its final answer is correct. Our evaluation of 17 omni models reveals evidence-attribution failures that are often hidden by aggregate audiovisual performance, as well as substantial susceptibility to misleading textual descriptions. The dataset will be released over the next few days: https://huggingface.co/datasets/Jaywilson/OEABench Questions and feedback are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.19105",
+      "pdf_url": "https://arxiv.org/pdf/2612.19105",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.19105",
+      "scraped_at": "2026-12-22T05:49:04.265859"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "Waifu2D: We Animate Illustrations For You",
+    "paper_url": "https://huggingface.co/papers/2612.20310",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Waifu2D: We Animate Illustrations For You",
+      "abstract": "We present Waifu2D, a method that brings static 2D illustrations to life. Given an anime-style illustration, we generate natural, expressive animations while preserving the 2D style. We hope this makes character animation accessible to creators without requiring manual rigging or frame animations. Feedback welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20310",
+      "pdf_url": "https://arxiv.org/pdf/2612.20310",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20310",
+      "scraped_at": "2026-12-22T05:49:06.052012"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+    "paper_url": "https://huggingface.co/papers/2612.31529",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+      "abstract": "We introduce StateFlow, a video world model for out-of-sight state evolution: when the camera looks away and returns, the world should keep evolving while preserving consistent static attributes. StateFlow combines Space-Time Aware Memory with a two-stage training curriculum: video-splicing pretraining followed by fine-tuning on camera-revisit videos. Explore the results and model weights: Project: https://sihuiji.github.io/StateFlow.github.io/ Model weights: https://huggingface.co/zjuJish/StateFlow Video demo: https://youtu.be/epJq49fUj64",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.31529",
+      "pdf_url": "https://arxiv.org/pdf/2612.31529",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.31529",
+      "scraped_at": "2026-12-22T05:49:07.806529"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+    "paper_url": "https://huggingface.co/papers/2612.26994",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "abstract": "Observations, insights, and recipes for scaling diffusion reinforcement learning.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.26994",
+      "pdf_url": "https://arxiv.org/pdf/2612.26994",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.26994",
+      "scraped_at": "2026-12-22T05:49:09.546116"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "paper_url": "https://huggingface.co/papers/2612.33053",
+    "authors": [
+      "Jingang Wang",
+      "Bowen Ding",
+      "Huaisheng Zhu",
+      "Xin Ye",
+      "Ruishan Fang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.33053",
+      "pdf_url": "https://arxiv.org/pdf/2612.33053",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.33053",
+      "scraped_at": "2026-12-22T05:49:11.257817"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+    "paper_url": "https://huggingface.co/papers/2612.32684",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+      "abstract": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbone's native token layout with a token count independent of video length. Fine-tuned from MiniMax-H3, our model achieves a competitive VBench score of 84.78, outperforming the encoder-free PixelUMM while matching the visual quality of its latent counterpart and improving prompt alignment. Project page: \\href{this https URL}{this http URL}",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32684",
+      "pdf_url": "https://arxiv.org/pdf/2612.32684",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32684",
+      "scraped_at": "2026-12-22T05:49:12.947380"
+    },
+    "scraped_date": "2026-12-22"
+  },
+  {
+    "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.19876",
+    "authors": [
+      "Dongping Chen",
+      "lyrinerain"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+      "abstract": "What happens when a robot queries a slow remote API (~845 ms median latency) during contact-rich dexterous manipulation? Fingertip contacts shift in tens of milliseconds, so objects drop before the next action chunk arrives. We introduce Sys0.5: a 319k-parameter, model-external sensorimotor executor (20 Hz proprioception + unclamped servo effort, zero vision, zero goal pose, zero upstream latents) that turns delayed joint-target chunks into adaptive physical execution. In 16-DoF LEAP Hand reorientation, Sys0.5 cuts upstream requests by 45% at 250 ms while beating baselines by +17.6 pp, scales monotonically from 2.6% to 36.3% at 1 s delay with stronger upstream checkpoints (frozen executor), and transfers zero-shot across unseen objects and hardware drift.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.19876",
+      "pdf_url": "https://arxiv.org/pdf/2612.19876",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.19876",
+      "scraped_at": "2026-12-22T05:49:14.762954"
+    },
+    "scraped_date": "2026-12-22"
   }
 ]
