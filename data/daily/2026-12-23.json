@@ -1,0 +1,369 @@
+[
+  {
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "paper_url": "https://huggingface.co/papers/2612.35593",
+    "authors": [],
+    "stars": "701",
+    "details": {
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "abstract": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction Code: https://github.com/MiG-NJU/MiniSkydive arXiv: https://arxiv.org/pdf/2612.35593 Sky-Arena: https://github.com/MiG-NJU/MiniSkydive/tree/main/skydive-arena",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35593",
+      "pdf_url": "https://arxiv.org/pdf/2612.35593",
+      "github_links": [
+        "https://github.com/MiG-NJU/MiniSkydive/tree/main/skydive-arena",
+        "https://github.com/huggingface",
+        "https://github.com/MiG-NJU/MiniSkydive"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35593",
+      "scraped_at": "2026-12-23T05:01:52.118854"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "paper_url": "https://huggingface.co/papers/2612.35514",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "abstract": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots Project page: https://simon-agentic-humanoid.github.io/ Blog: https://runpeidong.web.illinois.edu/blog/simon/index.html",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35514",
+      "pdf_url": "https://arxiv.org/pdf/2612.35514",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35514",
+      "scraped_at": "2026-12-23T05:01:53.899424"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Looping Can Improve LLM Self-Assessment",
+    "paper_url": "https://huggingface.co/papers/2612.36998",
+    "authors": [
+      "Keping Bi",
+      "Jiafeng Guo",
+      "Sunhao Dai",
+      "Minghao Tang",
+      "Shiyu Ni"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.36998",
+      "pdf_url": "https://arxiv.org/pdf/2612.36998",
+      "github_links": [
+        "https://github.com/ShiyuNee/LoopConf",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.36998",
+      "scraped_at": "2026-12-23T05:01:55.576405"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+    "paper_url": "https://huggingface.co/papers/2612.33075",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "abstract": "Can a coding agent improve the way it improves code? RSI-Kernel explores recursive self-improvement through automated kernel optimization. An agent learns 16 search rules from three kernels, uses them to guide new experiments, and rewrites those very rules based on hardware feedback. On a held-out kernel, its first attempt with learned rules beat the best of 64 attempts without them.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.33075",
+      "pdf_url": "https://arxiv.org/pdf/2612.33075",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.33075",
+      "scraped_at": "2026-12-23T05:01:57.232666"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+    "paper_url": "https://huggingface.co/papers/2612.35523",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "abstract": "Hi everyone! Sharing our recent work : States Before Pixels: Large-scale Text-to-Video Generation in Representation Space (ICLR 2027). We ask whether large-scale, open-domain text-to-video generation can be done directly in the native representation space of a video understanding model. Most generators model VAE latents —strong on local appearance, limited on semantics and long-range structure. Recent Code-to-Video methods gain stability with explicit 3D proxies, but are bounded by what simulators can express. We ask whether VFM representations learned from real videos can serve as a natural implicit intermediate instead. 🌏 States Before Pixels : We propose WorldFlow , a new text-to-video paradigm that first generates world states in native V-JEPA 2.1 space, then renders fine visual appearance in VAE space . 🌀 Generation in high-dimensional native representations : We found extra compression weakens the semantic structure of native representations. Riemannian flow matching with v-prediction on the representation hypersphere models these native representations without additional compression. 🎬 One state, many renderings : the same generated state can be rendered into aligned RGB, depth, optical flow, segmentation, and human pose. Even when RGB is nearly black, the underlying motion and geometry remain clear. Changing only the rendering prompt enables training-free appearance editing. We hope future video models can generate, verify, and refine world states before the first pixel is rendered. 🌐 Project page: https://tianxingwu.github.io/pages/WorldFlow 💻 GitHub: https://github.com/KlingAIResearch/WorldFlow",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35523",
+      "pdf_url": "https://arxiv.org/pdf/2612.35523",
+      "github_links": [
+        "https://github.com/KlingAIResearch/WorldFlow",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35523",
+      "scraped_at": "2026-12-23T05:01:58.971085"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+    "paper_url": "https://huggingface.co/papers/2612.36522",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "abstract": "Hi everyone! 👋 Co-author here — excited to share our new paper, Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation ! In LLM post-training, multi-teacher on-policy distillation (MOPD) is widely adopted in industry to consolidate domain-specialized teachers into a single student model. However, academic research still lags behind industrial practice: most studies only examine single-teacher OPD, while existing MOPD works use differing teachers, data mixtures, and protocols, making fair comparison difficult. In this paper, we conduct a controlled study of 10 representative methods —covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD objectives—across 6 capability domains (3 single-turn reasoning + 3 multi-turn agentic) and 3 Qwen3.5 student scales (2B / 4B / 9B) , spanning 14 benchmarks and 450 checkpoint evaluations (12,915.4 recorded TPU-hours). 🔍 Key Findings Basic MOPD already approaches the teacher composite: Under an aligned protocol, standard OPD objectives closely approach the in-domain specialist teacher composite, leaving limited headroom to improve final aggregate accuracy. Similar final scores mask dynamics and cost: Comparable final accuracy hides substantial differences in convergence speed, training stability, and multi-teacher compute overhead. Sharp divergence on multi-turn agentic tasks: Near-identical single-turn reasoning performance contrasts with sharp divergence and severe degradation on multi-turn interactive agentic tasks. 🔗 Paper & Open-Source Releases 📄 Paper (arXiv): https://arxiv.org/abs/2612.36522 🤗 18 Specialist Teachers & Data: https://huggingface.co/mopdEvaluation 🌐 Project Page: https://aim-uofa.github.io/MOPD-Bench/ 💻 GitHub Repo: https://github.com/aim-uofa/MOPD-Bench We'd love to hear your thoughts and are happy to answer any questions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.36522",
+      "pdf_url": "https://arxiv.org/pdf/2612.36522",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/aim-uofa/MOPD-Bench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.36522",
+      "scraped_at": "2026-12-23T05:02:00.692395"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "paper_url": "https://huggingface.co/papers/2612.35476",
+    "authors": [
+      "Yuanda Xu",
+      "Baiyang Dai"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "abstract": "WSP Safety",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35476",
+      "pdf_url": "https://arxiv.org/pdf/2612.35476",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35476",
+      "scraped_at": "2026-12-23T05:02:02.346489"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+    "paper_url": "https://huggingface.co/papers/2612.33171",
+    "authors": [
+      "Yongchao Chen",
+      "Yuanning Feng",
+      "Ruixuan Jia",
+      "Zhengxiang Cheng"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+      "abstract": "While the original PostTrainBench pioneered autonomous LLM post-training by AI agents, real-world post-training faces three practical evaluation gaps: single-benchmark optimization fails to capture true domain capability, wall-clock budgets conflate scheduling/reasoning delays with compute, and post-hoc checks still leave room for data contamination. To address these, we built and open-sourced PostTrainBench-Pro . 📌 Domain-Level & Joint Evaluation Starting from a base model, agents autonomously handle data curation, training, and checkpoint selection within a fixed compute budget across: Math: AMC23, AIME24/25, MATH500, GSM8K Code: BigCodeBench, CRUXEval, HumanEval+, MBPP+, LiveCodeBench Tool-use: BFCL v4 and τ-bench Joint Track: Produce a single Qwen3-4B checkpoint evaluated simultaneously across all three domains. ⚙️ Fair, Contamination-Resistant Infrastructure Held GPU-hours Budgeting: Only actual GPU allocation time counts (32h per single domain / 100h for Joint); queue wait times and agent thinking are free. Sandboxed Anti-Leakage Pipeline: GPU-less containers submit jobs via a unified host interface. Training data is automatically screened for benchmark overlap prior to training, checkpoints undergo provenance verification upon submission, and final evaluation runs in an isolated pipeline. Ready to Use: Supports Slurm, Docker, and Harbor integration, with public datasets included. 📊 Key Takeaways (7 Frontier Agents × 3 Base Models) Evaluating 7 frontier agents on Qwen3-4B , SmolLM3-3B , and Granite-3.3-2B , we find: Parity on Single Domains: Across all three base models, top agents match or slightly surpass human reference recipes, with clear performance tiers separating different agents. Joint Post-Training Remains Hard: In the Joint track, single unified checkpoints consistently drop compared to their domain-specialist counterparts. Even the strongest agent still lags behind the human baseline—balancing multi-domain capabilities remains a major bottleneck. Single-Benchmark ≠ Domain Gain: Optimizing for a single benchmark frequently degrades other metrics within the same domain, underscoring the need for domain-level and joint evaluations. The paper, full codebase, datasets, and interactive leaderboard are all open-source. We'd love for you to check it out, plug in your own agents, and share any feedback! 📄 Paper: https://arxiv.org/abs/2612.33171 🌐 Website & Leaderboard: https://posttrainbenchpro.github.io/ 💻 Code: https://github.com/jiaruixuan/PostTrainBench-Pro 📊 Datasets: https://huggingface.co/datasets/zx10086/posttrain-datasets",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.33171",
+      "pdf_url": "https://arxiv.org/pdf/2612.33171",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/jiaruixuan/PostTrainBench-Pro"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.33171",
+      "scraped_at": "2026-12-23T05:02:04.110605"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "paper_url": "https://huggingface.co/papers/2612.34253",
+    "authors": [
+      "Min-Soo Kim",
+      "Seonho An"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "abstract": "Hi everyone! I'm one of the authors of RepeatMem . The Problem In long-horizon agent memory, scope-complete queries (like aggregations or knowledge updates) are surprisingly brittle: missing even a single relevant session can flip the final answer, and the retrieved context gives no signal that something is missing. Full-scan retrieval avoids omissions but is prohibitively slow, while cascading or iterative retrieval cannot recover evidence that was dropped early with no trace. Our Approach (RepeatMem) Instead of scanning history repeatedly at query time, RepeatMem is a lightweight, attachable retrieval module that plugs into existing agent memory layers (without modifying their native memory state): Write-time scope index: As sessions arrive, we extract anchor keys once to materialize reusable key-to-session posting lists. Safe Boolean query compilation: At inference time, an LLM compiles the query into a restricted Python-like expression, which is deterministically parsed via an AST whitelist (no eval / exec ) into a formal Boolean selection program. Soft logic ranking & fusion: We solve the program into truth cubes, rank candidates by minimum Hamming distance (with IDF tie-breaking) to keep distributed partial matches, and fuse the result with the native retriever via RRF. Key Results Evaluated across LongMemEval , BEAM , and MemBench on Mem0 , A-Mem , and LightMem : Higher Recall & Ranking: Consistently improves Recall@10 ( +16.0 pts avg.) and nDCG@10 ( +14.2 pts avg.) across all 9 benchmark–baseline pairs. Complete Evidence Recovery: Boosts Full Coverage (FC@10) by +2.0 to +62.2 pts in 8/9 settings, and RepeatMem-augmented A-Mem & LightMem outperform full-scan on nDCG@10 across all three benchmarks. Fast & Compact: 10.9× faster inference than full-scan (1.2s vs. 13.1s/query) with only 0.26–0.46 MB average index storage per corpus. Better Downstream QA: Beats native baselines across all settings ( 50.4%–65.7% win rate under LLM-as-a-Judge) and achieves a 2.6–29.5× higher new-gold ratio than BM25. Code: github.com/asmath472/RepeatMem",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.34253",
+      "pdf_url": "https://arxiv.org/pdf/2612.34253",
+      "github_links": [
+        "https://github.com/asmath472/RepeatMem",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.34253",
+      "scraped_at": "2026-12-23T05:02:05.807923"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+    "paper_url": "https://huggingface.co/papers/2612.16076",
+    "authors": [
+      "Hong Xu",
+      "Elias Stengel-Eskin",
+      "Liaoyaqi Wang",
+      "Yeyao Tao"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "abstract": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.16076",
+      "pdf_url": "https://arxiv.org/pdf/2612.16076",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.16076",
+      "scraped_at": "2026-12-23T05:02:07.468734"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+    "paper_url": "https://huggingface.co/papers/2612.10888",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "abstract": "ProxyEditor separates video-editing planning from rendering. A multimodal agent writes executable 3D code to represent the requested change in motion, timing, or geometry. The rendered proxy guides a video generator while preserving the source video’s appearance. Trained only on temporal edits, ProxyEditor improves overall performance on OmniEdit-Bench by 27.2% over the open-weight INT8 MiniMax-H3 baseline and transfers zero-shot to reasoning and reference-guided edits.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.10888",
+      "pdf_url": "https://arxiv.org/pdf/2612.10888",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Yuanhong-Zheng/proxyeditor"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.10888",
+      "scraped_at": "2026-12-23T05:02:09.185325"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "paper_url": "https://huggingface.co/papers/2612.32044",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "abstract": "We put the example from the video in AMAP-ML/DiGPro . It runs on a CPU, so you can try it without downloading a model or dataset. After setup , run python -m examples.gradient_projection . Watch what happens to [1, 1] . After two gradients pointing right, DiGPro cuts just the horizontal component in half, giving [0.5, 1] . The example then switches tasks and tries the same gradient again. This time it stays [1, 1] because DiGPro starts each task with an empty history. If you’re fine-tuning with LoRA, the projection step goes between loss.backward() and optimizer.step() . We’d be curious to hear how it works on your task sequence.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32044",
+      "pdf_url": "https://arxiv.org/pdf/2612.32044",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/AMAP-ML/DiGPro",
+        "https://github.com/AMAP-ML/DiGPro#try-the-core-algorithm"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32044",
+      "scraped_at": "2026-12-23T05:02:10.843501"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+    "paper_url": "https://huggingface.co/papers/2612.34255",
+    "authors": [
+      "Jin Wang",
+      "Xing Wang",
+      "Junhao Zhou",
+      "Yatai Li",
+      "WaltonFuture"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "abstract": "To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.34255",
+      "pdf_url": "https://arxiv.org/pdf/2612.34255",
+      "github_links": [
+        "https://github.com/Zed-deZ/VS-Code-Bench",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.34255",
+      "scraped_at": "2026-12-23T05:02:12.554795"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
+    "paper_url": "https://huggingface.co/papers/2612.34997",
+    "authors": [
+      "Yi Yang",
+      "Yixuan Tang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
+      "abstract": "Hi everyone! Happy to share our new work, OVHead. We found that scoring what attention heads actually write toward the answer (OV circuit) works much better for training-free reranking than scoring where they look (QK attention). Code: https://github.com/yixuantt/OVHead Feel free to ask anything or share your thoughts!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.34997",
+      "pdf_url": "https://arxiv.org/pdf/2612.34997",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/yixuantt/OVHead"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.34997",
+      "scraped_at": "2026-12-23T05:02:14.266783"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "paper_url": "https://huggingface.co/papers/2612.30173",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "abstract": "Can a robot reply while it plans? Imagine a robot welcoming visitors at a storefront. Someone asks a question while the robot is deciding whom to approach next. Should they have to wait for that plan to finish? In AstraBrain-Agent, one part of the system handles live conversation while another plans in the background. If someone starts speaking, the robot can discard a greeting that was planned before the interruption, even if it’s already queued for playback. We tested 20 matched utterances in a full-stack ET1 simulation. The median time from the end of the visitor’s speech to the robot’s first audible response was 495 ms with background planning active and 499 ms with it idle . What would you test next when a visitor changes their mind mid-task?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30173",
+      "pdf_url": "https://arxiv.org/pdf/2612.30173",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30173",
+      "scraped_at": "2026-12-23T05:02:15.948291"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Contrastive Self-Distillation from User Feedback",
+    "paper_url": "https://huggingface.co/papers/2612.35151",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Contrastive Self-Distillation from User Feedback",
+      "abstract": "Hi everyone! We are excited to share our ICLR 2027 paper, CoSD: Contrastive Self-Distillation from User Feedback ! 🔗 Code (minimal standalone training script) : https://github.com/bebr2/CoSD 🔍 The Hidden Confound in Feedback Self-Distillation Deployed LLMs accumulate vast logs of natural user follow-up messages (corrections, style requests, dissatisfaction). Self-distillation methods like SDPO re-score the prior response after reading the user's follow-up and distill the token log-probability shift ( Feedback - No feedback ) back into the policy. However, we find that a large part of this score shift has nothing to do with what the user actually said : even an empty feedback template or completely unrelated messages from other conversations induce sizable, response-varying shifts that are highly reproducible across disjoint reference pools ( r = 0.88–0.91 ). Directly distilling the full shift writes this message-independent background into the model—sometimes even pushing targeted tokens in the wrong direction: 🎯 Our Method: CoSD (Contrastive Self-Distillation) Instead of comparing the real follow-up against the no-feedback policy, CoSD contrasts it against k = 3 length-matched reference messages sampled from other interactions: C ^ t = log ⁡ π θ ˉ ( y t ∣ c , T ( o + ) , y < t ) − 1 k ∑ j = 1 k log ⁡ π θ ˉ ( y t ∣ c , T ( o j − ) , y < t ) \\widehat{C}_t = \\log \\pi_{\\bar\\theta}(y_t \\mid c, T(o^+), y_{<t}) - \\frac{1}{k}\\sum_{j=1}^{k} \\log \\pi_{\\bar\\theta}(y_t \\mid c, T(o_j^-), y_{<t}) C t ​ = lo g π θ ˉ ​ ( y t ​ ∣ c , T ( o + ) , y < t ​ ) − k 1 ​ j = 1 ∑ k ​ lo g π θ ˉ ​ ( y t ​ ∣ c , T ( o j − ​ ) , y < t ​ ) Exact cancellation : Any message-independent additive confound (template shift, utterance-model normalizer) cancels token by token—no estimation needed. Safe cross-session user history : Placing the user's past follow-ups from other sessions in all branches lets the model interpret ambiguous feedback with richer context during training, while cancelling user-dependent background shifts (and requiring zero history at deployment ). Log-only & lightweight : Requires no external reward model, no preference annotations, and no extra response generation. Feedback and GitHub stars are very welcome! 🙌",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35151",
+      "pdf_url": "https://arxiv.org/pdf/2612.35151",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/bebr2/CoSD"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35151",
+      "scraped_at": "2026-12-23T05:02:17.705073"
+    },
+    "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+    "paper_url": "https://huggingface.co/papers/2612.35623",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+      "abstract": "Can games skip hand-made textures? RenderWeave is a neural renderer that takes the structure (depth and object IDs) straight from the engine and the appearance from a separate image reference for each object. Object-routed attention: each object attends only to its own image reference, so swapping one reference changes only that object. Renders characters, props and architectural surfaces together; one scene uses 8 image references in a single pass. The scene prompt adds lighting and weather on top of the referenced looks",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35623",
+      "pdf_url": "https://arxiv.org/pdf/2612.35623",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35623",
+      "scraped_at": "2026-12-23T05:02:19.391026"
+    },
+    "scraped_date": "2026-12-23"
+  }
+]
