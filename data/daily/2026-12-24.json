@@ -1,0 +1,293 @@
+[
+  {
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "paper_url": "https://huggingface.co/papers/2612.37536",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "abstract": "👋 Hi everyone! We're the MemoraX AI team. 🧠 What should an AI agent actually remember? Most long-term memory systems rely on general-purpose LLMs to write memories through prompting. We explore a different approach: training dedicated models to learn what to remember and how to organize it. We're excited to introduce MemoraX W1 , a family of dedicated memory writers built on Qwen3.5-9B. 🔥 Key highlights Learning to remember — Two-stage training with SFT and reinforcement learning, directly optimizing downstream QA quality and memory efficiency. Strong performance — Our Quality and Efficient Writers collectively achieve the highest scores across all 8 public benchmarks among the systems evaluated. 52.1% fewer memory tokens — Efficient Writer reduces serialized memory tokens compared with Quality Writer, with a 3.13-point decrease in mean offline QA across three internal evaluation sets. Two modes, one model — We also explore switching between quality and efficiency through system prompts in a single dense model. 🔗 Explore more Interactive Technical Report Project Website 💬 We'd love to hear your thoughts! Should memory writing become a specialized capability for long-term AI agents? How do you balance memory quality and storage efficiency in your own systems?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37536",
+      "pdf_url": "https://arxiv.org/pdf/2612.37536",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37536",
+      "scraped_at": "2026-12-24T05:09:53.989203"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "paper_url": "https://huggingface.co/papers/2612.34691",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "abstract": "Hi everyone! Sharing LiveGeneBench , a benchmark and 40 GB pre-2022 multiomics research environment testing whether AI agents can rediscover 2022–2026 human disease genes and functional variants and verify their biological mechanisms with code. Across 16 agent systems and 71 tasks, even the top system passes only 53.8%. Project & Leaderboard: https://shuqilu.github.io/LiveGeneBench/ GitHub: https://github.com/ShuqiLu/LiveGeneBench Dataset: https://huggingface.co/datasets/shuqi/LiveGeneBench",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.34691",
+      "pdf_url": "https://arxiv.org/pdf/2612.34691",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ShuqiLu/LiveGeneBench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.34691",
+      "scraped_at": "2026-12-24T05:09:55.826729"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.37032",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "abstract": "Can we predict touch from first-person video? 🤗 Touch-AoE introduces the Ego Hand Interface (EHI). Our model, FeelFormer, jointly predicts 3D hand pose, vectors to the nearest object surface (SIF), contact, and relative tactile response. We used it to annotate 2,000 hours of video. We're releasing inference code, pretrained weights, 100 hours of pseudo-labels, and Touch-AoE GT, a 24-hour ground-truth benchmark with motion capture and tactile glove measurements.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37032",
+      "pdf_url": "https://arxiv.org/pdf/2612.37032",
+      "github_links": [
+        "https://github.com/ant-research/Touch-AoE",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37032",
+      "scraped_at": "2026-12-24T05:09:57.657562"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "paper_url": "https://huggingface.co/papers/2612.39625",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "abstract": "🛡️ Why Agent-Venus? Stronger agents aren’t automatically safer, and safety alignment often comes with a “safety tax” of over-refusal and capability drops. We think compact agents should advance capability and intrinsic safety together—completing long-horizon work reliably while respecting risk and authorization boundaries. 🧠 What it is Meet Agent-Venus , our open-weight family of intrinsically safe MoE agents— Agent-Venus-125BA6B (6B active) and Agent-Venus-35BA3B (3B active)—with a 256K multimodal context. Both combine foundational safety with paired task capability and execution safety across four core domains: Tool Use & Skill Following Terminal & File Operations Browser Use & Web Search Computer Use 🎯 How we build it Tri-engine self-improvement: Turns recurring failures and costly successes into evolving environments, better execution harnesses, and process-audited supervision. Shared-environment safety: Uses counterfactual controls over intent, evidence, and permission on the exact same executable environments to teach calibrated safety boundaries. Three-stage post-training: Consolidates capability and safety via early safety exposure, turn-level loss masking, and compact safety annealing. 📈 Key results Capability (20 benchmarks): Agent-Venus-125BA6B beats all evaluated baselines on 18/20 tasks with 6B active parameters—surpassing 552B DeepSeek-V4.1-Flash-1017 overall. With 3B active parameters, Agent-Venus-35BA3B also outperforms 320B GLM-5.3-Flash and 220B Hy4-Flash on average. Efficiency (16 matched-harness tasks): Agent-Venus-125BA6B improves accuracy on every task vs. its backbone while cutting generated tokens on 12/16 benchmarks (by up to 61.7% ). Safety: Both models lead all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate ( 85.6 & 81.6 ) while preserving high task utility, and top all evaluated open-weight models on our locally reproduced AA Safety Index v1. Try it with your own agent 👇 Paper GitHub Models",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39625",
+      "pdf_url": "https://arxiv.org/pdf/2612.39625",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/inclusionAI/Agent-Venus"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39625",
+      "scraped_at": "2026-12-24T05:09:59.469445"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+    "paper_url": "https://huggingface.co/papers/2612.38982",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+      "abstract": "Honestly this project started from a weird observation. Higher effective rank and better linear probes don't mean better control in visual world models, and sometimes it's literally the opposite! So we ditched the usual state first setup and built SunyaWM to train states and actions together in one flow model. It bridges current and goal images to plan, checks its own plans by rolling forward, and hits 90.8% avg success across 7 settings with zero horizon hints (next best is 85.1%) in a way more  compact latent space! Also yes, we borrowed a bit from Nāgārjuna to frame it. Kinda wild how well it fits! Code: https://github.com/Thrillcrazyer/BuddhaWM Weights: https://huggingface.co/Thrillcrazyer/SunyaWM Page: https://thrillcrazyer.github.io/BuddhaWM",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38982",
+      "pdf_url": "https://arxiv.org/pdf/2612.38982",
+      "github_links": [
+        "https://github.com/Thrillcrazyer/BuddhaWM",
+        "https://github.com/Thrillcrazyer/SunyaWM",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38982",
+      "scraped_at": "2026-12-24T05:10:01.310638"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+    "paper_url": "https://huggingface.co/papers/2612.36232",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "abstract": "1/4｜Announcement 📄 The Confucius4-T3PO technical report is out! We have already open-sourced the model. Now see how we built it: a text-to-text LLM for simultaneous translation between Chinese and English, trained to advance the quality–latency Pareto frontier in simultaneous translation. https://arxiv.org/abs/2612.36232 2/4｜Data Construction How do you teach an LLM when to wait and when to translate? Step 1: SIBS. The target model translates candidate segmentations itself, and beam search scores them by full-text translation quality. No annotated human interpretation data needed. 3/4｜Reinforcement Learning Step 2: FAT-GRPO. 🔀 Splits or merges segment boundaries to explore earlier or later commitment ⚖️ Ranks trajectories by quality-aware Pareto dominance, not just one weighted score 🛡️ Discourages low-latency shortcuts that sacrifice quality 4/4｜Results & Links On ACL 60/60 En→Zh (text input): • 86.95 COMET at 4.50 source words per segment • 85.65 at 2.82 in low-latency mode • EAST-8B’s lowest-latency setting: 85.48 at 10.29 Code & model: https://github.com/netease-youdao/Confucius4-T3PO",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.36232",
+      "pdf_url": "https://arxiv.org/pdf/2612.36232",
+      "github_links": [
+        "https://github.com/netease-youdao/Confucius4-T3PO",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.36232",
+      "scraped_at": "2026-12-24T05:10:02.999666"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+    "paper_url": "https://huggingface.co/papers/2612.20083",
+    "authors": [
+      "Cho-Jui Hsieh",
+      "Tong Xie",
+      "Sohyun An"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+      "abstract": "For general-purpose robotic agents, perception should be an active process rather than a passive input. In this work, we investigate how MLLMs can actively acquire visual information during robotic manipulation. By leveraging 3D scene reconstruction from RGB-D observations, agents can obtain novel views on demand without physically repositioning cameras or requiring access to the ground-truth environment state. Active perception more than doubles manipulation success on RoboLab (22.4% → 56.5%), while reconstruction-based novel view generation achieves 49.4%, all without additional policy training. Beyond performance gains, we examine when and why agents seek additional observations, how they utilize newly acquired visual information, and where their capabilities still fall short.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20083",
+      "pdf_url": "https://arxiv.org/pdf/2612.20083",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20083",
+      "scraped_at": "2026-12-24T05:10:04.683450"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+    "paper_url": "https://huggingface.co/papers/2612.38896",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "abstract": "🤔 Deployed LLM agents collect a lot of trajectories. How can we turn them into a data flywheel that improves the model? Even better, can we do this without recreating the environment or relying on expensive RL? 💡 Introducing CDUP. We study context distillation (a.k.a. hint or privileged information distillation) in this environment-free setting and find that its gains are often limited. The key to making it work better is simple: identify the bottleneck that keeps the agent from finishing its tasks, then train more from there. 🌐 Project page: https://timxsy.com/cdup",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38896",
+      "pdf_url": "https://arxiv.org/pdf/2612.38896",
+      "github_links": [
+        "https://github.com/tim-siu/cdup",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38896",
+      "scraped_at": "2026-12-24T05:10:06.457247"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "paper_url": "https://huggingface.co/papers/2612.38500",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "abstract": "Our new method for training a streaming omni-modal interaction model using pure text!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38500",
+      "pdf_url": "https://arxiv.org/pdf/2612.38500",
+      "github_links": [
+        "https://github.com/HarlandZZC/Imagining",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38500",
+      "scraped_at": "2026-12-24T05:10:08.273760"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Gated and Higher-Rank Delta Learning",
+    "paper_url": "https://huggingface.co/papers/2612.38228",
+    "authors": [
+      "Hossein Valavi",
+      "Jianyi Zhang",
+      "Shuzhen Li",
+      "Yifan Zhang",
+      "Steve Ta"
+    ],
+    "stars": "8",
+    "details": {
+      "title": "Gated and Higher-Rank Delta Learning",
+      "abstract": "Gated and Higher-Rank Delta Learning",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38228",
+      "pdf_url": "https://arxiv.org/pdf/2612.38228",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/nanogptpro/nanogptpro"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38228",
+      "scraped_at": "2026-12-24T05:10:10.041981"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "paper_url": "https://huggingface.co/papers/2612.38306",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "abstract": "One hand holds. The other looks. With WorldRUA, an off-the-shelf LLM can operate a robot zero-shot: the robot looks where it needs to and rehearses every move in its own world model before making it. RoboTwin 2.0 (50 tasks, 500 episodes): 90.6% success vs 74.0% for OpenRUA with the same LLM (Opus 5.5), in 60% less time per episode LIBERO-PRO (LIBERO-10 position swap): 82.0% success vs 63.6%, with 78% fewer environment steps Real robot: 67% success with the same harness on a two-armed robot, zero-shot Code: https://github.com/WURO-AI/WorldRUA · Task videos: https://wuro-ai.github.io/WorldRUA/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38306",
+      "pdf_url": "https://arxiv.org/pdf/2612.38306",
+      "github_links": [
+        "https://github.com/WURO-AI/WorldRUA",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38306",
+      "scraped_at": "2026-12-24T05:10:11.772146"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.35478",
+    "authors": [],
+    "stars": "71",
+    "details": {
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "abstract": "Meet DMap (ICLR 2027): efficient dense matching and GPU bundle adjustment for any feedforward or looped 3D model, scaling to thousands of images. You wouldn't ask an LLM to do matrix inversion in its thinking tokens. Why burn a large patch-token transformer on sub-pixel alignment and local optimization? 3D foundation models find the basin. Geometric tools finish in pixels. Code, weights, and demo are out. Try it on your data! Happy to answer any questions here! 👁️ Project: https://dmap.observer 📜 Paper: https://arxiv.org/abs/2612.35478 📟 Code: https://github.com/cvg/dmap 🤗 Demo: https://huggingface.co/spaces/J0hnTitor/dmap",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35478",
+      "pdf_url": "https://arxiv.org/pdf/2612.35478",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/cvg/dmap"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35478",
+      "scraped_at": "2026-12-24T05:10:13.537188"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "paper_url": "https://huggingface.co/papers/2612.29884",
+    "authors": [
+      "Gangyi Luo",
+      "chaoyihuang"
+    ],
+    "stars": "26",
+    "details": {
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "abstract": "Hi! Author of Sandswap here. Instead of paying a 500+ ms suspend/pause/snapshot/resume microVM tax on every agent tool call, Sandswap decouples compute from disk via stateless tinyVM((minimal guest kernel + PID 1 warden) pooling + dynamic rootfs(SandFS) swapping with 4-layer hardware isolation. • ~1.37 ms avg sandbox overhead per tool call (8.2 ms total across a 7-turn Claude Code session) • down to 1 ms idle reclamation to release tinyVM to pool Open-source code & benchmarks: https://github.com/ChaoyiHuang/sandswap For longer tasks, Sandswap also supports running background tasks for whatever duration is needed alongside synchronous tool calls. Feedback and questions are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.29884",
+      "pdf_url": "https://arxiv.org/pdf/2612.29884",
+      "github_links": [
+        "https://github.com/ChaoyiHuang/sandswap",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.29884",
+      "scraped_at": "2026-12-24T05:10:15.335805"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+    "paper_url": "https://huggingface.co/papers/2612.32469",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+      "abstract": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32469",
+      "pdf_url": "https://arxiv.org/pdf/2612.32469",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32469",
+      "scraped_at": "2026-12-24T05:10:17.087241"
+    },
+    "scraped_date": "2026-12-24"
+  }
+]
