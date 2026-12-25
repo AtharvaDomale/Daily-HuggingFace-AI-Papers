@@ -7,8 +7,8 @@
 > **Never miss groundbreaking AI research again!** Get daily updates on the hottest papers from HuggingFace, automatically curated and archived. Perfect for researchers, ML engineers, and AI enthusiasts. 🔥
 
 [![Update Daily](https://img.shields.io/badge/Update-Daily-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/actions)
-[![Papers Today](https://img.shields.io/badge/Papers%20Today-14-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
-[![Total Papers](https://img.shields.io/badge/Total%20Papers-9375+-orange?style=for-the-badge&logo=academia)](data/)
+[![Papers Today](https://img.shields.io/badge/Papers%20Today-15-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
+[![Total Papers](https://img.shields.io/badge/Total%20Papers-9390+-orange?style=for-the-badge&logo=academia)](data/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/AtharvaDomale/Daily-HuggingFace-AI-Papers?style=social)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/stargazers)
 
@@ -103,14 +103,14 @@ getTodaysPapers();
 
 <table>
 <tr>
-<td align="center"><b>📄 Today</b><br/><font size="5">14</font><br/>papers</td>
-<td align="center"><b>📅 This Week</b><br/><font size="5">47</font><br/>papers</td>
-<td align="center"><b>📆 This Month</b><br/><font size="5">982</font><br/>papers</td>
-<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9375+</font><br/>papers</td>
+<td align="center"><b>📄 Today</b><br/><font size="5">15</font><br/>papers</td>
+<td align="center"><b>📅 This Week</b><br/><font size="5">62</font><br/>papers</td>
+<td align="center"><b>📆 This Month</b><br/><font size="5">997</font><br/>papers</td>
+<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9390+</font><br/>papers</td>
 </tr>
 </table>
 
-**Last Updated:** December 24, 2026
+**Last Updated:** December 25, 2026
 
 ---
 
@@ -119,190 +119,203 @@ getTodaysPapers();
 > Latest AI research papers from HuggingFace Papers, updated daily
 
 <details>
-<summary><b>1. Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</b> ⭐ 0</summary>
+<summary><b>1. ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.37536) • [📄 arXiv](https://arxiv.org/abs/2612.37536) • [📥 PDF](https://arxiv.org/pdf/2612.37536)
+**👥 Authors:** Zhuo Cai, Xichong Zhang, Zinuo Li, Xixuan Hao, ooff123
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.32186) • [📄 arXiv](https://arxiv.org/abs/2612.32186) • [📥 PDF](https://arxiv.org/pdf/2612.32186)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> 👋 Hi everyone! We're the MemoraX AI team. 🧠 What should an AI agent actually remember? Most long-term memory systems rely on general-purpose LLMs to write memories through prompting. We explore a different approach: training dedicated models to le...
+> Hi everyone! 👋 Excited to share our paper ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLMs . Modern hybrid LLMs (interleaving linear recurrence like Mamba-2, Gated DeltaNet, or KDA with full softmax attention) compress r...
 
 </details>
 
 <details>
-<summary><b>2. LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</b> ⭐ 0</summary>
+<summary><b>2. WorldVerse: Any Views To Compose, One World To Traverse</b> ⭐ 9</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.34691) • [📄 arXiv](https://arxiv.org/abs/2612.34691) • [📥 PDF](https://arxiv.org/pdf/2612.34691)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39578) • [📄 arXiv](https://arxiv.org/abs/2612.39578) • [📥 PDF](https://arxiv.org/pdf/2612.39578)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/ShuqiLu/LiveGeneBench)
+**💻 Code:** [⭐ Code](https://github.com/YuxueYang1204/WorldVerse) • [⭐ Code](https://github.com/huggingface)
 
-> Hi everyone! Sharing LiveGeneBench , a benchmark and 40 GB pre-2022 multiomics research environment testing whether AI agents can rediscover 2022–2026 human disease genes and functional variants and verify their biological mechanisms with code. Ac...
+> Hi everyone! 👋 I'm Yuxue, co-first author of WorldVerse. Excited to share our work with the community! WorldVerse is a generative world model that lets you freely compose arbitrary viewpoints, continuous camera trajectories, and multiple explorati...
 
 </details>
 
 <details>
-<summary><b>3. Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation</b> ⭐ 6</summary>
+<summary><b>3. Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</b> ⭐ 6</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.37032) • [📄 arXiv](https://arxiv.org/abs/2612.37032) • [📥 PDF](https://arxiv.org/pdf/2612.37032)
+**👥 Authors:** Xiang Liu, Haiyuan Wan, Kun Liu, Youjin Wang, Cheng Yang
 
-**💻 Code:** [⭐ Code](https://github.com/ant-research/Touch-AoE) • [⭐ Code](https://github.com/huggingface)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.31967) • [📄 arXiv](https://arxiv.org/abs/2612.31967) • [📥 PDF](https://arxiv.org/pdf/2612.31967)
 
-> Can we predict touch from first-person video? 🤗 Touch-AoE introduces the Ego Hand Interface (EHI). Our model, FeelFormer, jointly predicts 3D hand pose, vectors to the nearest object surface (SIF), contact, and relative tactile response. We used i...
+**💻 Code:** [⭐ Code](https://github.com/NoetixAI/awesome-org-agi) • [⭐ Code](https://github.com/huggingface)
+
+> Hi everyone! 👋 Co-author here sharing Organizational AGI: From Autonomous Agents to Self-Evolving Organizations . Static multi-agent pipelines break over long horizons: session context drifts, unchecked workspace edits cascade, and swapping even o...
 
 </details>
 
 <details>
-<summary><b>4. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</b> ⭐ 0</summary>
+<summary><b>4. PixRenderer: VAE-Free Streaming Generative Reference Rendering</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39625) • [📄 arXiv](https://arxiv.org/abs/2612.39625) • [📥 PDF](https://arxiv.org/pdf/2612.39625)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.41443) • [📄 arXiv](https://arxiv.org/abs/2612.41443) • [📥 PDF](https://arxiv.org/pdf/2612.41443)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/inclusionAI/Agent-Venus)
+**💻 Code:** [⭐ Code](https://github.com/Enderfga/PixRenderer) • [⭐ Code](https://github.com/huggingface)
 
-> 🛡️ Why Agent-Venus? Stronger agents aren’t automatically safer, and safety alignment often comes with a “safety tax” of over-refusal and capability drops. We think compact agents should advance capability and intrinsic safety together—completing l...
+> Any structure in. Pixels out. PixRenderer turns any structure video from a game engine or an agent into finished video while the structure is still arriving: grey boxes, semantic maps, depth, drawings, point clouds, skeletons, body meshes. 🪶 No VA...
 
 </details>
 
 <details>
-<summary><b>5. SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow</b> ⭐ 0</summary>
+<summary><b>5. LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence</b> ⭐ 1.31k</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38982) • [📄 arXiv](https://arxiv.org/abs/2612.38982) • [📥 PDF](https://arxiv.org/pdf/2612.38982)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38897) • [📄 arXiv](https://arxiv.org/abs/2612.38897) • [📥 PDF](https://arxiv.org/pdf/2612.38897)
 
-**💻 Code:** [⭐ Code](https://github.com/Thrillcrazyer/BuddhaWM) • [⭐ Code](https://github.com/Thrillcrazyer/SunyaWM) • [⭐ Code](https://github.com/huggingface)
+**💻 Code:** [⭐ Code](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5) • [⭐ Code](https://github.com/huggingface)
 
-> Honestly this project started from a weird observation. Higher effective rank and better linear probes don't mean better control in visual world models, and sometimes it's literally the opposite! So we ditched the usual state first setup and built...
+> Hey everyone! 👋 We're excited to introduce LLaVA-OneVision-2.5 (OV2.5) , a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights, supporting full-frame-rate video streaming at up to 30 FPS ....
 
 </details>
 
 <details>
-<summary><b>6. Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization</b> ⭐ 0</summary>
+<summary><b>6. MoRA-World: A World Robots Can Practice In</b> ⭐ 8</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.36232) • [📄 arXiv](https://arxiv.org/abs/2612.36232) • [📥 PDF](https://arxiv.org/pdf/2612.36232)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.40964) • [📄 arXiv](https://arxiv.org/abs/2612.40964) • [📥 PDF](https://arxiv.org/pdf/2612.40964)
 
-**💻 Code:** [⭐ Code](https://github.com/netease-youdao/Confucius4-T3PO) • [⭐ Code](https://github.com/huggingface)
+**💻 Code:** [⭐ Code](https://github.com/morphi-ai/MoRA-World) • [⭐ Code](https://github.com/huggingface)
 
-> 1/4｜Announcement 📄 The Confucius4-T3PO technical report is out! We have already open-sourced the model. Now see how we built it: a text-to-text LLM for simultaneous translation between Chinese and English, trained to advance the quality–latency Pa...
+> How much practice can a robot get from a single demonstration? We built MoRA-World , a hybrid simulator that combines 3D guidance with video generation. Our One → Many → Photorealistic (OMP) pipeline uses a coding agent to turn one demonstration i...
 
 </details>
 
 <details>
-<summary><b>7. Understanding Active Perception in MLLM-Based Robot Policies</b> ⭐ 0</summary>
+<summary><b>7. From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</b> ⭐ 0</summary>
 
 <br/>
 
-**👥 Authors:** Cho-Jui Hsieh, Tong Xie, Sohyun An
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.20083) • [📄 arXiv](https://arxiv.org/abs/2612.20083) • [📥 PDF](https://arxiv.org/pdf/2612.20083)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39800) • [📄 arXiv](https://arxiv.org/abs/2612.39800) • [📥 PDF](https://arxiv.org/pdf/2612.39800)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> For general-purpose robotic agents, perception should be an active process rather than a passive input. In this work, we investigate how MLLMs can actively acquire visual information during robotic manipulation. By leveraging 3D scene reconstructi...
+> Project page: https://yinoqifu00.github.io/parts-to-sim/
 
 </details>
 
 <details>
-<summary><b>8. Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling</b> ⭐ 0</summary>
+<summary><b>8. Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38896) • [📄 arXiv](https://arxiv.org/abs/2612.38896) • [📥 PDF](https://arxiv.org/pdf/2612.38896)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.32047) • [📄 arXiv](https://arxiv.org/abs/2612.32047) • [📥 PDF](https://arxiv.org/pdf/2612.32047)
 
-**💻 Code:** [⭐ Code](https://github.com/tim-siu/cdup) • [⭐ Code](https://github.com/huggingface)
+**💻 Code:** [⭐ Code](https://github.com/ant-research/Human-Venus) • [⭐ Code](https://github.com/huggingface)
 
-> 🤔 Deployed LLM agents collect a lot of trajectories. How can we turn them into a data flywheel that improves the model? Even better, can we do this without recreating the environment or relying on expensive RL? 💡 Introducing CDUP. We study context...
+> Hi everyone! 👋 Excited to share Human-Venus and Individua with the community! VLMs can often describe what is happening but struggle to track who is doing what across frames, viewpoints, and camera cuts. We’re open-sourcing: Human-Venus — A 27B VL...
 
 </details>
 
 <details>
-<summary><b>9. Imagining: Text-Only Training for Streaming Omni-Modal Interaction</b> ⭐ 2</summary>
+<summary><b>9. Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38500) • [📄 arXiv](https://arxiv.org/abs/2612.38500) • [📥 PDF](https://arxiv.org/pdf/2612.38500)
-
-**💻 Code:** [⭐ Code](https://github.com/HarlandZZC/Imagining) • [⭐ Code](https://github.com/huggingface)
-
-> Our new method for training a streaming omni-modal interaction model using pure text!
-
-</details>
-
-<details>
-<summary><b>10. Gated and Higher-Rank Delta Learning</b> ⭐ 8</summary>
-
-<br/>
-
-**👥 Authors:** Hossein Valavi, Jianyi Zhang, Shuzhen Li, Yifan Zhang, Steve Ta
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38228) • [📄 arXiv](https://arxiv.org/abs/2612.38228) • [📥 PDF](https://arxiv.org/pdf/2612.38228)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/nanogptpro/nanogptpro)
-
-> Gated and Higher-Rank Delta Learning
-
-</details>
-
-<details>
-<summary><b>11. WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38306) • [📄 arXiv](https://arxiv.org/abs/2612.38306) • [📥 PDF](https://arxiv.org/pdf/2612.38306)
-
-**💻 Code:** [⭐ Code](https://github.com/WURO-AI/WorldRUA) • [⭐ Code](https://github.com/huggingface)
-
-> One hand holds. The other looks. With WorldRUA, an off-the-shelf LLM can operate a robot zero-shot: the robot looks where it needs to and rehearses every move in its own world model before making it. RoboTwin 2.0 (50 tasks, 500 episodes): 90.6% su...
-
-</details>
-
-<details>
-<summary><b>12. DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction</b> ⭐ 71</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.35478) • [📄 arXiv](https://arxiv.org/abs/2612.35478) • [📥 PDF](https://arxiv.org/pdf/2612.35478)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/cvg/dmap)
-
-> Meet DMap (ICLR 2027): efficient dense matching and GPU bundle adjustment for any feedforward or looped 3D model, scaling to thousands of images. You wouldn't ask an LLM to do matrix inversion in its thinking tokens. Why burn a large patch-token t...
-
-</details>
-
-<details>
-<summary><b>13. Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes</b> ⭐ 26</summary>
-
-<br/>
-
-**👥 Authors:** Gangyi Luo, chaoyihuang
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.29884) • [📄 arXiv](https://arxiv.org/abs/2612.29884) • [📥 PDF](https://arxiv.org/pdf/2612.29884)
-
-**💻 Code:** [⭐ Code](https://github.com/ChaoyiHuang/sandswap) • [⭐ Code](https://github.com/huggingface)
-
-> Hi! Author of Sandswap here. Instead of paying a 500+ ms suspend/pause/snapshot/resume microVM tax on every agent tool call, Sandswap decouples compute from disk via stateless tinyVM((minimal guest kernel + PID 1 warden) pooling + dynamic rootfs(S...
-
-</details>
-
-<details>
-<summary><b>14. Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.32469) • [📄 arXiv](https://arxiv.org/abs/2612.32469) • [📥 PDF](https://arxiv.org/pdf/2612.32469)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39846) • [📄 arXiv](https://arxiv.org/abs/2612.39846) • [📥 PDF](https://arxiv.org/pdf/2612.39846)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportu...
+> Project page: https://ganwanshui.github.io/Spatial-Coding-First-Exam/
+
+</details>
+
+<details>
+<summary><b>10. DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts</b> ⭐ 2</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39741) • [📄 arXiv](https://arxiv.org/abs/2612.39741) • [📥 PDF](https://arxiv.org/pdf/2612.39741)
+
+**💻 Code:** [⭐ Code](https://github.com/bjzhb666/DESA) • [⭐ Code](https://github.com/huggingface)
+
+> An effective merging method for RLVR experts.
+
+</details>
+
+<details>
+<summary><b>11. CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging</b> ⭐ 4</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38977) • [📄 arXiv](https://arxiv.org/abs/2612.38977) • [📥 PDF](https://arxiv.org/pdf/2612.38977)
+
+**💻 Code:** [⭐ Code](https://github.com/inclusionAI/Uni-merge) • [⭐ Code](https://github.com/huggingface)
+
+> Homepage: https://www.inclusion-ai.org/Uni-merge/ Code: https://github.com/inclusionAI/Uni-merge Model: https://huggingface.co/collections/inclusionAI/uni-merge
+
+</details>
+
+<details>
+<summary><b>12. Omni-Agent: Harnessing Agents for Any Modality</b> ⭐ 7</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.35524) • [📄 arXiv](https://arxiv.org/abs/2612.35524) • [📥 PDF](https://arxiv.org/pdf/2612.35524)
+
+**💻 Code:** [⭐ Code](https://github.com/Omni-Verses/Omni-Agent) • [⭐ Code](https://github.com/huggingface)
+
+> Omni-Agent is an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities, without training. 🎬 Watch the film (3:36, with sound): People and instruments produce far more than text, images, audio and vid...
+
+</details>
+
+<details>
+<summary><b>13. Nesterov Policy Optimization</b> ⭐ 2</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.41057) • [📄 arXiv](https://arxiv.org/abs/2612.41057) • [📥 PDF](https://arxiv.org/pdf/2612.41057)
+
+**💻 Code:** [⭐ Code](https://github.com/callsys/NPO) • [⭐ Code](https://github.com/huggingface)
+
+> How can an LLM learn from stale rollouts without losing ground on general text? Nesterov Policy Optimization (NPO) uses a moving reference policy to keep updates stable as training progresses. With asynchronous FP4 rollouts on Qwen3.6-35B-A3B, NPO...
+
+</details>
+
+<details>
+<summary><b>14. SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.33738) • [📄 arXiv](https://arxiv.org/abs/2612.33738) • [📥 PDF](https://arxiv.org/pdf/2612.33738)
+
+**💻 Code:** [⭐ Code](https://github.com/inclusionAI/SingVL) • [⭐ Code](https://github.com/huggingface)
+
+> Homepage: https://www.inclusion-ai.org/SingVL/ Code: https://github.com/inclusionAI/SingVL
+
+</details>
+
+<details>
+<summary><b>15. Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate</b> ⭐ 3</summary>
+
+<br/>
+
+**👥 Authors:** Xuhao Hu, Xiaoya Lu, Jingyi Yang, Qihao Lin, Guanxu Chen
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39353) • [📄 arXiv](https://arxiv.org/abs/2612.39353) • [📥 PDF](https://arxiv.org/pdf/2612.39353)
+
+**💻 Code:** [⭐ Code](https://github.com/biuboomc/Multivac-RSI) • [⭐ Code](https://github.com/huggingface)
+
+> Hi everyone! 👋 Author team here — happy to share a quick TL;DR of Multivac-RSI ! Named after the self-evolving computer in Isaac Asimov's The Last Question (1956), Multivac-RSI starts from a simple gap: recursive self-improvement (RSI) is a genera...
 
 </details>
 
@@ -314,28 +327,28 @@ getTodaysPapers();
 
 | Type | Link | Papers |
 |------|------|--------|
-| 🕐 Latest | [`latest.json`](data/latest.json) | 14 |
-| 📅 Today | [`2026-12-24.json`](data/daily/2026-12-24.json) | 14 |
-| 📆 This Week | [`2026-W51.json`](data/weekly/2026-W51.json) | 47 |
-| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 982 |
+| 🕐 Latest | [`latest.json`](data/latest.json) | 15 |
+| 📅 Today | [`2026-12-25.json`](data/daily/2026-12-25.json) | 15 |
+| 📆 This Week | [`2026-W51.json`](data/weekly/2026-W51.json) | 62 |
+| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 997 |
 
 ### 📜 Recent Days
 
 | Date | Papers | Link |
 |------|--------|------|
-| 📌 2026-12-24 | 14 | [View JSON](data/daily/2026-12-24.json) |
+| 📌 2026-12-25 | 15 | [View JSON](data/daily/2026-12-25.json) |
+| 📄 2026-12-24 | 14 | [View JSON](data/daily/2026-12-24.json) |
 | 📄 2026-12-23 | 17 | [View JSON](data/daily/2026-12-23.json) |
 | 📄 2026-12-22 | 10 | [View JSON](data/daily/2026-12-22.json) |
 | 📄 2026-12-21 | 6 | [View JSON](data/daily/2026-12-21.json) |
 | 📄 2026-12-20 | 58 | [View JSON](data/daily/2026-12-20.json) |
 | 📄 2026-12-19 | 58 | [View JSON](data/daily/2026-12-19.json) |
-| 📄 2026-12-18 | 9 | [View JSON](data/daily/2026-12-18.json) |
 
 ### 📚 Weekly Archives
 
 | Week | Papers | Link |
 |------|--------|------|
-| 📅 2026-W51 | 47 | [View JSON](data/weekly/2026-W51.json) |
+| 📅 2026-W51 | 62 | [View JSON](data/weekly/2026-W51.json) |
 | 📅 2026-W50 | 247 | [View JSON](data/weekly/2026-W50.json) |
 | 📅 2026-W49 | 304 | [View JSON](data/weekly/2026-W49.json) |
 | 📅 2026-W48 | 413 | [View JSON](data/weekly/2026-W48.json) |
@@ -344,7 +357,7 @@ getTodaysPapers();
 
 | Month | Papers | Link |
 |------|--------|------|
-| 🗓️ 2026-12 | 982 | [View JSON](data/monthly/2026-12.json) |
+| 🗓️ 2026-12 | 997 | [View JSON](data/monthly/2026-12.json) |
 | 🗓️ 2026-11 | 665 | [View JSON](data/monthly/2026-11.json) |
 | 🗓️ 2026-10 | 1120 | [View JSON](data/monthly/2026-10.json) |
 | 🗓️ 2026-09 | 480 | [View JSON](data/monthly/2026-09.json) |

@@ -991,5 +991,320 @@
       "scraped_at": "2026-12-24T05:10:17.087241"
     },
     "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "paper_url": "https://huggingface.co/papers/2612.32186",
+    "authors": [
+      "Zhuo Cai",
+      "Xichong Zhang",
+      "Zinuo Li",
+      "Xixuan Hao",
+      "ooff123"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "abstract": "Hi everyone! 👋 Excited to share our paper ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLMs . Modern hybrid LLMs (interleaving linear recurrence like Mamba-2, Gated DeltaNet, or KDA with full softmax attention) compress recurrent history into O(1) memory, yet still rely on KV-cache eviction or windowing to bound attention memory. Surprisingly, evicting prefix KV entries while keeping valid recurrent states drives hybrid models into severe repetition loops —even though pure-attention Transformers remain stable under the exact same cut. 🔍 Mechanistic Diagnosis (Across 18 Checkpoints from 9 Hybrid Families) How carried states erase boundary sinks: Starting from a zero linear state induces a variance-truncation shift that triggers FFN boundary neurons to form a shared sink key and a non-zero sink value (k*, v* ≠ 0) . Carrying non-zero short-conv ( C_pre ) or recurrent ( S_pre ) states across an eviction seam masks this trigger and strips the boundary sink (1050× drop). Why pure-Transformer remedies fail: Zero-value virtual sinks ( v_0 = 0 ) omit the non-zero residual bias and induce 20.7% downstream recurrent-state drift , while pinning token 0 (StreamingLLM / SinkTrack) costs permanent KV slots and degrades under long-range RoPE decay. ⚡ ReSink: Exact Training-Free Boundary–State Decoupling At each eviction seam ( pos_0 ), ReSink isolates only the boundary token from a zero linear state with self-only row-0 attention while forwarding prefix states verbatim to all t ≥ 1 tokens in a single fused Flash-Linear-Attention + Triton pass: Zero extra KV slots, zero special tokens, < 0.7% latency overhead , and exact zero-error layer-wise sink recovery under both RoPE and NoPE. 1M-token streaming: Holds 0.0% repetition loops across 13-task 1M RULER under 0-KV offloading, and maintains 11.40 PG-19 streaming perplexity (1.6× lower) at 1M tokens. Universal & drop-in serving ready: Consistently improves 7 KV eviction policies, 3 dynamic sparse routers (MoBA, NSA, Top-K DSA), long-video QA (Video-MME / MLVU), and mid-CoT <think> reasoning—integrating directly into unmodified vLLM and SGLang for 4.2×–5.0× valid goodput speedup (19.6× less loop waste). Happy to answer any questions or discuss hybrid LLM serving!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32186",
+      "pdf_url": "https://arxiv.org/pdf/2612.32186",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32186",
+      "scraped_at": "2026-12-25T04:55:39.894140"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "paper_url": "https://huggingface.co/papers/2612.39578",
+    "authors": [],
+    "stars": "9",
+    "details": {
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "abstract": "Hi everyone! 👋 I'm Yuxue, co-first author of WorldVerse. Excited to share our work with the community! WorldVerse is a generative world model that lets you freely compose arbitrary viewpoints, continuous camera trajectories, and multiple exploration routes in a single generation. 🎥 Any Views To Compose — Freely combine discrete viewpoints, continuous trajectories, and multiple camera routes in a single generation. 🧭 One World To Traverse — RankRoPE enables permutation invariance across views and spatial memory across revisits, supporting consistent multi-route exploration. 🔄 WorldVerse-AR — A 4-step autoregressive variant for streaming, long-horizon world exploration. 🏆 WorldVerse ranks #2 overall and #1 among open-source models on the Orbia Leaderboard ! We've released both model checkpoints, inference code, and ready-to-run examples! 🌐 Project Page & Interactive Demos 💻 GitHub 🤗 Models & Examples We'd love to hear your feedback and see what worlds you create with WorldVerse!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39578",
+      "pdf_url": "https://arxiv.org/pdf/2612.39578",
+      "github_links": [
+        "https://github.com/YuxueYang1204/WorldVerse",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39578",
+      "scraped_at": "2026-12-25T04:55:41.792278"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "paper_url": "https://huggingface.co/papers/2612.31967",
+    "authors": [
+      "Xiang Liu",
+      "Haiyuan Wan",
+      "Kun Liu",
+      "Youjin Wang",
+      "Cheng Yang"
+    ],
+    "stars": "6",
+    "details": {
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "abstract": "Hi everyone! 👋 Co-author here sharing Organizational AGI: From Autonomous Agents to Self-Evolving Organizations . Static multi-agent pipelines break over long horizons: session context drifts, unchecked workspace edits cascade, and swapping even one agent erases unwritten teamwork habits. We formulate Organizational AGI — shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization. Framework: 5 organizational work levels, an Autonomy × Assurance ( A0–A4 , R0–R4 ) maturity matrix, and a 4-module architecture governed by a cost-benefit self-evolution objective. What works (across 210 systems & benchmarks): Learned communication graphs ( 54.5% → 69.3% ), self-rewriting orchestration ( +21.67 pp on FrontierScience-Research), and runtime teamwork rules that survive agent replacement ( 25.4% → 41.2% ). The open gap: Production SQL drops ( 91.2% → 21.3% ), 8-run consistency falls <25% , and 132-month simulated enterprise survival hits just 16.0% . 🔗 Code & Resources: NoetixAI/awesome-org-agi What breaks first in your long-running multi-agent setups — memory drift, handoffs after model swaps, or rollback control? Happy to answer any questions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.31967",
+      "pdf_url": "https://arxiv.org/pdf/2612.31967",
+      "github_links": [
+        "https://github.com/NoetixAI/awesome-org-agi",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.31967",
+      "scraped_at": "2026-12-25T04:55:43.523675"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "paper_url": "https://huggingface.co/papers/2612.41443",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "abstract": "Any structure in. Pixels out. PixRenderer turns any structure video from a game engine or an agent into finished video while the structure is still arriving: grey boxes, semantic maps, depth, drawings, point clouds, skeletons, body meshes. 🪶 No VAE at inference : 2.1× faster streaming with 46% less memory than the same 5B model with a 3D VAE 🌊 Streaming : 12 frames at a time in four steps, with a fixed memory size however long the video runs 🧍 Characters keep their build : a block or stick figure lends only its motion 🚀 Try it in the browser: https://huggingface.co/spaces/Enderfga/PixRenderer 🤗 Weights: https://huggingface.co/Enderfga/PixRenderer Code, weights, every training stage and the body-shape benchmark are out, and there is a ComfyUI version too. Happy to answer questions here!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.41443",
+      "pdf_url": "https://arxiv.org/pdf/2612.41443",
+      "github_links": [
+        "https://github.com/Enderfga/PixRenderer",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.41443",
+      "scraped_at": "2026-12-25T04:55:45.315600"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "paper_url": "https://huggingface.co/papers/2612.38897",
+    "authors": [],
+    "stars": "1.31k",
+    "details": {
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "abstract": "Hey everyone! 👋 We're excited to introduce LLaVA-OneVision-2.5 (OV2.5) , a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights, supporting full-frame-rate video streaming at up to 30 FPS . Our motivation is simple: How can multimodal models see more frames with fewer tokens, and keep watching while they respond? We introduce two key innovations: 🎬 Adaptive Peak-Canvas (APC) — Leverages coding costs directly from video bitstreams to capture the most active regions across frames, preserving full spatial coverage under a fixed visual token budget. 🔀 Fork-and-Commit Duplex Inference — Allows the model to continuously perceive incoming frames while generating responses, then commits the generated response back to the parent stream's memory. Some highlights from OV2.5-9B: 🏆 Offline video understanding: Outperforms Qwen3.5-9B with uniform frame sampling on 22/23 benchmarks . ⚡ Token efficiency: Matches or exceeds Qwen3.5-9B's best scores on 10 benchmarks with 2.3–24.1× fewer visual tokens . 📹 Streaming video understanding: Achieves 72.0 on OVO-Bench , surpassing MOSS-VL-11B (70.2). 🤖 Spatial understanding: Outperforms Qwen3.5-9B by 21.4 points on RefSpatial-Bench (61.4 vs. 40.0). 🚀 Continuous perception: Reduces peak frame delay from 25.2 s to 187 ms during 2,048-token response generation at 1 FPS. We believe efficient, continuous, high-frame-rate visual perception is an important step toward more capable computer-use agents and embodied AI. Code, data, and model weights are all openly available! We'd love to hear your thoughts and feedback. 🤗",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38897",
+      "pdf_url": "https://arxiv.org/pdf/2612.38897",
+      "github_links": [
+        "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38897",
+      "scraped_at": "2026-12-25T04:55:47.115800"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "MoRA-World: A World Robots Can Practice In",
+    "paper_url": "https://huggingface.co/papers/2612.40964",
+    "authors": [],
+    "stars": "8",
+    "details": {
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "abstract": "How much practice can a robot get from a single demonstration? We built MoRA-World , a hybrid simulator that combines 3D guidance with video generation. Our One → Many → Photorealistic (OMP) pipeline uses a coding agent to turn one demonstration into a program that plans robot motions for new layouts and replans after failures. We verify the trajectories in a physics simulator, then use MoRA-World to render synchronized video from the robot’s head and wrist cameras. Across three tabletop and two mobile manipulation tasks, policies trained or fine-tuned on this data achieved 66% mean success on real robots , compared with 18% for the baseline policies. Explore the interactive demos or try the four model adapters with our training and inference code .",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.40964",
+      "pdf_url": "https://arxiv.org/pdf/2612.40964",
+      "github_links": [
+        "https://github.com/morphi-ai/MoRA-World",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.40964",
+      "scraped_at": "2026-12-25T04:55:48.899147"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "paper_url": "https://huggingface.co/papers/2612.39800",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "abstract": "Project page: https://yinoqifu00.github.io/parts-to-sim/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39800",
+      "pdf_url": "https://arxiv.org/pdf/2612.39800",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39800",
+      "scraped_at": "2026-12-25T04:55:50.630266"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+    "paper_url": "https://huggingface.co/papers/2612.32047",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+      "abstract": "Hi everyone! 👋 Excited to share Human-Venus and Individua with the community! VLMs can often describe what is happening but struggle to track who is doing what across frames, viewpoints, and camera cuts. We’re open-sourcing: Human-Venus — A 27B VLM built on Qwen3.5-27B with 620K+ person-specific evidence chains and sparse expert routing. Apache-2.0 licensed. Individua — 5,000 QA pairs across 18 subtasks covering identity, state, behavior, interaction, and intent. 🏆 Human-Venus ranks #1 on Individua (66.51) and #1 on 7 of 8 public human-centric benchmarks , outperforming strong open- and closed-source models. 🤗 Model · ModelScope · Code & Benchmark Happy to answer any questions. Feedback is always welcome! 🙌",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32047",
+      "pdf_url": "https://arxiv.org/pdf/2612.32047",
+      "github_links": [
+        "https://github.com/ant-research/Human-Venus",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32047",
+      "scraped_at": "2026-12-25T04:55:52.465498"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "paper_url": "https://huggingface.co/papers/2612.39846",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+      "abstract": "Project page: https://ganwanshui.github.io/Spatial-Coding-First-Exam/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39846",
+      "pdf_url": "https://arxiv.org/pdf/2612.39846",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39846",
+      "scraped_at": "2026-12-25T04:55:54.241676"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "paper_url": "https://huggingface.co/papers/2612.39741",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "abstract": "An effective merging method for RLVR experts.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39741",
+      "pdf_url": "https://arxiv.org/pdf/2612.39741",
+      "github_links": [
+        "https://github.com/bjzhb666/DESA",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39741",
+      "scraped_at": "2026-12-25T04:55:56.006295"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+    "paper_url": "https://huggingface.co/papers/2612.38977",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+      "abstract": "Homepage: https://www.inclusion-ai.org/Uni-merge/ Code: https://github.com/inclusionAI/Uni-merge Model: https://huggingface.co/collections/inclusionAI/uni-merge",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38977",
+      "pdf_url": "https://arxiv.org/pdf/2612.38977",
+      "github_links": [
+        "https://github.com/inclusionAI/Uni-merge",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38977",
+      "scraped_at": "2026-12-25T04:55:57.756210"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "paper_url": "https://huggingface.co/papers/2612.35524",
+    "authors": [],
+    "stars": "7",
+    "details": {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "abstract": "Omni-Agent is an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities, without training. 🎬 Watch the film (3:36, with sound): People and instruments produce far more than text, images, audio and video: CT volumes, ECG and EEG, seismic traces, radar, point clouds, machine vibration. Our atlas maps 126 modalities, and native omni-modal models take in 15 of them. 👁️ Sense perceives any modality. Modalities form an open set, whereas the data forms that carry them are closed, so Sense attaches its operators to eleven forms. It checks on the bytes how a file is decoded, then reads it from coarse to fine. 🧠 Mind verifies the answer. Independent trajectories solve the question, and wherever they disagree, the files are measured again. 📈 Gains on all ten backbones , GPT and open-weight from 9B to 552B parameters: +10.1 points in hard-tier perception and +8.8 points in answer accuracy on average over a tools-only agent. Use it as a web app, from the command line, from Python, or inside Claude Code, Codex and Cursor: pipx install \"omni-agent-harness[perception,mcp]\" omni-agent web 🌐 Project page: https://omni-verses.github.io/Omni-Agent 💻 Code: https://github.com/Omni-Verses/Omni-Agent 🤗 Dataset: https://huggingface.co/datasets/Omni-Verses/OmniSense-Bench Which modality should Omni-Agent open next? Questions and requests are welcome below.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35524",
+      "pdf_url": "https://arxiv.org/pdf/2612.35524",
+      "github_links": [
+        "https://github.com/Omni-Verses/Omni-Agent",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35524",
+      "scraped_at": "2026-12-25T04:55:59.596078"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "Nesterov Policy Optimization",
+    "paper_url": "https://huggingface.co/papers/2612.41057",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Nesterov Policy Optimization",
+      "abstract": "How can an LLM learn from stale rollouts without losing ground on general text? Nesterov Policy Optimization (NPO) uses a moving reference policy to keep updates stable as training progresses. With asynchronous FP4 rollouts on Qwen3.6-35B-A3B, NPO outperformed compute-matched baselines on Countdown, AIME 2024–2026, and three agent environments while keeping general-text perplexity close to the base model’s.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.41057",
+      "pdf_url": "https://arxiv.org/pdf/2612.41057",
+      "github_links": [
+        "https://github.com/callsys/NPO",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.41057",
+      "scraped_at": "2026-12-25T04:56:01.306617"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.33738",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+      "abstract": "Homepage: https://www.inclusion-ai.org/SingVL/ Code: https://github.com/inclusionAI/SingVL",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.33738",
+      "pdf_url": "https://arxiv.org/pdf/2612.33738",
+      "github_links": [
+        "https://github.com/inclusionAI/SingVL",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.33738",
+      "scraped_at": "2026-12-25T04:56:03.114221"
+    },
+    "scraped_date": "2026-12-25"
+  },
+  {
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "paper_url": "https://huggingface.co/papers/2612.39353",
+    "authors": [
+      "Xuhao Hu",
+      "Xiaoya Lu",
+      "Jingyi Yang",
+      "Qihao Lin",
+      "Guanxu Chen"
+    ],
+    "stars": "3",
+    "details": {
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "abstract": "Hi everyone! 👋 Author team here — happy to share a quick TL;DR of Multivac-RSI ! Named after the self-evolving computer in Isaac Asimov's The Last Question (1956), Multivac-RSI starts from a simple gap: recursive self-improvement (RSI) is a general paradigm in principle, yet most implementations remain locked into single-lane pipelines (either text-only LLM weight post-training or fixed-scorer code search). Switching from editing an agent harness to training weights—or stepping into virtual desktops and 3D simulators—usually means rebuilding the whole stack. Multivac-RSI decouples how improvements are proposed from where they are executed via two abstractions, Unified Loop and Unified Gate as shown in the figure. Validated on one core codebase (configs & plugins only): Multi-harness & 3-layer recovery : Runs Codex , Claude Code , OpenCode & DSH on public ROADEF 2026 routing data; 3-layer supervision guides a stalled 2-layer agent past 3 plateaus over 72 rounds (11th on the published 73-team leaderboard). Live algorithm edits & co-evolution : Rewrites GEPA and RSIHub / FlashRSI methods live on chemical color matching, and easily connects two Multivac-RSI loops on LABS to co-evolve solvers and test banks. Target toggling & multimodal learning : One config line switches between harness edits (pKa: 25% → 100% ) and weight updates, lifting OSWorld virtual desktop subset dev ( 0% → 20.0% ) and RoboCasa365 3D kitchen test ( 0% → 8.3% ). 💻 GitHub : https://github.com/biuboomc/Multivac-RSI 🌐 Project Page : https://biuboomc.github.io/multivac-rsi-site We'd love to hear your thoughts—happy to answer any questions about the loop/gate design, extension adapters, or failure-mode trajectories!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39353",
+      "pdf_url": "https://arxiv.org/pdf/2612.39353",
+      "github_links": [
+        "https://github.com/biuboomc/Multivac-RSI",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39353",
+      "scraped_at": "2026-12-25T04:56:04.911049"
+    },
+    "scraped_date": "2026-12-25"
   }
 ]
