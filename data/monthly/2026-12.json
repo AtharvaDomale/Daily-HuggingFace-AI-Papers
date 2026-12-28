@@ -22806,5 +22806,144 @@
       "scraped_at": "2026-12-27T04:42:22.483183"
     },
     "scraped_date": "2026-12-27"
+  },
+  {
+    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "paper_url": "https://huggingface.co/papers/2612.34357",
+    "authors": [],
+    "stars": "27",
+    "details": {
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "abstract": "What if we could reach Muon's final validation loss in 27.8% less time? Angle-Scheduled Muon (ASM) keeps Muon's update direction and lets you schedule the size of each update as a fraction of the weight matrix's current norm. 🚀 Faster convergence On a 170M language model, ASM reached the last point on Muon's validation curve (loss 3.0258) in 539.9 minutes vs. 747.4 minutes . We chose this target after training. ASM trailed early and pulled ahead later (Figure 3c and Table 4). 📈 Better language modeling On FineWeb, our 300M GPT achieved a validation NLL of 2.8725 with ASM vs. 3.0086 with Muon at the same token budget. 👁️ LeJEPA-style self-supervised learning In a follow-up experiment, we trained ViT-S/16 on ImageNet-100 with a two-view LeJEPA-style objective. Across three seeds, CUDA Graph ASM averaged 0.17 percentage points higher linear top-1 accuracy than tuned PyTorch torch.optim.Muon with original scaling. Training steps took 0.94% longer on a single H20. ASM led on two of the three seeds. Code and examples · Benchmarks and per-seed results We'd love to hear how ASM performs on your workloads.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.34357",
+      "pdf_url": "https://arxiv.org/pdf/2612.34357",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/AMAP-ML/ASM",
+        "https://github.com/AMAP-ML/ASM/blob/main/STUDY.md"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.34357",
+      "scraped_at": "2026-12-28T05:04:48.802774"
+    },
+    "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "paper_url": "https://huggingface.co/papers/2612.39241",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "abstract": "LLM agents can be shortsighted. They may commit to actions, such as placing an erroneous order, before realizing that they can no longer recover. SteerGen’s symbolic monitoring engine gives the model lookahead before it commits , helping it anticipate future policy violations and steer away from them. We design WO-TDL, a declarative policy language that extends linear temporal logic (LTL) with data dependencies across tool calls. It solves the lookahead problem for tool-calling agents. For any policy written in WO-TDL, we can algorithmically determine whether a proposed action would make it impossible to complete the task without violating the policy. More importantly, we can generate corrective feedback that helps the model recover, including short sequences of policy-compliant actions. Our approach combines symbolic automata with write-once registers, making both reachability and adversarial reachability games decidable and enabling efficient checks at runtime.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39241",
+      "pdf_url": "https://arxiv.org/pdf/2612.39241",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/uiuc-focal-lab/steergen"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39241",
+      "scraped_at": "2026-12-28T05:04:50.427994"
+    },
+    "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+    "paper_url": "https://huggingface.co/papers/2612.40074",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "abstract": "When a model is told it loves an animal and then asked only to continue lists of numbers, the lists carry a hidden trace of that animal. Such traces are usually described as statistical patterns with no semantic relation to the trait. We show that they carry what the trait means, and that the meaning can be read from the data: across 28 animals in Qwen3-4B and Llama-3.2-3B, the heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). The order comes from knowledge the models already hold. The sentence about the animal moves the model's state along an axis from small to big, and in the last layers that state turns toward large numbers. Other symbols show other sides of the same traits, such as clothing sizes ordered from small to large and the first letter of the name in DNA-like strings.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.40074",
+      "pdf_url": "https://arxiv.org/pdf/2612.40074",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/kkt94/trait-meaning"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.40074",
+      "scraped_at": "2026-12-28T05:04:52.044485"
+    },
+    "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "paper_url": "https://huggingface.co/papers/2612.40783",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "abstract": "Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.40783",
+      "pdf_url": "https://arxiv.org/pdf/2612.40783",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.40783",
+      "scraped_at": "2026-12-28T05:04:53.669044"
+    },
+    "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "paper_url": "https://huggingface.co/papers/2612.37610",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "abstract": "Project Page: https://geyi-fan.github.io/Talk2Switch/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37610",
+      "pdf_url": "https://arxiv.org/pdf/2612.37610",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37610",
+      "scraped_at": "2026-12-28T05:04:55.331093"
+    },
+    "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.41456",
+    "authors": [],
+    "stars": "18",
+    "details": {
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "abstract": "Hi everyone! 👋 We’re excited to share Uspace, a native multimodal LLM that unifies streaming spatial reasoning and 3D reconstruction in a single model. As video frames arrive, Uspace can simultaneously see, answer, and reconstruct. It can even remember where objects are after they leave the field of view. Both language responses and 3D geometry are decoded from the same model’s hidden states, without relying on a separate 3D encoder. Check out our short demo below! We'd love to hear your thoughts. 🤗",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.41456",
+      "pdf_url": "https://arxiv.org/pdf/2612.41456",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/H-EmbodVis/Uspace"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.41456",
+      "scraped_at": "2026-12-28T05:04:56.992783"
+    },
+    "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "paper_url": "https://huggingface.co/papers/2612.35525",
+    "authors": [],
+    "stars": "7",
+    "details": {
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "abstract": "Hi everyone! 👋 We're excited to share TRACER , a lightweight calibration method that makes low-bit causal world models more efficient while preserving visual quality over long-horizon rollouts. Why does quantization break world models over time? We find that small quantization errors in the KV cache are repeatedly amplified as future frames attend to past contexts, leading to severe visual degradation. TRACER addresses this by identifying which cached channels matter most to future generations and selectively correcting their errors with compact, low-rank updates. 🚀 Highlights Consistent visual quality improvements across 4 world models and 4 quantizers . Up to 30.7% lower end-to-end latency and 59.0% lower peak memory at W4A8 compared with BF16. Open-source inference code and quantized checkpoints, including W3A8, W4A8, and W4A6 . Check out our side-by-side video comparisons on the project page! 🌐 Project Page : https://robbyant-research.github.io/TRACER/ 💻 GitHub : https://github.com/robbyant-research/TRACER 🤗 Checkpoints : https://huggingface.co/Robbyant-Research/TRACER We'd love to hear your thoughts and feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35525",
+      "pdf_url": "https://arxiv.org/pdf/2612.35525",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/robbyant-research/TRACER"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35525",
+      "scraped_at": "2026-12-28T05:04:58.620283"
+    },
+    "scraped_date": "2026-12-28"
   }
 ]
