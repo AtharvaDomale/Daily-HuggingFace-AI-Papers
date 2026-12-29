@@ -7,8 +7,8 @@
 > **Never miss groundbreaking AI research again!** Get daily updates on the hottest papers from HuggingFace, automatically curated and archived. Perfect for researchers, ML engineers, and AI enthusiasts. 🔥
 
 [![Update Daily](https://img.shields.io/badge/Update-Daily-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/actions)
-[![Papers Today](https://img.shields.io/badge/Papers%20Today-7-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
-[![Total Papers](https://img.shields.io/badge/Total%20Papers-9481+-orange?style=for-the-badge&logo=academia)](data/)
+[![Papers Today](https://img.shields.io/badge/Papers%20Today-6-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
+[![Total Papers](https://img.shields.io/badge/Total%20Papers-9487+-orange?style=for-the-badge&logo=academia)](data/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/AtharvaDomale/Daily-HuggingFace-AI-Papers?style=social)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/stargazers)
 
@@ -103,14 +103,14 @@ getTodaysPapers();
 
 <table>
 <tr>
-<td align="center"><b>📄 Today</b><br/><font size="5">7</font><br/>papers</td>
-<td align="center"><b>📅 This Week</b><br/><font size="5">7</font><br/>papers</td>
-<td align="center"><b>📆 This Month</b><br/><font size="5">1088</font><br/>papers</td>
-<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9481+</font><br/>papers</td>
+<td align="center"><b>📄 Today</b><br/><font size="5">6</font><br/>papers</td>
+<td align="center"><b>📅 This Week</b><br/><font size="5">13</font><br/>papers</td>
+<td align="center"><b>📆 This Month</b><br/><font size="5">1094</font><br/>papers</td>
+<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9487+</font><br/>papers</td>
 </tr>
 </table>
 
-**Last Updated:** December 28, 2026
+**Last Updated:** December 29, 2026
 
 ---
 
@@ -119,93 +119,86 @@ getTodaysPapers();
 > Latest AI research papers from HuggingFace Papers, updated daily
 
 <details>
-<summary><b>1. Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</b> ⭐ 27</summary>
+<summary><b>1. TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.34357) • [📄 arXiv](https://arxiv.org/abs/2612.34357) • [📥 PDF](https://arxiv.org/pdf/2612.34357)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/AMAP-ML/ASM) • [⭐ Code](https://github.com/AMAP-ML/ASM/blob/main/STUDY.md)
-
-> What if we could reach Muon's final validation loss in 27.8% less time? Angle-Scheduled Muon (ASM) keeps Muon's update direction and lets you schedule the size of each update as a fraction of the weight matrix's current norm. 🚀 Faster convergence ...
-
-</details>
-
-<details>
-<summary><b>2. Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies</b> ⭐ 2</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39241) • [📄 arXiv](https://arxiv.org/abs/2612.39241) • [📥 PDF](https://arxiv.org/pdf/2612.39241)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/uiuc-focal-lab/steergen)
-
-> LLM agents can be shortsighted. They may commit to actions, such as placing an erroneous order, before realizing that they can no longer recover. SteerGen’s symbolic monitoring engine gives the model lookahead before it commits , helping it antici...
-
-</details>
-
-<details>
-<summary><b>3. Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.40074) • [📄 arXiv](https://arxiv.org/abs/2612.40074) • [📥 PDF](https://arxiv.org/pdf/2612.40074)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/kkt94/trait-meaning)
-
-> When a model is told it loves an animal and then asked only to continue lists of numbers, the lists carry a hidden trace of that animal. Such traces are usually described as statistical patterns with no semantic relation to the trait. We show that...
-
-</details>
-
-<details>
-<summary><b>4. Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.40783) • [📄 arXiv](https://arxiv.org/abs/2612.40783) • [📥 PDF](https://arxiv.org/pdf/2612.40783)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.42213) • [📄 arXiv](https://arxiv.org/abs/2612.42213) • [📥 PDF](https://arxiv.org/pdf/2612.42213)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception.
+> TerraWeld transforms sparse, inconsistent generated panoramas into persistent, explorable 3D Gaussian worlds by first establishing coherent geometry and then progressively integrating diffusion-restored visual details one location at a time.
 
 </details>
 
 <details>
-<summary><b>5. Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent</b> ⭐ 0</summary>
+<summary><b>2. Improving Generalist Policies via Contrastive Flow at Test-Time</b> ⭐ 11</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.37610) • [📄 arXiv](https://arxiv.org/abs/2612.37610) • [📥 PDF](https://arxiv.org/pdf/2612.37610)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.27445) • [📄 arXiv](https://arxiv.org/abs/2612.27445) • [📥 PDF](https://arxiv.org/pdf/2612.27445)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface)
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/dwipddalal/ContrastFlow)
 
-> Project Page: https://geyi-fan.github.io/Talk2Switch/
+> TL;DR: Generalist robot policies break under distribution shift: when objects move or the scene changes, they keep producing the actions they learned in the training scenes. ContrastFlow fixes this at test time, with no additional training and no ...
 
 </details>
 
 <details>
-<summary><b>6. One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</b> ⭐ 18</summary>
+<summary><b>3. Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</b> ⭐ 6</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.41456) • [📄 arXiv](https://arxiv.org/abs/2612.41456) • [📥 PDF](https://arxiv.org/pdf/2612.41456)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.41890) • [📄 arXiv](https://arxiv.org/abs/2612.41890) • [📥 PDF](https://arxiv.org/pdf/2612.41890)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/H-EmbodVis/Uspace)
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/NARUTO-2024/Chronicle)
 
-> Hi everyone! 👋 We’re excited to share Uspace, a native multimodal LLM that unifies streaming spatial reasoning and 3D reconstruction in a single model. As video frames arrive, Uspace can simultaneously see, answer, and reconstruct. It can even rem...
+> Chronicle and WavAgentBench provide a unified data, post-training, and evaluation framework for real-time dual-brain voice agents. WavAgentBench includes 1,007 live sandbox instances across code and generalist domains. The framework, benchmark, da...
 
 </details>
 
 <details>
-<summary><b>7. TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</b> ⭐ 7</summary>
+<summary><b>4. Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.35525) • [📄 arXiv](https://arxiv.org/abs/2612.35525) • [📥 PDF](https://arxiv.org/pdf/2612.35525)
+**👥 Authors:** Yu Liu, Yilin Xiao, Siqi Meng, Wan Huang, Jianxing Liu
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/robbyant-research/TRACER)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.42483) • [📄 arXiv](https://arxiv.org/abs/2612.42483) • [📥 PDF](https://arxiv.org/pdf/2612.42483)
 
-> Hi everyone! 👋 We're excited to share TRACER , a lightweight calibration method that makes low-bit causal world models more efficient while preserving visual quality over long-horizon rollouts. Why does quantization break world models over time? W...
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/hw082/awesome-team-agents)
+
+> Our GitHub repository includes the full reference index, figures, and a summary of the empirical evidence reviewed in our survey. Read the paper on arXiv
+
+</details>
+
+<details>
+<summary><b>5. Code2World2Action: Code-Guided World Action Models</b> ⭐ 1</summary>
+
+<br/>
+
+**👥 Authors:** Yuzhang Shang, Yunhao Ge, Bin Ren, Xinxin Liu, Wenrui Bao
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.42338) • [📄 arXiv](https://arxiv.org/abs/2612.42338) • [📥 PDF](https://arxiv.org/pdf/2612.42338)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/BWR-hhh/Coding-WAM)
+
+> Hi everyone, author here! 👋 What if a robot's imagination could be executed, debugged and verified? In Code2World2Action, a coding agent builds a physics twin of the scene, writes a program, and revises it until the task succeeds in simulation. Th...
+
+</details>
+
+<details>
+<summary><b>6. Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</b> ⭐ 1</summary>
+
+<br/>
+
+**👥 Authors:** prabalg
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38874) • [📄 arXiv](https://arxiv.org/abs/2612.38874) • [📥 PDF](https://arxiv.org/pdf/2612.38874)
+
+**💻 Code:** [⭐ Code](https://github.com/prabal-rje/cipher-lab-solver) • [⭐ Code](https://github.com/huggingface)
+
+> Try Cipher Lab In medieval and pre-industrial Europe, countries sent their diplomatic and military secrets in cipher. Those letters now sit in archives and libraries all over the world. Many are still unread, and they hold important information ab...
 
 </details>
 
@@ -217,28 +210,28 @@ getTodaysPapers();
 
 | Type | Link | Papers |
 |------|------|--------|
-| 🕐 Latest | [`latest.json`](data/latest.json) | 7 |
-| 📅 Today | [`2026-12-28.json`](data/daily/2026-12-28.json) | 7 |
-| 📆 This Week | [`2026-W52.json`](data/weekly/2026-W52.json) | 7 |
-| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 1088 |
+| 🕐 Latest | [`latest.json`](data/latest.json) | 6 |
+| 📅 Today | [`2026-12-29.json`](data/daily/2026-12-29.json) | 6 |
+| 📆 This Week | [`2026-W52.json`](data/weekly/2026-W52.json) | 13 |
+| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 1094 |
 
 ### 📜 Recent Days
 
 | Date | Papers | Link |
 |------|--------|------|
-| 📌 2026-12-28 | 7 | [View JSON](data/daily/2026-12-28.json) |
+| 📌 2026-12-29 | 6 | [View JSON](data/daily/2026-12-29.json) |
+| 📄 2026-12-28 | 7 | [View JSON](data/daily/2026-12-28.json) |
 | 📄 2026-12-27 | 42 | [View JSON](data/daily/2026-12-27.json) |
 | 📄 2026-12-26 | 42 | [View JSON](data/daily/2026-12-26.json) |
 | 📄 2026-12-25 | 15 | [View JSON](data/daily/2026-12-25.json) |
 | 📄 2026-12-24 | 14 | [View JSON](data/daily/2026-12-24.json) |
 | 📄 2026-12-23 | 17 | [View JSON](data/daily/2026-12-23.json) |
-| 📄 2026-12-22 | 10 | [View JSON](data/daily/2026-12-22.json) |
 
 ### 📚 Weekly Archives
 
 | Week | Papers | Link |
 |------|--------|------|
-| 📅 2026-W52 | 7 | [View JSON](data/weekly/2026-W52.json) |
+| 📅 2026-W52 | 13 | [View JSON](data/weekly/2026-W52.json) |
 | 📅 2026-W51 | 146 | [View JSON](data/weekly/2026-W51.json) |
 | 📅 2026-W50 | 247 | [View JSON](data/weekly/2026-W50.json) |
 | 📅 2026-W49 | 304 | [View JSON](data/weekly/2026-W49.json) |
@@ -247,7 +240,7 @@ getTodaysPapers();
 
 | Month | Papers | Link |
 |------|--------|------|
-| 🗓️ 2026-12 | 1088 | [View JSON](data/monthly/2026-12.json) |
+| 🗓️ 2026-12 | 1094 | [View JSON](data/monthly/2026-12.json) |
 | 🗓️ 2026-11 | 665 | [View JSON](data/monthly/2026-11.json) |
 | 🗓️ 2026-10 | 1120 | [View JSON](data/monthly/2026-10.json) |
 | 🗓️ 2026-09 | 480 | [View JSON](data/monthly/2026-09.json) |

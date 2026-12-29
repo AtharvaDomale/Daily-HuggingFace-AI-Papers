@@ -22945,5 +22945,138 @@
       "scraped_at": "2026-12-28T05:04:58.620283"
     },
     "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "paper_url": "https://huggingface.co/papers/2612.42213",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "abstract": "TerraWeld transforms sparse, inconsistent generated panoramas into persistent, explorable 3D Gaussian worlds by first establishing coherent geometry and then progressively integrating diffusion-restored visual details one location at a time.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.42213",
+      "pdf_url": "https://arxiv.org/pdf/2612.42213",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.42213",
+      "scraped_at": "2026-12-29T06:11:43.414263"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "paper_url": "https://huggingface.co/papers/2612.27445",
+    "authors": [],
+    "stars": "11",
+    "details": {
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "abstract": "TL;DR: Generalist robot policies break under distribution shift: when objects move or the scene changes, they keep producing the actions they learned in the training scenes. ContrastFlow fixes this at test time, with no additional training and no auxiliary models. The problem. The policy already looks at the right place: its text-to-vision attention localizes the action-relevant regions even in the shifted scene. Its actions, however, remain under-conditioned on those regions and drift back toward the training distribution. How ContrastFlow solves it. We mask the visual tokens the policy attends to, which gives a negative reference from the policy itself: what it would do without seeing those regions. During flow integration we amplify the contrast between the velocity predictions with and without those tokens, which pushes the action toward what the current observation shows.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.27445",
+      "pdf_url": "https://arxiv.org/pdf/2612.27445",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/dwipddalal/ContrastFlow"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.27445",
+      "scraped_at": "2026-12-29T06:11:44.978061"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "paper_url": "https://huggingface.co/papers/2612.41890",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "abstract": "Chronicle and WavAgentBench provide a unified data, post-training, and evaluation framework for real-time dual-brain voice agents. WavAgentBench includes 1,007 live sandbox instances across code and generalist domains. The framework, benchmark, data, and model weights are open-sourced.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.41890",
+      "pdf_url": "https://arxiv.org/pdf/2612.41890",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/NARUTO-2024/Chronicle"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.41890",
+      "scraped_at": "2026-12-29T06:11:46.608330"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+    "paper_url": "https://huggingface.co/papers/2612.42483",
+    "authors": [
+      "Yu Liu",
+      "Yilin Xiao",
+      "Siqi Meng",
+      "Wan Huang",
+      "Jianxing Liu"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "abstract": "Our GitHub repository includes the full reference index, figures, and a summary of the empirical evidence reviewed in our survey. Read the paper on arXiv",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.42483",
+      "pdf_url": "https://arxiv.org/pdf/2612.42483",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/hw082/awesome-team-agents"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.42483",
+      "scraped_at": "2026-12-29T06:11:48.213947"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "paper_url": "https://huggingface.co/papers/2612.42338",
+    "authors": [
+      "Yuzhang Shang",
+      "Yunhao Ge",
+      "Bin Ren",
+      "Xinxin Liu",
+      "Wenrui Bao"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "abstract": "Hi everyone, author here! 👋 What if a robot's imagination could be executed, debugged and verified? In Code2World2Action, a coding agent builds a physics twin of the scene, writes a program, and revises it until the task succeeds in simulation. The rendered video of that success then guides a world action model, which acts on the robot in closed loop. 📊 7 unseen RoboTwin 2.0 tasks: 61.6% with twin videos vs. 54.6% with human videos 🥤 Real robot, zero-shot to an unseen can in new layouts: 24 of 30 trials succeed 🤗 Model: https://huggingface.co/ruirui4/Coding-WAM 🎬 Twin videos: https://huggingface.co/datasets/ruirui4/Coding-WAM Happy to answer any questions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.42338",
+      "pdf_url": "https://arxiv.org/pdf/2612.42338",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/BWR-hhh/Coding-WAM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.42338",
+      "scraped_at": "2026-12-29T06:11:49.974338"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+    "paper_url": "https://huggingface.co/papers/2612.38874",
+    "authors": [
+      "prabalg"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "abstract": "Try Cipher Lab In medieval and pre-industrial Europe, countries sent their diplomatic and military secrets in cipher. Those letters now sit in archives and libraries all over the world. Many are still unread, and they hold important information about our history. The biggest problem is that substitution ciphers are simple to write but really hard to break once they go beyond the simplest techniques. Our paper presents a method that works out how to read them, without a key or any clues. It only looks at the coded text and at ordinary writing in the same language. You can even try it in your browser: https://prabal.ca/cipher-lab Questions welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38874",
+      "pdf_url": "https://arxiv.org/pdf/2612.38874",
+      "github_links": [
+        "https://github.com/prabal-rje/cipher-lab-solver",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38874",
+      "scraped_at": "2026-12-29T06:11:51.594373"
+    },
+    "scraped_date": "2026-12-29"
   }
 ]
