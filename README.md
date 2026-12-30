@@ -7,8 +7,8 @@
 > **Never miss groundbreaking AI research again!** Get daily updates on the hottest papers from HuggingFace, automatically curated and archived. Perfect for researchers, ML engineers, and AI enthusiasts. 🔥
 
 [![Update Daily](https://img.shields.io/badge/Update-Daily-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/actions)
-[![Papers Today](https://img.shields.io/badge/Papers%20Today-6-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
-[![Total Papers](https://img.shields.io/badge/Total%20Papers-9487+-orange?style=for-the-badge&logo=academia)](data/)
+[![Papers Today](https://img.shields.io/badge/Papers%20Today-18-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
+[![Total Papers](https://img.shields.io/badge/Total%20Papers-9505+-orange?style=for-the-badge&logo=academia)](data/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/AtharvaDomale/Daily-HuggingFace-AI-Papers?style=social)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/stargazers)
 
@@ -103,14 +103,14 @@ getTodaysPapers();
 
 <table>
 <tr>
-<td align="center"><b>📄 Today</b><br/><font size="5">6</font><br/>papers</td>
-<td align="center"><b>📅 This Week</b><br/><font size="5">13</font><br/>papers</td>
-<td align="center"><b>📆 This Month</b><br/><font size="5">1094</font><br/>papers</td>
-<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9487+</font><br/>papers</td>
+<td align="center"><b>📄 Today</b><br/><font size="5">18</font><br/>papers</td>
+<td align="center"><b>📅 This Week</b><br/><font size="5">31</font><br/>papers</td>
+<td align="center"><b>📆 This Month</b><br/><font size="5">1112</font><br/>papers</td>
+<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">9505+</font><br/>papers</td>
 </tr>
 </table>
 
-**Last Updated:** December 29, 2026
+**Last Updated:** December 30, 2026
 
 ---
 
@@ -119,86 +119,254 @@ getTodaysPapers();
 > Latest AI research papers from HuggingFace Papers, updated daily
 
 <details>
-<summary><b>1. TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</b> ⭐ 0</summary>
+<summary><b>1. YiMu: Direct Your Avatar in Real Time with Versatile Control</b> ⭐ 22</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.42213) • [📄 arXiv](https://arxiv.org/abs/2612.42213) • [📥 PDF](https://arxiv.org/pdf/2612.42213)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.45409) • [📄 arXiv](https://arxiv.org/abs/2612.45409) • [📥 PDF](https://arxiv.org/pdf/2612.45409)
+
+**💻 Code:** [⭐ Code](https://github.com/YiMu-VidGen/YiMu) • [⭐ Code](https://github.com/huggingface)
+
+> We built YiMu v1. One model. 🎬 Audio + video 🎙 Voice ref 🖼 Image ref 🙌 Full & upper-body motion 🏀 Object handling 💬 Live chat & edits ✨ VFX 🎨 Many styles 🐾 Nonhuman avatars
+
+</details>
+
+<details>
+<summary><b>2. Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Zehong Wang, Xiao-ming Wu, Xiaoguang Guo, Jiatan Huang, Ziming Li
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.43788) • [📄 arXiv](https://arxiv.org/abs/2612.43788) • [📥 PDF](https://arxiv.org/pdf/2612.43788)
+
+**💻 Code:** [⭐ Code](https://github.com/zmli6/ruler-si) • [⭐ Code](https://github.com/huggingface)
+
+> Validation is a critical but often overlooked component of agent self-improvement. Existing optimizers typically rely on fixed evaluation budgets or predefined acceptance criteria, which can lead to unnecessary computation, rejection of beneficial...
+
+</details>
+
+<details>
+<summary><b>3. When Agents Can Rewrite Model Weights</b> ⭐ 1</summary>
+
+<br/>
+
+**👥 Authors:** Tiancheng Zhao, Mingshuai Chen, Yue Xu, Yutao Sun
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.44245) • [📄 arXiv](https://arxiv.org/abs/2612.44245) • [📥 PDF](https://arxiv.org/pdf/2612.44245)
+
+**💻 Code:** [⭐ Code](https://github.com/Xxxxxsun/weight-space-programming) • [⭐ Code](https://github.com/huggingface)
+
+> Hi everyone! Sharing our new paper: When Agents Can Rewrite Model Weights. Can coding agents improve an LLM by directly editing its weights without gradients (weight-space programming)? After finding that retrying truncated outputs already brings ...
+
+</details>
+
+<details>
+<summary><b>4. HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Wei Min, Lingwei Dang, Ziming Quan, Chenghong Li, Zimu Zhang
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.45443) • [📄 arXiv](https://arxiv.org/abs/2612.45443) • [📥 PDF](https://arxiv.org/pdf/2612.45443)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> TerraWeld transforms sparse, inconsistent generated panoramas into persistent, explorable 3D Gaussian worlds by first establishing coherent geometry and then progressively integrating diffusion-restored visual details one location at a time.
+> 🔗Website: https://handcrafter-project.github.io/ 📄Paper: https://arxiv.org/abs/2612.45443 Code is coming soon~
 
 </details>
 
 <details>
-<summary><b>2. Improving Generalist Policies via Contrastive Flow at Test-Time</b> ⭐ 11</summary>
+<summary><b>5. One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering</b> ⭐ 1</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.27445) • [📄 arXiv](https://arxiv.org/abs/2612.27445) • [📥 PDF](https://arxiv.org/pdf/2612.27445)
+**👥 Authors:** Jiahang Tu, Haoqin Hong, Huafeng Shi, Xinyu Wang, Yuzhuo Chen
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/dwipddalal/ContrastFlow)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.43752) • [📄 arXiv](https://arxiv.org/abs/2612.43752) • [📥 PDF](https://arxiv.org/pdf/2612.43752)
 
-> TL;DR: Generalist robot policies break under distribution shift: when objects move or the scene changes, they keep producing the actions they learned in the training scenes. ContrastFlow fixes this at test time, with no additional training and no ...
+**💻 Code:** [⭐ Code](https://github.com/Suchenl/ManyWorlds) • [⭐ Code](https://github.com/huggingface)
+
+> ManyWorlds turns each recorded robot demonstration into many visually varied worlds by generative re-rendering while keeping the original actions as labels. To ensure the edited videos remain usable for policy learning, we verify that the edit too...
 
 </details>
 
 <details>
-<summary><b>3. Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</b> ⭐ 6</summary>
+<summary><b>6. Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</b> ⭐ 4</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.41890) • [📄 arXiv](https://arxiv.org/abs/2612.41890) • [📥 PDF](https://arxiv.org/pdf/2612.41890)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.37570) • [📄 arXiv](https://arxiv.org/abs/2612.37570) • [📥 PDF](https://arxiv.org/pdf/2612.37570)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/NARUTO-2024/Chronicle)
+**💻 Code:** [⭐ Code](https://github.com/microsoft/FocalRL) • [⭐ Code](https://github.com/huggingface)
 
-> Chronicle and WavAgentBench provide a unified data, post-training, and evaluation framework for real-time dual-brain voice agents. WavAgentBench includes 1,007 live sandbox instances across code and generalist domains. The framework, benchmark, da...
+> FocalRL improves credit assignment for long-horizon agents by localizing consequential errors and training on short, rubric-scored local rollouts. FocalRL-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models.
 
 </details>
 
 <details>
-<summary><b>4. Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance</b> ⭐ 0</summary>
+<summary><b>7. LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers</b> ⭐ 2</summary>
 
 <br/>
 
-**👥 Authors:** Yu Liu, Yilin Xiao, Siqi Meng, Wan Huang, Jianxing Liu
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.46746) • [📄 arXiv](https://arxiv.org/abs/2612.46746) • [📥 PDF](https://arxiv.org/pdf/2612.46746)
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.42483) • [📄 arXiv](https://arxiv.org/abs/2612.42483) • [📥 PDF](https://arxiv.org/pdf/2612.42483)
+**💻 Code:** [⭐ Code](https://github.com/ACEEE-1222/LossSlice) • [⭐ Code](https://github.com/huggingface)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/hw082/awesome-team-agents)
-
-> Our GitHub repository includes the full reference index, figures, and a summary of the empirical evidence reviewed in our survey. Read the paper on arXiv
+> ⚡ Speeding up DeepSeek-V4.1-Flash post-training by >50% with a simple, architecture-aware training change! Hi everyone! We are excited to share our new work, LossSlice — a post-training system optimization rooted in Shared-KV Transformer architect...
 
 </details>
 
 <details>
-<summary><b>5. Code2World2Action: Code-Guided World Action Models</b> ⭐ 1</summary>
+<summary><b>8. CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis</b> ⭐ 11</summary>
 
 <br/>
 
-**👥 Authors:** Yuzhang Shang, Yunhao Ge, Bin Ren, Xinxin Liu, Wenrui Bao
+**👥 Authors:** Dong Liang, Rongjin Guo, Jiale Yuan, Yuhao Liu, Yunqiao Yang
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.42338) • [📄 arXiv](https://arxiv.org/abs/2612.42338) • [📥 PDF](https://arxiv.org/pdf/2612.42338)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.45348) • [📄 arXiv](https://arxiv.org/abs/2612.45348) • [📥 PDF](https://arxiv.org/pdf/2612.45348)
 
-**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/BWR-hhh/Coding-WAM)
+**💻 Code:** [⭐ Code](https://github.com/YiMu-VidGen/CodeWorld-Bench) • [⭐ Code](https://github.com/huggingface)
 
-> Hi everyone, author here! 👋 What if a robot's imagination could be executed, debugged and verified? In Code2World2Action, a coding agent builds a physics twin of the scene, writes a program, and revises it until the task succeeds in simulation. Th...
+> Freeze the athlete in midair for three seconds while the camera circles. None of six video models held the pose with just the prompt and first frame. Five did with our 3D reference animation. We built CodeWorld-Bench to check what the code did, wh...
 
 </details>
 
 <details>
-<summary><b>6. Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</b> ⭐ 1</summary>
+<summary><b>9. TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models</b> ⭐ 1</summary>
 
 <br/>
 
-**👥 Authors:** prabalg
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.46070) • [📄 arXiv](https://arxiv.org/abs/2612.46070) • [📥 PDF](https://arxiv.org/pdf/2612.46070)
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.38874) • [📄 arXiv](https://arxiv.org/abs/2612.38874) • [📥 PDF](https://arxiv.org/pdf/2612.38874)
+**💻 Code:** [⭐ Code](https://github.com/Stephen-SMJ/TFM-Rank) • [⭐ Code](https://github.com/huggingface)
 
-**💻 Code:** [⭐ Code](https://github.com/prabal-rje/cipher-lab-solver) • [⭐ Code](https://github.com/huggingface)
+> Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows make per-query retrieval slow and a single global context less accurate. We introduce TFM-Rank, which combines adaptive query clustering, Anchor...
 
-> Try Cipher Lab In medieval and pre-industrial Europe, countries sent their diplomatic and military secrets in cipher. Those letters now sit in archives and libraries all over the world. Many are still unread, and they hold important information ab...
+</details>
+
+<details>
+<summary><b>10. Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** SnehaDeshmukh
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.40754) • [📄 arXiv](https://arxiv.org/abs/2612.40754) • [📥 PDF](https://arxiv.org/pdf/2612.40754)
+
+**💻 Code:** [⭐ Code](https://github.com/SnehaDeshmukh28/probe-predict-plan) • [⭐ Code](https://github.com/huggingface)
+
+> Hi, I'm the author. If you run reasoning models on your own laptop, should you use a bigger model, longer thinking, or several samples with voting? Parallel samples are cheap: on an M5 Pro, 8 samples cost only 2.7–6.1× one sample, not 8×. Voting i...
+
+</details>
+
+<details>
+<summary><b>11. ChangeJEPA: Learning and Planning in the Space of Changes</b> ⭐ 4</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.32781) • [📄 arXiv](https://arxiv.org/abs/2612.32781) • [📥 PDF](https://arxiv.org/pdf/2612.32781)
+
+**💻 Code:** [⭐ Code](https://github.com/1e12Leon/ChangeJEPA) • [⭐ Code](https://github.com/huggingface)
+
+> Hi everyone! 👋 We’re excited to share ChangeJEPA! What should a world model predict for planning? We explore a simple idea of learning and planning in the same space of geometric changes. By predicting just 2–6 task-relevant values per horizon, Ch...
+
+</details>
+
+<details>
+<summary><b>12. SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Md Rizwan Parvez, Mohammed Eunus Ali, Mahir Labib Dihan
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.44936) • [📄 arXiv](https://arxiv.org/abs/2612.44936) • [📥 PDF](https://arxiv.org/pdf/2612.44936)
+
+**💻 Code:** [⭐ Code](https://github.com/kagnlp/SWE-Xplorer) • [⭐ Code](https://github.com/huggingface)
+
+> We are excited to share our recent work titled "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search". 📃 Paper: https://arxiv.org/abs/2612.44936 💻 Code: https://github.com/kagnlp/SWE-Xplorer 🏠 Homepage: https://mahirlabibdihan.github.i...
+
+</details>
+
+<details>
+<summary><b>13. Human-Centered Reinforcement Learning</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.43363) • [📄 arXiv](https://arxiv.org/abs/2612.43363) • [📥 PDF](https://arxiv.org/pdf/2612.43363)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high- stakes domains such as healthcare, education, transportation, and cybersecurity. In these applications, agents make sequences of decisions th...
+
+</details>
+
+<details>
+<summary><b>14. GRAM: Geometric Relational Action Model for Robotic Manipulation</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.40603) • [📄 arXiv](https://arxiv.org/abs/2612.40603) • [📥 PDF](https://arxiv.org/pdf/2612.40603)
+
+**💻 Code:** [⭐ Code](https://github.com/zhongyingji/gram) • [⭐ Code](https://github.com/huggingface)
+
+> GRAM models geometric relations between interacting entities to mitigate shortcut learning and improve spatial generalization, evaluated on RoboCasa-Geom and a real IRON humanoid.
+
+</details>
+
+<details>
+<summary><b>15. MemGist: Towards Autonomous Hybrid Memory for Large Language Models</b> ⭐ 3</summary>
+
+<br/>
+
+**👥 Authors:** Sunhao Dai, Wenjie Wang, Xiang Yu, Wuqiang Zheng, Kaining Liu
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.45943) • [📄 arXiv](https://arxiv.org/abs/2612.45943) • [📥 PDF](https://arxiv.org/pdf/2612.45943)
+
+**💻 Code:** [⭐ Code](https://github.com/KainingLiu/MemGist) • [⭐ Code](https://github.com/huggingface)
+
+> What if representing, managing, and using memory wasn't an external pipeline — but a native, trainable capability of the LLM itself?🧠 MemGist introduces a new paradigm for memory foundation models built on autonomous dynamic sparse storage, unifyi...
+
+</details>
+
+<details>
+<summary><b>16. PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.45377) • [📄 arXiv](https://arxiv.org/abs/2612.45377) • [📥 PDF](https://arxiv.org/pdf/2612.45377)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> PodeRUA enables small vision-language models (VLMs) to act as robotic manipulation agents via visual pointing and code generation.
+
+</details>
+
+<details>
+<summary><b>17. Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.46308) • [📄 arXiv](https://arxiv.org/abs/2612.46308) • [📥 PDF](https://arxiv.org/pdf/2612.46308)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Introducing Robota-PD: robot-use agents that think less and train faster. LIBERO success at low effort: 13.3% → 46.3%, with 2.5x fewer thinking tokens. Training from the base model: on par with PEAR, with over 2.7x less compute. https://robota-ai....
+
+</details>
+
+<details>
+<summary><b>18. From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework</b> ⭐ 1</summary>
+
+<br/>
+
+**👥 Authors:** Lasith Gunawardena, U. S. Samarasinghe, Programmer-RD-AI
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2609.35806) • [📄 arXiv](https://arxiv.org/abs/2609.35806) • [📥 PDF](https://arxiv.org/pdf/2609.35806)
+
+**💻 Code:** [⭐ Code](https://github.com/prdai/sfia-structured-skill-extraction) • [⭐ Code](https://github.com/huggingface)
+
+> Most skill extraction tools return flat labels. "Cloud architecture" does not say whether someone follows instructions, works independently or sets strategy. This paper extracts both the skill and its responsibility level, using SFIA 9: 147 skills...
 
 </details>
 
@@ -210,28 +378,28 @@ getTodaysPapers();
 
 | Type | Link | Papers |
 |------|------|--------|
-| 🕐 Latest | [`latest.json`](data/latest.json) | 6 |
-| 📅 Today | [`2026-12-29.json`](data/daily/2026-12-29.json) | 6 |
-| 📆 This Week | [`2026-W52.json`](data/weekly/2026-W52.json) | 13 |
-| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 1094 |
+| 🕐 Latest | [`latest.json`](data/latest.json) | 18 |
+| 📅 Today | [`2026-12-30.json`](data/daily/2026-12-30.json) | 18 |
+| 📆 This Week | [`2026-W52.json`](data/weekly/2026-W52.json) | 31 |
+| 🗓️ This Month | [`2026-12.json`](data/monthly/2026-12.json) | 1112 |
 
 ### 📜 Recent Days
 
 | Date | Papers | Link |
 |------|--------|------|
-| 📌 2026-12-29 | 6 | [View JSON](data/daily/2026-12-29.json) |
+| 📌 2026-12-30 | 18 | [View JSON](data/daily/2026-12-30.json) |
+| 📄 2026-12-29 | 6 | [View JSON](data/daily/2026-12-29.json) |
 | 📄 2026-12-28 | 7 | [View JSON](data/daily/2026-12-28.json) |
 | 📄 2026-12-27 | 42 | [View JSON](data/daily/2026-12-27.json) |
 | 📄 2026-12-26 | 42 | [View JSON](data/daily/2026-12-26.json) |
 | 📄 2026-12-25 | 15 | [View JSON](data/daily/2026-12-25.json) |
 | 📄 2026-12-24 | 14 | [View JSON](data/daily/2026-12-24.json) |
-| 📄 2026-12-23 | 17 | [View JSON](data/daily/2026-12-23.json) |
 
 ### 📚 Weekly Archives
 
 | Week | Papers | Link |
 |------|--------|------|
-| 📅 2026-W52 | 13 | [View JSON](data/weekly/2026-W52.json) |
+| 📅 2026-W52 | 31 | [View JSON](data/weekly/2026-W52.json) |
 | 📅 2026-W51 | 146 | [View JSON](data/weekly/2026-W51.json) |
 | 📅 2026-W50 | 247 | [View JSON](data/weekly/2026-W50.json) |
 | 📅 2026-W49 | 304 | [View JSON](data/weekly/2026-W49.json) |
@@ -240,7 +408,7 @@ getTodaysPapers();
 
 | Month | Papers | Link |
 |------|--------|------|
-| 🗓️ 2026-12 | 1094 | [View JSON](data/monthly/2026-12.json) |
+| 🗓️ 2026-12 | 1112 | [View JSON](data/monthly/2026-12.json) |
 | 🗓️ 2026-11 | 665 | [View JSON](data/monthly/2026-11.json) |
 | 🗓️ 2026-10 | 1120 | [View JSON](data/monthly/2026-10.json) |
 | 🗓️ 2026-09 | 480 | [View JSON](data/monthly/2026-09.json) |
