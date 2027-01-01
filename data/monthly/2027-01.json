@@ -1,0 +1,119 @@
+[
+  {
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "paper_url": "https://huggingface.co/papers/2612.44359",
+    "authors": [],
+    "stars": "16",
+    "details": {
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "abstract": "Can coding agents reconstruct live applications from scratch through black-box interaction? In webProgramBench, agents explore a live application without access to its source code and rebuild the entire system, from the frontend to the backend and database. We verify all three layers together with 14,302 executable tests validated against the original applications. All five frontier models we tested, including GPT-6.3 Astra, scored 0/40. None reached the 95% test pass rate required for near-complete reconstruction on a single application. Who will be the first to break zero?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44359",
+      "pdf_url": "https://arxiv.org/pdf/2612.44359",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/NJUNLP/webProgramBench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44359",
+      "scraped_at": "2027-01-01T05:42:55.812984"
+    },
+    "scraped_date": "2027-01-01"
+  },
+  {
+    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+    "paper_url": "https://huggingface.co/papers/2612.49296",
+    "authors": [
+      "Ziheng Chen",
+      "Xiaobo Shu",
+      "Xijun Wang",
+      "Yizhen Zhang",
+      "Zanwei Zhou"
+    ],
+    "stars": "10",
+    "details": {
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.49296",
+      "pdf_url": "https://arxiv.org/pdf/2612.49296",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Zanue/Dropout-Forcing"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.49296",
+      "scraped_at": "2027-01-01T05:42:57.453486"
+    },
+    "scraped_date": "2027-01-01"
+  },
+  {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "paper_url": "https://huggingface.co/papers/2612.47935",
+    "authors": [
+      "Haotian Hou",
+      "Chaojun Ni",
+      "Ruiqi Yan",
+      "Xuecheng Wu",
+      "Weifeng Lin"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "abstract": "We are excited to share Reflex-RUA , a fast and cost-effective hierarchical Robot Use Agent (RUA) built around a frontier VLM (System 2) and a World-Action Model (System 1). Why Reflex-RUA? Calling a frontier VLM at every control step is slow and expensive, yet naively pairing a VLM with an action policy still suffers from instruction phrasing mismatch, frequent VLM visual verification, and weak failure recovery. Key Designs: Fast–Slow Mixture-of-Policies: Routes routine manipulation to ReflexWAM (trained on 1.56M fine-grained subtasks across 10.7K hours of data, backed by our agentic subtask data engine), and switches to a 3D-grounded sparse-waypoint slow branch ( cuRobo ) for error recovery, stalls, and precision-critical steps. Learnable Wrapper (two lightweight local VLMs): A VLM advisor (Qwen3.5-9B) provides policy-aligned subtask phrasing to prevent wasted retries, while a single-pass fast judge (Intern-Decision-4B) monitors execution on the fly and wakes System 2 only when needed. Offline Recursive Co-Evolution: An external agent diagnoses failure rollouts to refine harness skills and its own diagnosis process under closed-loop validation, while data flywheels retrain both wrapper models from S2-verified rollouts. Headline Results on RoboDojo (5 dimensions, GPT-6.3 Astra): Reflex-RUA-Turbo: 80.1% SR / 83.5 Score overall ( 81.8% SR on the 4D Agent Track, +10.0 pts SR over all other Agent+VLA/WAM baselines, and #1 on Generalization at 80.4% ), cutting API cost by 86.9% vs. RoboProbe ($3.42 vs. $26.10) and 31.9% vs. HexaShell ($5.02). Reflex-RUA-Flash: 71.5% SR / 77.6 Score at just $1.52 and 11.91 min per episode — 69.7% cheaper and 31.6% faster than HexaShell ( 55.6% cheaper and 25.0% faster than Turbo).",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.47935",
+      "pdf_url": "https://arxiv.org/pdf/2612.47935",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.47935",
+      "scraped_at": "2027-01-01T05:42:59.253233"
+    },
+    "scraped_date": "2027-01-01"
+  },
+  {
+    "title": "In Search of Lost Consistency in Dataset Distillation",
+    "paper_url": "https://huggingface.co/papers/2612.43762",
+    "authors": [
+      "Yilin Xia",
+      "Kaijie Zhu",
+      "Weichen Zhou",
+      "Haoyang Liu",
+      "Dingcheng Duan"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "abstract": "Can you trust a tiny synthetic dataset to pick your hyperparameters? What about your model architecture? In our ICLR 2027 paper, we introduce DataDistillBed and train over 270,000 networks to find out. Distilled data preserve hyperparameter rankings surprisingly well, but architecture rankings less so. In simulations, using distilled data to screen candidates matches the best full-data baselines at roughly half the search cost. 🤗 Explore our distilled datasets",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.43762",
+      "pdf_url": "https://arxiv.org/pdf/2612.43762",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Namelessness5/datadistillbed"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.43762",
+      "scraped_at": "2027-01-01T05:43:00.978631"
+    },
+    "scraped_date": "2027-01-01"
+  },
+  {
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "paper_url": "https://huggingface.co/papers/2612.48314",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "abstract": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator’s learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.48314",
+      "pdf_url": "https://arxiv.org/pdf/2612.48314",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Omni-Galaxies/UniPR"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.48314",
+      "scraped_at": "2027-01-01T05:43:02.619171"
+    },
+    "scraped_date": "2027-01-01"
+  }
+]
