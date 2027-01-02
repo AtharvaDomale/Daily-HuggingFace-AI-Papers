@@ -1,0 +1,458 @@
+[
+  {
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "paper_url": "https://huggingface.co/papers/2612.39189",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "abstract": "Happy New Year! 🎉 2027 is the year the world goes agent-native. So far, agents have had to adapt to a world built for humans. But life doesn't just adapt to its world, it builds one. With MetaEnv, AI agents learn to do the same, turning human-oriented environments into agent-native ones, without changing the model or the underlying apps. New year, new world. This time, built for agents. 🦫",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39189",
+      "pdf_url": "https://arxiv.org/pdf/2612.39189",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Violet24K/MetaEnv"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39189",
+      "scraped_at": "2027-01-02T05:07:44.230841"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "paper_url": "https://huggingface.co/papers/2612.51192",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "abstract": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models Project page: https://projects.thelabone.org/dreamone/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.51192",
+      "pdf_url": "https://arxiv.org/pdf/2612.51192",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/jyzhang1208/DreamOne"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.51192",
+      "scraped_at": "2027-01-02T05:07:45.938477"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "paper_url": "https://huggingface.co/papers/2612.49973",
+    "authors": [
+      "Zheyuan Yang",
+      "yilunzhao",
+      "SlowGuess"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "abstract": "Author here. ABForge trains an 8B model to design ablation studies: deciding what to test, and how to test it with a comparison that changes only the target factor. The training data is built from 80,327 papers. We complete each ablation's missing baseline and protocol from the full paper, then synthesize the reasoning with an audit loop: a generator that sees only the task input drafts, and an auditor that sees the full paper critiques. Qwen-3-8B is trained on these traces with SFT and then GRPO. On a 200-instance subset of Ablation-Eval, objective identification goes from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8. Without the audit loop, experiment synthesis drops by 10.3 points. The attached 60-second video walks through one example. Code: https://github.com/SlowGuess/Abforge · Models and data: https://huggingface.co/collections/SlowGuess/abforge Happy to answer questions here.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.49973",
+      "pdf_url": "https://arxiv.org/pdf/2612.49973",
+      "github_links": [
+        "https://github.com/SlowGuess/Abforge",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.49973",
+      "scraped_at": "2027-01-02T05:07:47.701459"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.48539",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "abstract": "Watch the red toy behind the sofa. At 0:06, the coding agent approximates it with simple shapes. At 0:15, compare the reconstructed toy with the original photo. What if the agent didn’t have to code every object from scratch? With ReconViaGen-Agent , a 3D model generates meshes for objects like the toy from multiple RGB-D views. We align the meshes with the room, then let the agent write code for the room structure, moving parts, materials, and lights. The whole scene stays editable. On ScanNet++ rooms, ReconViaGen-Agent improves rendering quality and depth accuracy for both DeepSeek-V4.1-Flash and Mistral 5 Flash, without modifying either VLM’s weights. Explore the rooms and edit the kitchen on the project page. arXiv · Project Page · Code: Coming soon",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.48539",
+      "pdf_url": "https://arxiv.org/pdf/2612.48539",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.48539",
+      "scraped_at": "2027-01-02T05:07:49.407040"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "paper_url": "https://huggingface.co/papers/2612.44359",
+    "authors": [],
+    "stars": "20",
+    "details": {
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "abstract": "Can coding agents reconstruct live applications from scratch through black-box interaction? In webProgramBench, agents explore a live application without access to its source code and rebuild the entire system, from the frontend to the backend and database. We verify all three layers together with 14,302 executable tests validated against the original applications. All five frontier models we tested, including GPT-6.3 Astra, scored 0/40. None reached the 95% test pass rate required for near-complete reconstruction on a single application. Who will be the first to break zero?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44359",
+      "pdf_url": "https://arxiv.org/pdf/2612.44359",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/NJUNLP/webProgramBench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44359",
+      "scraped_at": "2027-01-02T05:07:51.138731"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "paper_url": "https://huggingface.co/papers/2612.47935",
+    "authors": [
+      "Haotian Hou",
+      "Chaojun Ni",
+      "Ruiqi Yan",
+      "Xuecheng Wu",
+      "Weifeng Lin"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "abstract": "We are excited to share Reflex-RUA , a fast and cost-effective hierarchical Robot Use Agent (RUA) built around a frontier VLM (System 2) and a World-Action Model (System 1). Why Reflex-RUA? Calling a frontier VLM at every control step is slow and expensive, yet naively pairing a VLM with an action policy still suffers from instruction phrasing mismatch, frequent VLM visual verification, and weak failure recovery. Key Designs: Fast–Slow Mixture-of-Policies: Routes routine manipulation to ReflexWAM (trained on 1.56M fine-grained subtasks across 10.7K hours of data, backed by our agentic subtask data engine), and switches to a 3D-grounded sparse-waypoint slow branch ( cuRobo ) for error recovery, stalls, and precision-critical steps. Learnable Wrapper (two lightweight local VLMs): A VLM advisor (Qwen3.5-9B) provides policy-aligned subtask phrasing to prevent wasted retries, while a single-pass fast judge (Intern-Decision-4B) monitors execution on the fly and wakes System 2 only when needed. Offline Recursive Co-Evolution: An external agent diagnoses failure rollouts to refine harness skills and its own diagnosis process under closed-loop validation, while data flywheels retrain both wrapper models from S2-verified rollouts. Headline Results on RoboDojo (5 dimensions, GPT-6.3 Astra): Reflex-RUA-Turbo: 80.1% SR / 83.5 Score overall ( 81.8% SR on the 4D Agent Track, +10.0 pts SR over all other Agent+VLA/WAM baselines, and #1 on Generalization at 80.4% ), cutting API cost by 86.9% vs. RoboProbe ($3.42 vs. $26.10) and 31.9% vs. HexaShell ($5.02). Reflex-RUA-Flash: 71.5% SR / 77.6 Score at just $1.52 and 11.91 min per episode — 69.7% cheaper and 31.6% faster than HexaShell ( 55.6% cheaper and 25.0% faster than Turbo).",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.47935",
+      "pdf_url": "https://arxiv.org/pdf/2612.47935",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.47935",
+      "scraped_at": "2027-01-02T05:07:52.874987"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+    "paper_url": "https://huggingface.co/papers/2612.49296",
+    "authors": [
+      "Ziheng Chen",
+      "Xiaobo Shu",
+      "Xijun Wang",
+      "Yizhen Zhang",
+      "Zanwei Zhou"
+    ],
+    "stars": "10",
+    "details": {
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "abstract": "This is an automated message from the Librarian Bot . I found the following papers similar to this paper. The following papers were recommended by the Semantic Scholar API ARMem: Autoregressive Latent Memory for Streaming Video Generation (2026) Hindsight Forcing: Learning Better History from the Future in Autoregressive Video Diffusion (2026) MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos (2026) Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation (2026) Reference Forcing: Long Video Generation with Region-Guided Drift Correction (2026) Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation (2026) ScoutCache: Efficient Few-Step Autoregressive Video Diffusion via Conditional Readout and Selective Caching (2026) Please give a thumbs up to this comment if you found it helpful! If you want recommendations for any Paper on Hugging Face checkout this Space You can directly ask Librarian Bot for paper recommendations by tagging it in a comment: @librarian-bot recommend",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.49296",
+      "pdf_url": "https://arxiv.org/pdf/2612.49296",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Zanue/Dropout-Forcing"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.49296",
+      "scraped_at": "2027-01-02T05:07:54.623559"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "paper_url": "https://huggingface.co/papers/2612.48314",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "abstract": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator’s learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.48314",
+      "pdf_url": "https://arxiv.org/pdf/2612.48314",
+      "github_links": [
+        "https://github.com/Omni-Galaxies/UniPR",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.48314",
+      "scraped_at": "2027-01-02T05:07:56.263837"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "paper_url": "https://huggingface.co/papers/2612.51119",
+    "authors": [
+      "Chengjing Yuan",
+      "Zeyu Lou",
+      "Shiyu Zhang",
+      "Yukang Cao",
+      "wozengyi"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "abstract": "We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.51119",
+      "pdf_url": "https://arxiv.org/pdf/2612.51119",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.51119",
+      "scraped_at": "2027-01-02T05:07:57.915698"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.47860",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "abstract": "Excited to share our new work in dLLMs, HiBlock! Unlike AR language models that generate tokens one at a time, diffusion large language models can generate multiple tokens within blocks in parallel. Yet, choosing an appropriate block size remains a fundamental challenge, as different inputs and tasks may benefit from different block sizes. Can dLLMs learn to choose their own block sizes rather than relying on fixed hyperparameters? HiBlock addresses this challenge through hierarchical reinforcement learning: Learns input-dependent block-size selection. Jointly optimises block-size selection and response generation. Requires no additional special tokens or hand-crafted block-selection rules. Demonstrates improved cross-domain generalisation across 6 diffusion large language models and 13 benchmarks.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.47860",
+      "pdf_url": "https://arxiv.org/pdf/2612.47860",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.47860",
+      "scraped_at": "2027-01-02T05:07:59.552706"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.47348",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "abstract": "Can LLMs combine prior knowledge with numerical evidence to outperform classical causal discovery algorithms? And when the two disagree, do LLMs follow the data? We benchmarked seven LLMs and four data-only methods across 31 causal graphs, ranging from 5 to 1,041 variables. Three findings surprised us: LLMs can outperform classical methods on small graphs. GPT-6-Astra achieves 89.3% directed-edge F1, compared with 70.8% for the strongest data-only baseline. However, its advantage disappears as graphs grow. LLMs can learn causal direction from interventions. Even with anonymous variable names, adding interventional samples raises GPT-6-Astra's orientation accuracy from 49.13% to 73.93%. Prior knowledge can hinder discovery. When we change causal relationships while keeping variable names fixed, GPT-6-Astra rejects most obsolete edges but recovers only 52.13% of newly introduced edges. We've open-sourced our simulation suite, datasets, and evaluation toolkit. You can vary sample budgets, intervention availability, variable labels, data encodings, and the underlying causal mechanisms. 🤗 Dataset · Interactive Playground We'd love to hear your thoughts on how to build models that know when to trust prior knowledge and when to revise it in light of experimental evidence!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.47348",
+      "pdf_url": "https://arxiv.org/pdf/2612.47348",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/chenyuen0103/causalmix-benchmark"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.47348",
+      "scraped_at": "2027-01-02T05:08:01.309311"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "In Search of Lost Consistency in Dataset Distillation",
+    "paper_url": "https://huggingface.co/papers/2612.43762",
+    "authors": [
+      "Yilin Xia",
+      "Kaijie Zhu",
+      "Weichen Zhou",
+      "Haoyang Liu",
+      "Dingcheng Duan"
+    ],
+    "stars": "3",
+    "details": {
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "abstract": "Can you trust a tiny synthetic dataset to pick your hyperparameters? What about your model architecture? In our ICLR 2027 paper, we introduce DataDistillBed and train over 270,000 networks to find out. Distilled data preserve hyperparameter rankings surprisingly well, but architecture rankings less so. In simulations, using distilled data to screen candidates matches the best full-data baselines at roughly half the search cost. 🤗 Explore our distilled datasets",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.43762",
+      "pdf_url": "https://arxiv.org/pdf/2612.43762",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Namelessness5/datadistillbed"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.43762",
+      "scraped_at": "2027-01-02T05:08:02.930559"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "paper_url": "https://huggingface.co/papers/2612.51060",
+    "authors": [
+      "Mehmet Kemal Güllü",
+      "Skyress1"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "abstract": "We introduce ARM-FAT, a novel federated adversarial training method designed to enhance the robustness of federated learning systems against adversarial attacks. We evaluate ARM-FAT across four datasets, multiple model architectures, aggregation algorithms, and IID/non-IID settings. The official implementation and 78 experimental notebooks are available on GitHub.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.51060",
+      "pdf_url": "https://arxiv.org/pdf/2612.51060",
+      "github_links": [
+        "https://github.com/Skyress1/ARM-FAT",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.51060",
+      "scraped_at": "2027-01-02T05:08:04.649458"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+    "paper_url": "https://huggingface.co/papers/2612.49429",
+    "authors": [
+      "Dejan Čugalj"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "abstract": "2,150.7 hours of Serbian parliamentary speech (2013-2022) in 457,865 pieces, with the start and end time of every word and every letter. The set covers 419 sitting days that are not in ParlaSpeech-RS and keeps its columns, so the two can be used together. Aligned with the CAWN Etalon Aligner, which uses no trained model and no GPU. Dataset: https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.49429",
+      "pdf_url": "https://arxiv.org/pdf/2612.49429",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.49429",
+      "scraped_at": "2027-01-02T05:08:06.390422"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+    "paper_url": "https://huggingface.co/papers/2612.50249",
+    "authors": [
+      "Zhen Chen",
+      "Qing Xu"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "abstract": "Hi everyone, author here 👋 Classical operators such as Otsu, Sobel, and morphology were set aside because every formula had to be designed by hand. We asked: what if an LLM does the designing? ReClassic lets an LLM search for segmentation algorithms built only from classical operators: 🔍 Diagnose: find which stage fails (evidence, region, or adjustment) 🛠️ Revise: the LLM edits the operators and formulas, while coefficients are fitted numerically ⚖️ Regularize: suppress terms that add complexity but little accuracy The final algorithm is plain code, with no neural network and no LLM call at inference . 📊 It matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, at 15–32 ms per image on a single CPU thread . With only 1–5 annotated images, it surpasses all seven on every dataset. Where else do you think classical operators deserve a second look? Feedback is very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.50249",
+      "pdf_url": "https://arxiv.org/pdf/2612.50249",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.50249",
+      "scraped_at": "2027-01-02T05:08:07.996848"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+    "paper_url": "https://huggingface.co/papers/2609.37656",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "abstract": "Step-by-step reasoning makes vision-language models more capable, yet the generated rationale alone doesn't reveal which image regions and prompt words the model actually relied on. To bridge this gap, we introduce VTRACE, a multimodal token-attribution framework that faithfully reveals which visual and textual evidence models rely on throughout their reasoning. See our project page for more: https://vtrace-attribution.github.io/",
+      "arxiv_page_url": "https://arxiv.org/abs/2609.37656",
+      "pdf_url": "https://arxiv.org/pdf/2609.37656",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2609.37656",
+      "scraped_at": "2027-01-02T05:08:09.655499"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "paper_url": "https://huggingface.co/papers/2612.49288",
+    "authors": [],
+    "stars": "88",
+    "details": {
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "abstract": "🎻 MatDuet (ICLR 2027): one photo or one sentence in → an editable procedural Blender material out! 🎨✨ 🎥 A video model acts as a virtual gonioreflectometer , showing the surface under moving lights and cameras 🧠 A coding agent writes the shader graph, 🎯 diff-bpy fits its parameters with gradients 🔁 🎛️ You get a real node graph, not baked textures: tweak it, rescale it, render at any resolution 🕹️ Interactive demo + 230+ materials with .blend downloads 👉 https://matduet-agent.github.io/ 💻 Code 👉 https://github.com/iamNCJ/MatDuet",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.49288",
+      "pdf_url": "https://arxiv.org/pdf/2612.49288",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/iamNCJ/MatDuet",
+        "https://github.com/iamNCJ/diff-bpy"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.49288",
+      "scraped_at": "2027-01-02T05:08:11.395944"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+    "paper_url": "https://huggingface.co/papers/2612.48018",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "abstract": "RII",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.48018",
+      "pdf_url": "https://arxiv.org/pdf/2612.48018",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.48018",
+      "scraped_at": "2027-01-02T05:08:13.062872"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+    "paper_url": "https://huggingface.co/papers/2612.49350",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "abstract": "Hi everyone! Happy new year! 👋 First author here. Can a single vision encoder outperform four modality-specific encoders across CT, MRI, ultrasound, and chest X-ray? We introduce PAVE, an efficient approach to continued self-supervised learning for medical imaging. Compared with the DINOv3 training recipe, PAVE reduces peak GPU memory by 60% and training step time by 22% at 768 × 768 resolution. Trained on 65 datasets, PAVE-MoE outperforms four modality-specific PAVE encoders with 47.5% fewer parameters in total. Interestingly, cross-modal anatomical correspondence emerges from within-modality self-supervision alone. We've released all six pretrained checkpoints, along with our full training and evaluation code. 🤗 Models: https://huggingface.co/Yiming-M/PAVE 💻 Code: https://github.com/Yiming-M/PAVE Happy to answer any questions and hear your feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.49350",
+      "pdf_url": "https://arxiv.org/pdf/2612.49350",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Yiming-M/PAVE"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.49350",
+      "scraped_at": "2027-01-02T05:08:14.754727"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+    "paper_url": "https://huggingface.co/papers/2612.36489",
+    "authors": [
+      "goldlen"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "abstract": "Was your robot demonstration truly successful, or just lucky? A robot may successfully complete a manipulation task, yet fail when the object becomes slightly heavier or the contact surface becomes more slippery. I introduce a policy-free physical health-check and repair framework for robot demonstrations before policy training. 🔍 Key findings Audited 1,300 human and generated demonstrations across four robotic arms and two insertion tasks. Identified fragile successes hidden behind binary success labels. Recovered robust replacements for 74.8% of flagged demonstrations. Improved behavior cloning success under physical perturbations from 58.0% to 80.3% on Square-IIWA (5 seeds). 🆕 New results in v2 A 10-seed controlled ablation with identical placements and source share shows that physical re-checking improves success from 70.2% to 79.7% (+9.5 percentage points, p < 0.001). 💡 An open question for the community Should we evaluate robot demonstrations by whether they succeed once, or by how reliably they succeed under changing physical conditions? I'd love to hear your thoughts and feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.36489",
+      "pdf_url": "https://arxiv.org/pdf/2612.36489",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.36489",
+      "scraped_at": "2027-01-02T05:08:16.720140"
+    },
+    "scraped_date": "2027-01-02"
+  },
+  {
+    "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+    "paper_url": "https://huggingface.co/papers/2612.41929",
+    "authors": [
+      "Yun Zhang",
+      "Qiudan Zhang",
+      "Lingzhuo Liu",
+      "Xu Wang",
+      "CCSunrain"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "abstract": "We are excited to share ACGaussian, accepted at AAAI 2027! ACGaussian is a post-hoc codec for semantic 3D Gaussian Splatting that exploits 3D regional sharing to compress high-dimensional semantic features without modifying the original Gaussian geometry or rendering interface. On 3D-OVS, ACGaussian reduces average semantic storage from 625.9 MB to 0.8 MB, while preserving mIoU from 86.7 to 86.2. The code is now publicly available. We welcome feedback and discussions from the community! Paper: https://arxiv.org/abs/2612.41929 ( https://arxiv.org/abs/2612.41929?utm_source=chatgpt.com ) Code: https://github.com/CCSunrain/ACGaussian",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.41929?utm_source=chatgpt.com",
+      "pdf_url": "https://arxiv.org/pdf/2612.41929",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/CCSunrain/ACGaussian"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.41929",
+      "scraped_at": "2027-01-02T05:08:18.391852"
+    },
+    "scraped_date": "2027-01-02"
+  }
+]
